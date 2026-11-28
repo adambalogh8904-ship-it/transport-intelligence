@@ -181,7 +181,7 @@
       "summary": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers HGV Ireland",
       "country": "Írország",
       "category": "Egyéb",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW1xR0NhTno4a2hvWjB0bmJNdE1nLTk4Y0xZMVpoa05JNDZoNzlZZHNZMDNCNkNnS3BXUkFKMno5MmFkejdxRnctd1B0YWxDcVloeXRuYUNoSjBCZ2RCb3hTSGRWVDBSMzk5Ui1Hc19fLUlfa0tiRjNLTUxXOXR2cXkwZHUwXzg2TXk2bG95QVRRSFF4OUlQYll3TVU2dUNQUE5BSg?oc=5",
       "published": "2026-11-27T09:24:40+00:00",
       "urgent": false,
@@ -576,9 +576,9 @@
       "id": "f4e414bb5f660c9167cc961a",
       "title": "China and Europe: What will drive the green transition? - IRU | World Road Transport Organisation",
       "summary": "China and Europe: What will drive the green transition? IRU | World Road Transport Organisation",
-      "country": "Spanyolország",
+      "country": "Franciaország",
       "category": "Egyéb",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaDljT0txeHUxOTI4LUZaUW5VSXJUdkV6YkhBeG53RkJCSW1uMHZ2Rktrc3RJV2U3bEhEZlpMNUt0V2dRYmtzRnJyOEJVSmdjUEl3SmhURmMzSW5QcFZMdE9YQW43U3phZWJrek1lRlp5WW03X3pwTm5QLUJfajlUSUVzS2RJb2o4a3h3U3RNVVUxV3lkTm9BUw?oc=5",
       "published": "2026-11-25T08:03:37+00:00",
       "urgent": false,
@@ -786,7 +786,7 @@
       "summary": "Border police discovered 4,019 counterfeit perfumes in a Bulgarian truck Informat.ro",
       "country": "Bulgária",
       "category": "Határ",
-      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Hollandia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNmpOLWVGT2JRTm5GZEt6WlBZYkNwNUMxbDE4VzVWQmR4S3pIWno4TDBOVlZZaUNjWkhDejA4UmlpQ3IxWjhDS0lHcEttUm9Zd0ZNSmxFYkhfenk2S2xWZ2U0ekFJc2s1Y2lGOHNzcmV3ZnZlU3ZOSm91ZFE2REVCcU03dTZlUzVfQzg1c25qaHFlZE9wUmR4VDlqTFF0WWNRamlnN3R3?oc=5",
       "published": "2026-11-23T14:31:02+00:00",
       "urgent": false,
@@ -1405,6 +1405,18 @@
       "summary_hu": "Tizenhat külföldi állampolgár rejtőzött egy élelmiszer-tároló konténereket szállító teherautóban World Border Security Congress"
     },
     {
+      "id": "5fd3920b5f7781d464796570",
+      "title": "Irish hauliers face cash flow crisis with no date for fuel support payments - HGV Ireland",
+      "summary": "Irish hauliers face cash flow crisis with no date for fuel support payments HGV Ireland",
+      "country": "Írország",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTG5CVVozYV9WRWQwR1kzOHhVZUs3d0ZpQnFDcjVfelNEWVF5VmVpWDRBQ2V6VUV0SGs2WEgtSmFJWHV4d0lfU3laNTc2LU5wbEtvUWwxaHFEZGFfM3EzT3dXckhDN2VxXzFiRTBhcmxZdDZTU1pLUVNTTnFUdG15OUdlMHpFem9OU0pjZDhkNUszQU94UGRseFRTRU5NUWRDUWlWOERB?oc=5",
+      "published": "2026-11-19T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Az ír fuvarozók pénzforgalmi válsággal néznek szembe, és nincs kitűzve az üzemanyag-támogatási kifizetések dátuma – HGV Ireland"
+    },
+    {
       "id": "c3e2bf738c6eb83c6f5d327d",
       "title": "Bogotá protests raise road freight disruption risks in Colombia - Kuehne+Nagel",
       "summary": "Bogotá protests raise road freight disruption risks in Colombia Kuehne+Nagel",
@@ -1427,18 +1439,6 @@
       "published": "2026-11-19T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Portugália: A kormány célja a dízel- és a benzinhasználat csökkentése a közlekedésben – Macau Business"
-    },
-    {
-      "id": "5fd3920b5f7781d464796570",
-      "title": "Irish hauliers face cash flow crisis with no date for fuel support payments - HGV Ireland",
-      "summary": "Irish hauliers face cash flow crisis with no date for fuel support payments HGV Ireland",
-      "country": "Írország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTG5CVVozYV9WRWQwR1kzOHhVZUs3d0ZpQnFDcjVfelNEWVF5VmVpWDRBQ2V6VUV0SGs2WEgtSmFJWHV4d0lfU3laNTc2LU5wbEtvUWwxaHFEZGFfM3EzT3dXckhDN2VxXzFiRTBhcmxZdDZTU1pLUVNTTnFUdG15OUdlMHpFem9OU0pjZDhkNUszQU94UGRseFRTRU5NUWRDUWlWOERB?oc=5",
-      "published": "2026-11-19T07:24:25+00:00",
-      "urgent": false,
-      "title_hu": "Az ír fuvarozók pénzforgalmi válsággal néznek szembe, és nincs kitűzve az üzemanyag-támogatási kifizetések dátuma – HGV Ireland"
     },
     {
       "id": "1e86fcb64b903315283a735d",
@@ -1768,7 +1768,7 @@
       "summary": "Moldova's National Road Transport Agency warns carriers Estonia to close three border crossing points with Russia as of December 1 Moldpres",
       "country": "EU",
       "category": "Határ",
-      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Észtország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQd203ekNsTklhM0pwckJZY3FIZFZNYU9QNEp5S3QzWVJ3VkZ1cldzZlZsTHdsMEFwU2twclFWUzNMeTRIZjR4Tm1GVEplSXotNHZ4T2M4QlNlNjFuVHIwRlFmUVZMQkwtanJ2UFRSTEZlN2dfQmF6aElrVUZhX2o4cmZkOWUyZ080TTIxQlh1NnZQQUdDUnVOanZSenhXUWMydUhZWm4wU2tXbUdjWEZGNXpiYzgtNGdISEJaVmctLWIzUjJPak5rTXE3cDlfQTBSYWw4TTdhZG9mZl9wMUVXcFF0QlZyckVEQmI1blhGUjBwS19YVk9ZeGlR?oc=5",
       "published": "2026-11-17T08:00:00+00:00",
       "urgent": false,
@@ -1781,23 +1781,11 @@
       "summary": "EU truck-weight talks postponed as payload issues remain unresolved HGV Ireland",
       "country": "Írország",
       "category": "Egyéb",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY3Y4LUxUZE16bDBZWWlKOV9YN1BZbTdhNmEyRDF5R0hRU3BCb2NzNVlaaWxpRFIxOUdxVlVUbk4zZzZRazRDYjdkSUdDc01aYzVqb1lISDJOMDE2c3VIOFZwLURsZzdpVjRmVExaYUU3dThfX2dvUWI4OU9WelJYYTM0OGRUNGpmN3dvbUhNaG50NUhwZHZUQ1kxZw?oc=5",
       "published": "2026-11-17T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Elhalasztották az EU teherautó-tömegről szóló tárgyalásait, mivel a hasznos teherrel kapcsolatos kérdések továbbra sem rendeződtek – HGV Ireland"
-    },
-    {
-      "id": "4ba31b503a4b48afa09cdec5",
-      "title": "Italy considers new truck traffic bans near Bologna - trafficban.com",
-      "summary": "Italy considers new truck traffic bans near Bologna trafficban.com",
-      "country": "Olaszország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jYnVHbW9WTTlXMVVEX3ZkR3ludU1yOXFSVlJGcVU4NFBRZWx4MFJLV0p2Ui1DeS02ZE9NcTNONHVaUnFSM0s5OVBQN2Npdw?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Olaszország új tehergépjármű-forgalmi korlátozásokat mérlegel Bologna közelében – trafficban.com"
     },
     {
       "id": "e007152d7ae4f020c0bad6ae",
@@ -1810,6 +1798,18 @@
       "published": "2026-11-17T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Az IRHA téli vezetési tanácsokat ad a fuvarozóknak – HGV Ireland"
+    },
+    {
+      "id": "4ba31b503a4b48afa09cdec5",
+      "title": "Italy considers new truck traffic bans near Bologna - trafficban.com",
+      "summary": "Italy considers new truck traffic bans near Bologna trafficban.com",
+      "country": "Olaszország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jYnVHbW9WTTlXMVVEX3ZkR3ludU1yOXFSVlJGcVU4NFBRZWx4MFJLV0p2Ui1DeS02ZE9NcTNONHVaUnFSM0s5OVBQN2Npdw?oc=5",
+      "published": "2026-11-17T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Olaszország új tehergépjármű-forgalmi korlátozásokat mérlegel Bologna közelében – trafficban.com"
     },
     {
       "id": "3e95e5059e53ed5fae2f2da9",
@@ -2101,7 +2101,7 @@
       "summary": "European truck checks begin Monday: Irish hauliers urged to prepare HGV Ireland",
       "country": "Írország",
       "category": "Egyéb",
-      "source": "Google News RSS – Hollandia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdjVzel9UMlhzT2dya2hVTDFVaHZ3eG82ZHNXS1A4dmJZbDFnRmZBQ1V2ODdVajFqSFRYS3o1QmdRd3kzU0JfYWhQTjB0ZDJpRVlmcnkwZnZpazludjlNVFhhcU9oRGlkUXo2NGJma3FnWGdZTzFnMTFxTE9lWF9JMmx2dl92WmpVNTFEYXBmSFRxYm9sMFl3cXZn?oc=5",
       "published": "2026-11-15T08:00:00+00:00",
       "urgent": false,
@@ -3727,12 +3727,9 @@
       "summary_hu": "Egy zimbabwei kamionsofőrt kiutasítanak Lengyelországból, mert illegálisan taxizott a hétvégén NewZimbabwe.com"
     }
   ],
-  "updated_at": "2026-11-28T21:06:28.369365+00:00",
-  "sources_ok": 32,
+  "updated_at": "2026-11-28T22:04:05.685102+00:00",
+  "sources_ok": 34,
   "sources_total": 34,
-  "sources_failed": [
-    "Google News RSS – Dánia fuvarozás",
-    "Google News RSS – Írország fuvarozás"
-  ],
+  "sources_failed": [],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
