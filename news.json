@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "9f5c598513b31678636d4179",
+      "title": "Dublin to require blind-spot safety systems on HGVs by end of 2027 - HGV Ireland",
+      "summary": "Dublin to require blind-spot safety systems on HGVs by end of 2027 HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWmdPeGRrRlIxbGQ4RThTYzI3THZmMVlsWVVSektQaTlYbU5pdTREOXZxUXlVUzVHajJ0NnFWTXR2ZkZ0VnRTTDZmdTZhdkh6V1NrMmIwQjVPQWprS0xnUG95Z0l1QUx6Y0ZwUHFKalNSY20wak9MUW1uZUhEd19kM1UzekpwMlFkREV5a054SF9lSlZlRTJhQXV3?oc=5",
+      "published": "2026-11-29T09:35:31+00:00",
+      "urgent": false,
+      "title_hu": "Dublin 2027 végéig kötelezővé teszi a holttérfigyelő biztonsági rendszereket a nehéz tehergépjárműveken – HGV Ireland"
+    },
+    {
       "id": "6572d6ed225665d041bc6fe5",
       "title": "Alsace truck toll due to start on 1 January 2027 - HGV Ireland",
       "summary": "Alsace truck toll due to start on 1 January 2027 HGV Ireland",
@@ -132,7 +144,7 @@
       "summary": "Another Zimbabwean Truck Driver Dies In Austria After Germany Crash SA Trucker",
       "country": "EU",
       "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Litvánia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY1lpczdNY1BOdWZWQUswSUluU2Y5U2pFRWZzVTk5QUpVS2ZJUUhFYlQ5Snp0V3E4TDBCVTQ5TjBzcmFnSlBXQ3owZTJNMW5xSGdDT19FZG52QUUxNXhIbEc2dHJmNTdyUFVHUjhSSFpJSTBwNGtMSmNiclhROEwzWUh2UHNvTEHSAYcBQVVfeXFMUGNZaXM3TWNQTnVmVkFLMElJblNmOVNqRUVmc1U5OUFKVUtmSVFIRWJUOUp6dFdxOEwwQlU0OU4wc3JhZ0pQV0N6MGUyTTFucUhnQ09fRWRudkFFMTV4SGxHNnRyZjU3clBVR1I4UkhaSUkwcDRrTEpjYnJYUThMM1lIdlBzb0xB?oc=5",
       "published": "2026-11-27T14:03:18+00:00",
       "urgent": false,
@@ -214,18 +226,6 @@
       "title_hu": "A Solin–Klis út lezárása: éjszakai munkálatok és kerülőút – KarloBag.eu"
     },
     {
-      "id": "0dbc0c232150c3d7dddd9550",
-      "title": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers - HGV Ireland",
-      "summary": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW1xR0NhTno4a2hvWjB0bmJNdE1nLTk4Y0xZMVpoa05JNDZoNzlZZHNZMDNCNkNnS3BXUkFKMno5MmFkejdxRnctd1B0YWxDcVloeXRuYUNoSjBCZ2RCb3hTSGRWVDBSMzk5Ui1Hc19fLUlfa0tiRjNLTUxXOXR2cXkwZHUwXzg2TXk2bG95QVRRSFF4OUlQYll3TVU2dUNQUE5BSg?oc=5",
-      "published": "2026-11-27T09:24:40+00:00",
-      "urgent": false,
-      "title_hu": "Az Hibernia Line megszünteti a Cork–Boulogne kompjáratot, ami súlyos csapás a munsteri fuvarozóknak – HGV Ireland"
-    },
-    {
       "id": "99d1cd5f69d755cd890ac373",
       "title": "RTSS payments for September and October expected before Christmas - HGV Ireland",
       "summary": "RTSS payments for September and October expected before Christmas HGV Ireland",
@@ -250,12 +250,24 @@
       "title_hu": "A CLdN csatlakozik a Stenához az Ír-tengeren érvényes fuvardíjak december 1-jétől történő emelésében – HGV Ireland"
     },
     {
+      "id": "0dbc0c232150c3d7dddd9550",
+      "title": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers - HGV Ireland",
+      "summary": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW1xR0NhTno4a2hvWjB0bmJNdE1nLTk4Y0xZMVpoa05JNDZoNzlZZHNZMDNCNkNnS3BXUkFKMno5MmFkejdxRnctd1B0YWxDcVloeXRuYUNoSjBCZ2RCb3hTSGRWVDBSMzk5Ui1Hc19fLUlfa0tiRjNLTUxXOXR2cXkwZHUwXzg2TXk2bG95QVRRSFF4OUlQYll3TVU2dUNQUE5BSg?oc=5",
+      "published": "2026-11-27T09:24:40+00:00",
+      "urgent": false,
+      "title_hu": "Az Hibernia Line megszünteti a Cork–Boulogne kompjáratot, ami súlyos csapás a munsteri fuvarozóknak – HGV Ireland"
+    },
+    {
       "id": "2ab675acf73ce95c47e32b66",
       "title": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - БНР Новини",
       "summary": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings БНР Новини",
-      "country": "Szerbia",
+      "country": "Görögország",
       "category": "Határ",
-      "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Görögország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZHNpTnF2a1dBQmZJYlVtdm1mVms0NlI1TW00SllmS0tKY1A2eGZpampxclBWV1NzdGtHVmdtNFpfdmZiMDVRXzNJNGZ4cnVfekVoXzNST0RtSEdFMXlDWEtCd0dYNWo4ZGJGX2xpSS1GeUxwXzluSTFVcGxQWEt1SlNfd21yTEJXMURZclhJQTdiQUZaWnZuRnhtOGJiV0VNQ1lF?oc=5",
       "published": "2026-11-27T07:48:57+00:00",
       "urgent": false,
@@ -627,9 +639,9 @@
       "id": "f4e414bb5f660c9167cc961a",
       "title": "China and Europe: What will drive the green transition? - IRU | World Road Transport Organisation",
       "summary": "China and Europe: What will drive the green transition? IRU | World Road Transport Organisation",
-      "country": "Spanyolország",
+      "country": "Lengyelország",
       "category": "Egyéb",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaDljT0txeHUxOTI4LUZaUW5VSXJUdkV6YkhBeG53RkJCSW1uMHZ2Rktrc3RJV2U3bEhEZlpMNUt0V2dRYmtzRnJyOEJVSmdjUEl3SmhURmMzSW5QcFZMdE9YQW43U3phZWJrek1lRlp5WW03X3pwTm5QLUJfajlUSUVzS2RJb2o4a3h3U3RNVVUxV3lkTm9BUw?oc=5",
       "published": "2026-11-25T08:03:37+00:00",
       "urgent": false,
@@ -1229,19 +1241,6 @@
       "summary_hu": "Súlyos forgalmi zavar és útlezárás Small Heathben keletkezett tűz miatt https://www.birmingham-now.co.uk/"
     },
     {
-      "id": "90b2dc7f79f281d826bb4a11",
-      "title": "DFDS cancels Friday Rosslare–Dunkirk sailing as bad weather disrupts freight schedule - HGV Ireland",
-      "summary": "DFDS cancels Friday Rosslare–Dunkirk sailing as bad weather disrupts freight schedule HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOC15V3ZLX2lhdW90N3dMNHFrSlpPYVFXaUEtdXpjT012OWxSVjJYRlJFY2Y2TUhLY3JkbzJRNE1vUzVqNEVWaUdJNEYxMnV6eU5BeVZBTGJoN2VBamRCd0VET3V0S3dDWEM3UXBuQUsxazl6Y2xIR1pFYVZ2YTRIczRWQzJGbXY3bmIzbEh2ZzRyMkJXdzhHa0R4QTZiWmVVZ3VIZlM0UEIyQU8tZWJLbEdFYw?oc=5",
-      "published": "2026-11-20T07:00:26+00:00",
-      "urgent": false,
-      "title_hu": "A DFDS törli a pénteki Rosslare–Dunkerque járatot, mivel a rossz időjárás zavarja a teherfuvarozási menetrendet – HGV Ireland",
-      "summary_hu": "A DFDS törli a pénteki Rosslare–Dunkerque járatot, mivel a rossz időjárás zavart okoz a teherfuvarozási menetrendben HGV Írország"
-    },
-    {
       "id": "c056ffd7fa62cce420b38ceb",
       "title": "Black Friday marks weeks of increased pressure for fleets in Ireland according to Geotab - HGV Ireland",
       "summary": "Black Friday marks weeks of increased pressure for fleets in Ireland according to Geotab HGV Ireland",
@@ -1253,6 +1252,19 @@
       "urgent": false,
       "title_hu": "A Geotab szerint a Black Friday hetekig tartó fokozott nyomást jelent az írországi flották számára – HGV Ireland",
       "summary_hu": "A Geotab HGV Ireland szerint a Black Friday hetekig tartó fokozott nyomást jelent az írországi flották számára"
+    },
+    {
+      "id": "90b2dc7f79f281d826bb4a11",
+      "title": "DFDS cancels Friday Rosslare–Dunkirk sailing as bad weather disrupts freight schedule - HGV Ireland",
+      "summary": "DFDS cancels Friday Rosslare–Dunkirk sailing as bad weather disrupts freight schedule HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOC15V3ZLX2lhdW90N3dMNHFrSlpPYVFXaUEtdXpjT012OWxSVjJYRlJFY2Y2TUhLY3JkbzJRNE1vUzVqNEVWaUdJNEYxMnV6eU5BeVZBTGJoN2VBamRCd0VET3V0S3dDWEM3UXBuQUsxazl6Y2xIR1pFYVZ2YTRIczRWQzJGbXY3bmIzbEh2ZzRyMkJXdzhHa0R4QTZiWmVVZ3VIZlM0UEIyQU8tZWJLbEdFYw?oc=5",
+      "published": "2026-11-20T07:00:26+00:00",
+      "urgent": false,
+      "title_hu": "A DFDS törli a pénteki Rosslare–Dunkerque járatot, mivel a rossz időjárás zavarja a teherfuvarozási menetrendet – HGV Ireland",
+      "summary_hu": "A DFDS törli a pénteki Rosslare–Dunkerque járatot, mivel a rossz időjárás zavart okoz a teherfuvarozási menetrendben HGV Írország"
     },
     {
       "id": "e47c200acc9a80a6a697e1dc",
@@ -1360,7 +1372,7 @@
       "summary": "France: Road transport prices fell despite soaring diesel prices Upply",
       "country": "Franciaország",
       "category": "Üzemanyag",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZDY4RmZOcnQwMkhoUXJTbjg0WTREQ3hCdHBTbFVQdW5RbzVUQm1jTmFiWVdCV3YwTm5Xd09lX1lXeGlQM3NTcVQ0cU1VcDJhV2dDcG1xbWswLWllbTdWckZFZ3M0TXp6b3VEZ0xZTzdIaEZLYkpKLVg5YWZtWGd5eXBPWmVCZW56ZzhybDBSTG9uSW00R0kzTF91WFVBSXJra3fSAbIBQVVfeXFMTWZVcTBzZUk2akFWMTFoRFpkcHAwaDY0WGcyWENNdUh0WFVnaDh4ZVVOaXRGZEVFRU9sUVpfb0h6VlJvZ0ltMHBZbjY5OE55aDNWOWdsZlA4YjloU0JhTUNnUnZfTVZVaFVyRmlqck1LeXZ1WUZnQnQzVzRhNGtBbUhnX3RCOEtDRnB6S0NKclBnd2RPX3NSYTJjc0V3ajhuZEROaXRnRmpIMV9xR0dkYUtVdw?oc=5",
       "published": "2026-11-19T16:22:59+00:00",
       "urgent": false,
@@ -1396,7 +1408,7 @@
       "summary": "For the first time, a fully electric truck transports fruit and vegetables from Spain to Sweden Hortidaily",
       "country": "EU",
       "category": "Egyéb",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR0YxZnZaM1A1QzhkVFNvNVlUS0ZrTTVRWVJ6VkZJOTFYZHVudi1QOEFpbTRhdF9UZF9KQVJQVlpTTkFnS1h6a3p3VlJtZnhGN1J3MzliWUhHVV9ZZlZnUUR4OU9UZlBDbnhBRXVkVE5uY3YxU3hnSThJQW0xdGM2aG5iTmJTa2ZPSEpzVGlxMFl5bmdMTEJDd1czTnAxczNUSjNkcndDZWFWLUozOHZvdVotQnpDOHEzYlU2NTg5OEZvSWFXR2RHaFVlTWhCQ2RFenNLVg?oc=5",
       "published": "2026-11-19T12:46:36+00:00",
       "urgent": false,
@@ -1430,18 +1442,6 @@
       "summary_hu": "Útzárási aggályok, miközben az úthasználók választ keresnek a jelentős gázvezeték-építési munkálatokra Beccles & Bungay Journal"
     },
     {
-      "id": "5fd3920b5f7781d464796570",
-      "title": "Irish hauliers face cash flow crisis with no date for fuel support payments - HGV Ireland",
-      "summary": "Irish hauliers face cash flow crisis with no date for fuel support payments HGV Ireland",
-      "country": "Írország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTG5CVVozYV9WRWQwR1kzOHhVZUs3d0ZpQnFDcjVfelNEWVF5VmVpWDRBQ2V6VUV0SGs2WEgtSmFJWHV4d0lfU3laNTc2LU5wbEtvUWwxaHFEZGFfM3EzT3dXckhDN2VxXzFiRTBhcmxZdDZTU1pLUVNTTnFUdG15OUdlMHpFem9OU0pjZDhkNUszQU94UGRseFRTRU5NUWRDUWlWOERB?oc=5",
-      "published": "2026-11-19T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Az ír fuvarozók pénzforgalmi válsággal néznek szembe, és nincs kitűzve az üzemanyag-támogatási kifizetések dátuma – HGV Ireland"
-    },
-    {
       "id": "a40c768d8b66b85110c1b73d",
       "title": "Sixteen foreign citizens, hidden in a truck with food storage containers - World Border Security Congress",
       "summary": "Sixteen foreign citizens, hidden in a truck with food storage containers World Border Security Congress",
@@ -1468,16 +1468,16 @@
       "summary_hu": "A dízelüzemanyag árának emelkedésével az ingyenes tömegközlekedés és a kerékpárkölcsönzés előnyös lehet az ingázók egészsége és pénzügyei szempontjából The Conversation"
     },
     {
-      "id": "c3e2bf738c6eb83c6f5d327d",
-      "title": "Bogotá protests raise road freight disruption risks in Colombia - Kuehne+Nagel",
-      "summary": "Bogotá protests raise road freight disruption risks in Colombia Kuehne+Nagel",
-      "country": "Olaszország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT1diVkVXeUlXSG15MmZSNG1YYTRDb0tURlg0ME13WGdWNDczZWZsSXlfS1VvWC1wZjk3dkhCb1FfVVluUGdLOVlucVdzT09nUkU0WVZQTXRKeFhwTVVZLWVWcTFzWG9ORnU3eFZDU3VoV3dHMUdnb0Uxd0xSUDN1c0pDZlV4UHlXRm9iV1B6QWQ?oc=5",
+      "id": "5fd3920b5f7781d464796570",
+      "title": "Irish hauliers face cash flow crisis with no date for fuel support payments - HGV Ireland",
+      "summary": "Irish hauliers face cash flow crisis with no date for fuel support payments HGV Ireland",
+      "country": "Írország",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQTG5CVVozYV9WRWQwR1kzOHhVZUs3d0ZpQnFDcjVfelNEWVF5VmVpWDRBQ2V6VUV0SGs2WEgtSmFJWHV4d0lfU3laNTc2LU5wbEtvUWwxaHFEZGFfM3EzT3dXckhDN2VxXzFiRTBhcmxZdDZTU1pLUVNTTnFUdG15OUdlMHpFem9OU0pjZDhkNUszQU94UGRseFRTRU5NUWRDUWlWOERB?oc=5",
       "published": "2026-11-19T08:00:00+00:00",
       "urgent": false,
-      "title_hu": "A bogotái tüntetések növelik a közúti árufuvarozást érintő fennakadások kockázatát Kolumbiában – Kuehne+Nagel"
+      "title_hu": "Az ír fuvarozók pénzforgalmi válsággal néznek szembe, és nincs kitűzve az üzemanyag-támogatási kifizetések dátuma – HGV Ireland"
     },
     {
       "id": "bd62be025ab00419476364a8",
@@ -1490,6 +1490,18 @@
       "published": "2026-11-19T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Portugália: A kormány célja a dízel- és a benzinhasználat csökkentése a közlekedésben – Macau Business"
+    },
+    {
+      "id": "c3e2bf738c6eb83c6f5d327d",
+      "title": "Bogotá protests raise road freight disruption risks in Colombia - Kuehne+Nagel",
+      "summary": "Bogotá protests raise road freight disruption risks in Colombia Kuehne+Nagel",
+      "country": "Olaszország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT1diVkVXeUlXSG15MmZSNG1YYTRDb0tURlg0ME13WGdWNDczZWZsSXlfS1VvWC1wZjk3dkhCb1FfVVluUGdLOVlucVdzT09nUkU0WVZQTXRKeFhwTVVZLWVWcTFzWG9ORnU3eFZDU3VoV3dHMUdnb0Uxd0xSUDN1c0pDZlV4UHlXRm9iV1B6QWQ?oc=5",
+      "published": "2026-11-19T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "A bogotái tüntetések növelik a közúti árufuvarozást érintő fennakadások kockázatát Kolumbiában – Kuehne+Nagel"
     },
     {
       "id": "1e86fcb64b903315283a735d",
@@ -1601,18 +1613,6 @@
       "title_hu": "Atlas Arteria (ASX:ALX): Útdíjas útszakaszokra vonatkozó koncessziók és 2026-os működési prioritások – Kalkine"
     },
     {
-      "id": "17822065ad87cd1d95b4ffd0",
-      "title": "Sallaum adds inland vehicle storage and customs capacity - Freight News",
-      "summary": "Sallaum adds inland vehicle storage and customs capacity Freight News",
-      "country": "Belgium",
-      "category": "Határ",
-      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnpuMXJ1bEJIdjloWks5dF9zT0hiRmQ4clJ1N1psTzlyc2lLX0tyVmxCbG5mMVU5N1I4ODk5cGpkMHNtYzMtalFFSjRNYVkxUmViZmZ0TzhaQjNnd2JZSlEtYUdBX1daSGZ1b3ZzYm9YN3dSdENFY1hXQTNfLXF1TnNLNDRsbmpBTlBSNHlyWUVYaTl2?oc=5",
-      "published": "2026-11-18T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A Sallaum bővíti a szárazföldi járműtárolási és vámkezelési kapacitását – Szállítmányozási hírek"
-    },
-    {
       "id": "473ead1b2dad9573716bde24",
       "title": "Garfield Road East - Piccadilly Street to Windsor Road - Transport for NSW",
       "summary": "Garfield Road East - Piccadilly Street to Windsor Road Transport for NSW",
@@ -1647,6 +1647,18 @@
       "published": "2026-11-18T08:00:00+00:00",
       "urgent": false,
       "title_hu": "A tehergépjármű-gyártók ötéves halasztást kérnek az Euro 7 fékből származó kibocsátásra vonatkozó szabályok tekintetében – HGV Ireland"
+    },
+    {
+      "id": "17822065ad87cd1d95b4ffd0",
+      "title": "Sallaum adds inland vehicle storage and customs capacity - Freight News",
+      "summary": "Sallaum adds inland vehicle storage and customs capacity Freight News",
+      "country": "Belgium",
+      "category": "Határ",
+      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnpuMXJ1bEJIdjloWks5dF9zT0hiRmQ4clJ1N1psTzlyc2lLX0tyVmxCbG5mMVU5N1I4ODk5cGpkMHNtYzMtalFFSjRNYVkxUmViZmZ0TzhaQjNnd2JZSlEtYUdBX1daSGZ1b3ZzYm9YN3dSdENFY1hXQTNfLXF1TnNLNDRsbmpBTlBSNHlyWUVYaTl2?oc=5",
+      "published": "2026-11-18T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "A Sallaum bővíti a szárazföldi járműtárolási és vámkezelési kapacitását – Szállítmányozási hírek"
     },
     {
       "id": "d5ac6724eaa2ffef430a04b7",
@@ -1793,7 +1805,7 @@
       "summary": "Night-time truck bans in Austria and on the A12 have different hours and exemptions trafficban.com",
       "country": "Ausztria",
       "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5fMDB6VlZQTVJjdDBiYzNGTnRZUU9tZ1AwTDJ3RDBBbFdDYjVURjdKTWlfdndHdG9nY3l0NlU2LTlPOUxkT1M1ekprMnFKZw?oc=5",
       "published": "2026-11-17T08:00:00+00:00",
       "urgent": false,
@@ -3714,28 +3726,11 @@
       "published": "2026-11-03T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Teherautóból kiömlött anyag miatt egy embert kórházba kellett szállítani – CTV News"
-    },
-    {
-      "id": "6d38b049d97fb293284180fd",
-      "title": "Truck manufacturers seek a Euro 7 delay - HGV Ireland",
-      "summary": "Truck manufacturers seek a Euro 7 delay HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzeFNKWE11QmFOVElLd1ZON3BWMmlkTmkyOW5TR2tQQjJ2VUpDYkI2cTNBRzdlamRmQzZIUl80Y2dpQUFWN2ZXeE85WDVnQ1kyQUxUM1FOUU9YWkw0bEpYZkYtODJMRVJUSHp6Z0x5MFJ3Y25Uemc?oc=5",
-      "published": "2026-11-02T11:02:58+00:00",
-      "urgent": false,
-      "title_hu": "A tehergépjármű-gyártók az Euro 7 bevezetésének késleltetését szeretnék elérni – HGV Ireland"
     }
   ],
-  "updated_at": "2026-11-29T09:11:09.117237+00:00",
-  "sources_ok": 30,
+  "updated_at": "2026-11-29T10:12:13.525505+00:00",
+  "sources_ok": 34,
   "sources_total": 34,
-  "sources_failed": [
-    "Google News RSS – Csehország fuvarozás",
-    "Google News RSS – Olaszország fuvarozás",
-    "Google News RSS – Portugália fuvarozás",
-    "Google News RSS – Svédország fuvarozás"
-  ],
+  "sources_failed": [],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
