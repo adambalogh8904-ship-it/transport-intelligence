@@ -43,7 +43,7 @@
       "summary": "Heavy truck traffic to Türkiye through two border crossings ᐉ News from Fakti.bg - Bulgaria Fakti.bg",
       "country": "Bulgária",
       "category": "Határ",
-      "source": "Google News RSS – Görögország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWnZZZzZ0WVJNOTRpc3RVbmlIbVY1X1RIeXRLY0VYQTZmR2pXQTBvT0MzdGpINUh3MHhjbURKdG9PYnBzbHE2TGV4bm4tV0dKemNQR1FVeDhwcVoxZ2p2ZjdmSUJsaEdHZjVNN25zQVkzRWl0TTdwRlljeFBZRXZMajh2am9PVVRiWVF1X1B0Rm5raHZQc0tDem5BRkhpcmd2blE?oc=5",
       "published": "2026-11-29T07:41:00+00:00",
       "urgent": false,
@@ -252,18 +252,6 @@
       "title_hu": "A Solin–Klis út lezárása: éjszakai munkálatok és kerülőút – KarloBag.eu"
     },
     {
-      "id": "0dbc0c232150c3d7dddd9550",
-      "title": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers - HGV Ireland",
-      "summary": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW1xR0NhTno4a2hvWjB0bmJNdE1nLTk4Y0xZMVpoa05JNDZoNzlZZHNZMDNCNkNnS3BXUkFKMno5MmFkejdxRnctd1B0YWxDcVloeXRuYUNoSjBCZ2RCb3hTSGRWVDBSMzk5Ui1Hc19fLUlfa0tiRjNLTUxXOXR2cXkwZHUwXzg2TXk2bG95QVRRSFF4OUlQYll3TVU2dUNQUE5BSg?oc=5",
-      "published": "2026-11-27T09:24:40+00:00",
-      "urgent": false,
-      "title_hu": "Az Hibernia Line megszünteti a Cork–Boulogne kompjáratot, ami súlyos csapás a munsteri fuvarozóknak – HGV Ireland"
-    },
-    {
       "id": "99d1cd5f69d755cd890ac373",
       "title": "RTSS payments for September and October expected before Christmas - HGV Ireland",
       "summary": "RTSS payments for September and October expected before Christmas HGV Ireland",
@@ -286,6 +274,18 @@
       "published": "2026-11-27T09:24:40+00:00",
       "urgent": false,
       "title_hu": "A CLdN csatlakozik a Stenához az Ír-tengeren érvényes fuvardíjak december 1-jétől történő emelésében – HGV Ireland"
+    },
+    {
+      "id": "0dbc0c232150c3d7dddd9550",
+      "title": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers - HGV Ireland",
+      "summary": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW1xR0NhTno4a2hvWjB0bmJNdE1nLTk4Y0xZMVpoa05JNDZoNzlZZHNZMDNCNkNnS3BXUkFKMno5MmFkejdxRnctd1B0YWxDcVloeXRuYUNoSjBCZ2RCb3hTSGRWVDBSMzk5Ui1Hc19fLUlfa0tiRjNLTUxXOXR2cXkwZHUwXzg2TXk2bG95QVRRSFF4OUlQYll3TVU2dUNQUE5BSg?oc=5",
+      "published": "2026-11-27T09:24:40+00:00",
+      "urgent": false,
+      "title_hu": "Az Hibernia Line megszünteti a Cork–Boulogne kompjáratot, ami súlyos csapás a munsteri fuvarozóknak – HGV Ireland"
     },
     {
       "id": "3b6b2c29df0404f5ed4525ae",
@@ -689,9 +689,9 @@
       "id": "f4e414bb5f660c9167cc961a",
       "title": "China and Europe: What will drive the green transition? - IRU | World Road Transport Organisation",
       "summary": "China and Europe: What will drive the green transition? IRU | World Road Transport Organisation",
-      "country": "Franciaország",
+      "country": "Spanyolország",
       "category": "Egyéb",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaDljT0txeHUxOTI4LUZaUW5VSXJUdkV6YkhBeG53RkJCSW1uMHZ2Rktrc3RJV2U3bEhEZlpMNUt0V2dRYmtzRnJyOEJVSmdjUEl3SmhURmMzSW5QcFZMdE9YQW43U3phZWJrek1lRlp5WW03X3pwTm5QLUJfajlUSUVzS2RJb2o4a3h3U3RNVVUxV3lkTm9BUw?oc=5",
       "published": "2026-11-25T08:03:37+00:00",
       "urgent": false,
@@ -1398,7 +1398,7 @@
       "summary": "France: Road transport prices fell despite soaring diesel prices Upply",
       "country": "Franciaország",
       "category": "Üzemanyag",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZDY4RmZOcnQwMkhoUXJTbjg0WTREQ3hCdHBTbFVQdW5RbzVUQm1jTmFiWVdCV3YwTm5Xd09lX1lXeGlQM3NTcVQ0cU1VcDJhV2dDcG1xbWswLWllbTdWckZFZ3M0TXp6b3VEZ0xZTzdIaEZLYkpKLVg5YWZtWGd5eXBPWmVCZW56ZzhybDBSTG9uSW00R0kzTF91WFVBSXJra3fSAbIBQVVfeXFMTWZVcTBzZUk2akFWMTFoRFpkcHAwaDY0WGcyWENNdUh0WFVnaDh4ZVVOaXRGZEVFRU9sUVpfb0h6VlJvZ0ltMHBZbjY5OE55aDNWOWdsZlA4YjloU0JhTUNnUnZfTVZVaFVyRmlqck1LeXZ1WUZnQnQzVzRhNGtBbUhnX3RCOEtDRnB6S0NKclBnd2RPX3NSYTJjc0V3ajhuZEROaXRnRmpIMV9xR0dkYUtVdw?oc=5",
       "published": "2026-11-19T16:22:59+00:00",
       "urgent": false,
@@ -1468,6 +1468,19 @@
       "summary_hu": "Útzárási aggályok, miközben az úthasználók választ keresnek a jelentős gázvezeték-építési munkálatokra Beccles & Bungay Journal"
     },
     {
+      "id": "ad62ddbe8ad8f68917745950",
+      "title": "As diesel prices spike, free public transport and bike hire can be beneficial for commuters’ health and their finances - The Conversation",
+      "summary": "As diesel prices spike, free public transport and bike hire can be beneficial for commuters’ health and their finances The Conversation",
+      "country": "Franciaország",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQzVxN1NhUFVJS0ZaaS1OamZHUmR2dUZQNWVxdkdPSE5Kd0RQQUx6YXJRV0dfbDlpa2E2TXdPMU9SU01WTDZYX2tyYnl5OUtZY2QzQVFDaHY2RWQ3RTRGdDd6OEdVcENLdzRQcmZZYlN4dTRFVE1RVEZuREp6RktzU0hQU1JMZDlrT0haTGRjaWJfaEsxRGMwcmJBOWpYdDJobWVXTk9kWS1iNDNCVDFNUVZjT1AzZkFScVhNWE1aVzZwdEN2QW82ZUhpUEU2dG1aVGZfQW1VWmVIcklLMGpoMmxub2Fidw?oc=5",
+      "published": "2026-11-19T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "A dízelüzemanyag-árak emelkedésével az ingyenes tömegközlekedés és a kerékpárkölcsönzés előnyös lehet az ingázók egészsége és pénzügyei szempontjából – The Conversation",
+      "summary_hu": "A dízelüzemanyag árának emelkedésével az ingyenes tömegközlekedés és a kerékpárkölcsönzés előnyös lehet az ingázók egészsége és pénzügyei szempontjából The Conversation"
+    },
+    {
       "id": "5fd3920b5f7781d464796570",
       "title": "Irish hauliers face cash flow crisis with no date for fuel support payments - HGV Ireland",
       "summary": "Irish hauliers face cash flow crisis with no date for fuel support payments HGV Ireland",
@@ -1515,19 +1528,6 @@
       "urgent": false,
       "title_hu": "Tizenhat külföldi állampolgár rejtőzött egy élelmiszer-tároló konténereket szállító teherautóban – World Border Security Congress",
       "summary_hu": "Tizenhat külföldi állampolgár rejtőzött egy élelmiszer-tároló konténereket szállító teherautóban World Border Security Congress"
-    },
-    {
-      "id": "ad62ddbe8ad8f68917745950",
-      "title": "As diesel prices spike, free public transport and bike hire can be beneficial for commuters’ health and their finances - The Conversation",
-      "summary": "As diesel prices spike, free public transport and bike hire can be beneficial for commuters’ health and their finances The Conversation",
-      "country": "Franciaország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQzVxN1NhUFVJS0ZaaS1OamZHUmR2dUZQNWVxdkdPSE5Kd0RQQUx6YXJRV0dfbDlpa2E2TXdPMU9SU01WTDZYX2tyYnl5OUtZY2QzQVFDaHY2RWQ3RTRGdDd6OEdVcENLdzRQcmZZYlN4dTRFVE1RVEZuREp6RktzU0hQU1JMZDlrT0haTGRjaWJfaEsxRGMwcmJBOWpYdDJobWVXTk9kWS1iNDNCVDFNUVZjT1AzZkFScVhNWE1aVzZwdEN2QW82ZUhpUEU2dG1aVGZfQW1VWmVIcklLMGpoMmxub2Fidw?oc=5",
-      "published": "2026-11-19T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A dízelüzemanyag-árak emelkedésével az ingyenes tömegközlekedés és a kerékpárkölcsönzés előnyös lehet az ingázók egészsége és pénzügyei szempontjából – The Conversation",
-      "summary_hu": "A dízelüzemanyag árának emelkedésével az ingyenes tömegközlekedés és a kerékpárkölcsönzés előnyös lehet az ingázók egészsége és pénzügyei szempontjából The Conversation"
     },
     {
       "id": "1e86fcb64b903315283a735d",
@@ -2110,6 +2110,18 @@
       "title_hu": "Több mint 50 vállalat szólít fel az EU határozottabb fellépésére a tehergépjárművek villamosításával kapcsolatban – Reuters"
     },
     {
+      "id": "d1e0e083393273a9fed72a5e",
+      "title": "Update on major Essex road closure as drivers face 40-minute diversion - Clacton Gazette",
+      "summary": "Update on major Essex road closure as drivers face 40-minute diversion Clacton Gazette",
+      "country": "Spanyolország",
+      "category": "Útlezárás",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM1BpWWUyWGVsTEZ4RThZMjNpSFNaNkV0Ri1MbDZQX2ZjUEVoZWQtNk9ZNVM2SDQtU3RFYm5SQWZDQXV0NzExVEY3S1FRRHFIZEFLeVVJLVNUWEI0X2xPeVJjV196dGF5U3VnRzlXNGlObEdWbFo0R19sd1ZPV25VemcxLVp0cWFyMmVLVVdSenNSS1NtMXBNOUFLSkFtU2ZWN3c?oc=5",
+      "published": "2026-11-15T17:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Friss információk az Essexben található főút lezárásáról, mivel a járművezetőknek 40 perces kerülővel kell számolniuk – Clacton Gazette"
+    },
+    {
       "id": "cd581763d74d13e9d97588fa",
       "title": "Update on major Essex road closure as drivers face 40-minute diversion - Witham and Braintree Times",
       "summary": "Update on major Essex road closure as drivers face 40-minute diversion Witham and Braintree Times",
@@ -2121,18 +2133,6 @@
       "urgent": false,
       "title_hu": "Friss információk az Essexben található főút lezárásáról, mivel a járművezetőknek 40 perces kerülővel kell számolniuk – Witham and Braintree Times",
       "summary_hu": "Friss információk az Essexben található főút lezárásáról, mivel a sofőröknek 40 perces kerülővel kell számolniuk – Witham and Braintree Times"
-    },
-    {
-      "id": "d1e0e083393273a9fed72a5e",
-      "title": "Update on major Essex road closure as drivers face 40-minute diversion - Clacton Gazette",
-      "summary": "Update on major Essex road closure as drivers face 40-minute diversion Clacton Gazette",
-      "country": "Spanyolország",
-      "category": "Útlezárás",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM1BpWWUyWGVsTEZ4RThZMjNpSFNaNkV0Ri1MbDZQX2ZjUEVoZWQtNk9ZNVM2SDQtU3RFYm5SQWZDQXV0NzExVEY3S1FRRHFIZEFLeVVJLVNUWEI0X2xPeVJjV196dGF5U3VnRzlXNGlObEdWbFo0R19sd1ZPV25VemcxLVp0cWFyMmVLVVdSenNSS1NtMXBNOUFLSkFtU2ZWN3c?oc=5",
-      "published": "2026-11-15T17:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Friss információk az Essexben található főút lezárásáról, mivel a járművezetőknek 40 perces kerülővel kell számolniuk – Clacton Gazette"
     },
     {
       "id": "39c663fef255c1613fc52acf",
@@ -3730,7 +3730,7 @@
       "title_hu": "Magyarország változtatásokat tervez a tehergépjárművek közlekedési tilalmaival és a tranzitforgalomra vonatkozó szabályokkal kapcsolatban – trafficban.com"
     }
   ],
-  "updated_at": "2026-11-29T15:04:27.286948+00:00",
+  "updated_at": "2026-11-29T16:05:47.252185+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
