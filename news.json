@@ -9,7 +9,8 @@
       "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOFEtak9qckd0Y216aV9QcHlMa3BRdlI5Ym9nOUEtUjJjbE90U2IxWHR3Mm9ZWUY2bmZwLWJyUm56alpPbzc1N0RpbkZaaDNuM21mZm1LT0NxWUtrY083R3lGN3dLeUZ5NVFPNXRscTY1T0VUSi1Oek81WWlZTWpqUnRLMA?oc=5",
       "published": "2026-11-30T04:04:28+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "A Scania R550 fogyasztja a legkevesebb dízelt a teherautóteszten – Wisevoter"
     },
     {
       "id": "b30cab2e0aaf31c8c9ec13a3",
@@ -69,7 +70,9 @@
       "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOG5lbE5xRE1rMDdnVGJVMjFrN3RuaFpjeERWU3MtbjVYZi1kWWp2bEstZHFvZnlyUXRwUUdJNm5BRDNlc0xUTndqMURDd0pkT0ZHYTVLMXFoVklCaWZ2aVNoN2xwVE5WSjNvYkpwbEt6QnhqZk1fSWJPZl9SQkJfclhfLXhuejRMeWMtWWRBWkVTMHF0WVYyaGhMVGQ?oc=5",
       "published": "2026-11-29T07:41:00+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Nagy tehergépjármű-forgalom Törökország felé két határátkelőn ᐉ Hírek a Fakti.bg-ről – Bulgária – Fakti.bg",
+      "summary_hu": "Nagy tehergépjármű-forgalom Törökország felé két határátkelőn keresztül ᐉ Hírek a Fakti.bg-ről – Bulgária Fakti.bg"
     },
     {
       "id": "8b159bb3add2d5f323d23918",
@@ -375,9 +378,9 @@
       "id": "2ab675acf73ce95c47e32b66",
       "title": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - БНР Новини",
       "summary": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings БНР Новини",
-      "country": "Görögország",
+      "country": "Bulgária",
       "category": "Határ",
-      "source": "Google News RSS – Görögország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZHNpTnF2a1dBQmZJYlVtdm1mVms0NlI1TW00SllmS0tKY1A2eGZpampxclBWV1NzdGtHVmdtNFpfdmZiMDVRXzNJNGZ4cnVfekVoXzNST0RtSEdFMXlDWEtCd0dYNWo4ZGJGX2xpSS1GeUxwXzluSTFVcGxQWEt1SlNfd21yTEJXMURZclhJQTdiQUZaWnZuRnhtOGJiV0VNQ1lF?oc=5",
       "published": "2026-11-27T07:48:57+00:00",
       "urgent": false,
@@ -389,7 +392,7 @@
       "summary": "France publishes guide on indexing road transport prices to energy costs energynews.pro",
       "country": "Franciaország",
       "category": "Egyéb",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMGV4WFBTeVo1eDJiekwtXzgySWlWMjFHdkJna3I4LUN6TmVZN0V4VnpmczBDZ0JUOVowWW13M2dtODBZdTcyWmlNRmwtTEdBTm1weGZYbjlubEFNZWR4UWhTeXF0NmRUUmdSaWRpM2hBVFdZYVJyZ2hxZEQzdzFKQjU2eUFtSkxCNWh0MDBHR1pQLWRzb0VJUVJGZEZ3V3M?oc=5",
       "published": "2026-11-27T07:34:44+00:00",
       "urgent": false,
@@ -761,9 +764,9 @@
       "id": "f4e414bb5f660c9167cc961a",
       "title": "China and Europe: What will drive the green transition? - IRU | World Road Transport Organisation",
       "summary": "China and Europe: What will drive the green transition? IRU | World Road Transport Organisation",
-      "country": "Spanyolország",
+      "country": "Németország",
       "category": "Egyéb",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaDljT0txeHUxOTI4LUZaUW5VSXJUdkV6YkhBeG53RkJCSW1uMHZ2Rktrc3RJV2U3bEhEZlpMNUt0V2dRYmtzRnJyOEJVSmdjUEl3SmhURmMzSW5QcFZMdE9YQW43U3phZWJrek1lRlp5WW03X3pwTm5QLUJfajlUSUVzS2RJb2o4a3h3U3RNVVUxV3lkTm9BUw?oc=5",
       "published": "2026-11-25T08:03:37+00:00",
       "urgent": false,
@@ -1278,18 +1281,6 @@
       "summary_hu": "A Zenobē kiterjeszti az elektromos közlekedés szolgáltatásként (Electric Transport-as-a-Service) kínálatát Németországra, az elektromos buszok és teherautók flottáit célozva meg Sustainable Bus"
     },
     {
-      "id": "27ce05564178a521213ed548",
-      "title": "Transport fuel truck crashes near Trenton, fire closes Highway 401 eastbound - CTV News",
-      "summary": "Transport fuel truck crashes near Trenton, fire closes Highway 401 eastbound CTV News",
-      "country": "Csehország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Csehország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ2dKN0NULUdQcEhSOTk2d2c5bkVwckFJMU9QR01rN0lzR2lFVWtfY0lndlNmSzRSTGtGUjNTOGpfbVQ1MUE2S3VZUXVYUXM3aVNpMkcyZENWck54V1F0VEhJNnpMOEpXaTRGT0NDdnctbmJGS2JBakRIZ3BnemtNdmI5ai0wbGg3LXo4Xzgycm90VUpzT1RBUFh4cktXNm1nU3pfbFBpTmZFR045SmRhcG54aWRaZlUtb0N3dl9GOGtLUG9jVkd4MkZOX3V1WWs?oc=5",
-      "published": "2026-11-20T13:46:50+00:00",
-      "urgent": false,
-      "title_hu": "Üzemanyag-szállító tartálykocsi balesete Trenton közelében, a tűz miatt lezárták a 401-es autópályát kelet felé – CTV News"
-    },
-    {
       "id": "a87600c22acb7541fba8bca7",
       "title": "Appeal for witnesses after motorcyclist seriously injured in Totton collision Police are appealing for witnesses and dash cam footage following a serious road traffic collision involving two cars, a van and a motorcycle in Totton. Officers were called at 5.12pm on Thursday, 19 November, following reports of a collision on the A326. The motorcyclist, a man in his 20s from Dibden Purlieu, suffered serious leg injuries in the incident. He was taken to hospital by South Central Ambulance Service. A road closure was put in place while emergency services attended the scene, with the road reopening shortly before 9pm. Police are now urging anyone who witnessed the collision, or who may have relevant information or dash cam footage, to come forward. Anyone with information is asked to call 101, quoting incident reference 44260567930. - Facebook",
       "summary": "Appeal for witnesses after motorcyclist seriously injured in Totton collision Police are appealing for witnesses and dash cam footage following a serious road traffic collision involving two cars, a van and a motorcycle in Totton. Officers were called at 5.12pm on Thursday, 19 November, following reports of a collision on the A326. The motorcyclist, a man in his 20s from Dibden Purlieu, suffered serious leg injuries in the incident. He was taken to hospital by South Central Ambulance Service. A road closure was put in place while emergency services attended the scene, with the road reopening shortly before 9pm. Police are now urging anyone who witnessed the collision, or who may have relevant information or dash cam footage, to come forward. Anyone with information is asked to call 101, quoting incident reference 44260567930. Facebook",
@@ -1337,6 +1328,18 @@
       "urgent": false,
       "title_hu": "Súlyos forgalmi zavar és útzár Small Heathben keletkezett tűz miatt – https://www.birmingham-now.co.uk/",
       "summary_hu": "Súlyos forgalmi zavar és útlezárás Small Heathben keletkezett tűz miatt https://www.birmingham-now.co.uk/"
+    },
+    {
+      "id": "27ce05564178a521213ed548",
+      "title": "Transport fuel truck crashes near Trenton, fire closes Highway 401 eastbound - CTV News",
+      "summary": "Transport fuel truck crashes near Trenton, fire closes Highway 401 eastbound CTV News",
+      "country": "Fehéroroszország",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ2dKN0NULUdQcEhSOTk2d2c5bkVwckFJMU9QR01rN0lzR2lFVWtfY0lndlNmSzRSTGtGUjNTOGpfbVQ1MUE2S3VZUXVYUXM3aVNpMkcyZENWck54V1F0VEhJNnpMOEpXaTRGT0NDdnctbmJGS2JBakRIZ3BnemtNdmI5ai0wbGg3LXo4Xzgycm90VUpzT1RBUFh4cktXNm1nU3pfbFBpTmZFR045SmRhcG54aWRaZlUtb0N3dl9GOGtLUG9jVkd4MkZOX3V1WWs?oc=5",
+      "published": "2026-11-20T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Üzemanyag-szállító tartálykocsi balesete Trenton közelében, a tűz miatt lezárták a 401-es autópályát kelet felé – CTV News"
     },
     {
       "id": "d45f2e43e36766a0322e9722",
@@ -1470,7 +1473,7 @@
       "summary": "France: Road transport prices fell despite soaring diesel prices Upply",
       "country": "Franciaország",
       "category": "Üzemanyag",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZDY4RmZOcnQwMkhoUXJTbjg0WTREQ3hCdHBTbFVQdW5RbzVUQm1jTmFiWVdCV3YwTm5Xd09lX1lXeGlQM3NTcVQ0cU1VcDJhV2dDcG1xbWswLWllbTdWckZFZ3M0TXp6b3VEZ0xZTzdIaEZLYkpKLVg5YWZtWGd5eXBPWmVCZW56ZzhybDBSTG9uSW00R0kzTF91WFVBSXJra3fSAbIBQVVfeXFMTWZVcTBzZUk2akFWMTFoRFpkcHAwaDY0WGcyWENNdUh0WFVnaDh4ZVVOaXRGZEVFRU9sUVpfb0h6VlJvZ0ltMHBZbjY5OE55aDNWOWdsZlA4YjloU0JhTUNnUnZfTVZVaFVyRmlqck1LeXZ1WUZnQnQzVzRhNGtBbUhnX3RCOEtDRnB6S0NKclBnd2RPX3NSYTJjc0V3ajhuZEROaXRnRmpIMV9xR0dkYUtVdw?oc=5",
       "published": "2026-11-19T16:22:59+00:00",
       "urgent": false,
@@ -1540,18 +1543,6 @@
       "title_hu": "Az ír fuvarozók pénzforgalmi válsággal néznek szembe, és nincs kitűzve az üzemanyag-támogatási kifizetések dátuma – HGV Ireland"
     },
     {
-      "id": "bd62be025ab00419476364a8",
-      "title": "Portugal: Government aims to reduce diesel, petrol use in transport - Macau Business",
-      "summary": "Portugal: Government aims to reduce diesel, petrol use in transport Macau Business",
-      "country": "Portugália",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Portugália fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGF4OTdVLVpMdEttblBRdENoNlR1YkRlR1RkR1RGay1yb3pSUjk4UWdSVHVZOXZiOUpTU3lKZWFieG85a2x0MXhjNEM2dE5xaWlrcWJLb2hmQUJmR3JFWTZJQm0wVDNjanRUcTl1X2ZQaGlSVFBZUnhXUy0zUlZuRE84SXU0ZDZEdXhfTF9VZ05aOEhEelVJ?oc=5",
-      "published": "2026-11-19T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Portugália: A kormány célja a dízel- és a benzinhasználat csökkentése a közlekedésben – Macau Business"
-    },
-    {
       "id": "a40c768d8b66b85110c1b73d",
       "title": "Sixteen foreign citizens, hidden in a truck with food storage containers - World Border Security Congress",
       "summary": "Sixteen foreign citizens, hidden in a truck with food storage containers World Border Security Congress",
@@ -1563,6 +1554,18 @@
       "urgent": false,
       "title_hu": "Tizenhat külföldi állampolgár rejtőzött egy élelmiszer-tároló konténereket szállító teherautóban – World Border Security Congress",
       "summary_hu": "Tizenhat külföldi állampolgár rejtőzött egy élelmiszer-tároló konténereket szállító teherautóban World Border Security Congress"
+    },
+    {
+      "id": "bd62be025ab00419476364a8",
+      "title": "Portugal: Government aims to reduce diesel, petrol use in transport - Macau Business",
+      "summary": "Portugal: Government aims to reduce diesel, petrol use in transport Macau Business",
+      "country": "Portugália",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Portugália fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGF4OTdVLVpMdEttblBRdENoNlR1YkRlR1RkR1RGay1yb3pSUjk4UWdSVHVZOXZiOUpTU3lKZWFieG85a2x0MXhjNEM2dE5xaWlrcWJLb2hmQUJmR3JFWTZJQm0wVDNjanRUcTl1X2ZQaGlSVFBZUnhXUy0zUlZuRE84SXU0ZDZEdXhfTF9VZ05aOEhEelVJ?oc=5",
+      "published": "2026-11-19T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Portugália: A kormány célja a dízel- és a benzinhasználat csökkentése a közlekedésben – Macau Business"
     },
     {
       "id": "da3a6b5414c21b2c4eded9f6",
@@ -1946,6 +1949,18 @@
       "published": "2026-11-17T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Az IRHA téli vezetési tanácsokat ad a fuvarozóknak – HGV Ireland"
+    },
+    {
+      "id": "b6e3701677ab7130b6c25477",
+      "title": "Truck Swerves to Avoid Cyclist Near Zhabinka: Two People Killed - REFORM.news",
+      "summary": "Truck Swerves to Avoid Cyclist Near Zhabinka: Two People Killed REFORM.news",
+      "country": "Fehéroroszország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOWk2Vk5HbE1iTTduZ0ZkdUVidVhhekpiQTJJYThCOVlMQl9IdHRiSVRPLWNUQUhlSVdoVDZ1WVdxQmx4cHpnYjRTcDlNYnNyNWdKTzZ2OERXRnFZb1ZXbDlJOGFham9zdEVjVHRvWTB6LTd1WEE3cFE1VjRYeEtBaEUzaE40dmZuZ1lySjZqTdIBlAFBVV95cUxNTEt5T1NsTXh0ZjhLWDUzN2pLbGk4bVZrZklBMHRsVHBFX2RDU3dWV1JqZDMxaVhocGhRMXVzc0RtbWJHc1JyQVZ0dThkZTlWRExVWkZwOVV1aG11eWFwQTlJeWhwR3dOMVR4NjFnYU9sV1g0NU1oS1M1VWF0TFRMUEN3LTVHMXJBR2k0bjljclB3Q0hH?oc=5",
+      "published": "2026-11-17T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Egy teherautó kitért egy kerékpáros elől Zsabinka közelében: két ember meghalt – REFORM.news"
     },
     {
       "id": "3e95e5059e53ed5fae2f2da9",
@@ -3712,23 +3727,15 @@
       "published": "2026-11-04T10:11:15+00:00",
       "urgent": false,
       "title_hu": "Egy vezető fuvarozó a nehéz tehergépjárművekre vonatkozó útdíjemelések befagyasztását kéri – HGV Ireland"
-    },
-    {
-      "id": "49054c5702cae5f9034b98f9",
-      "title": "Snow near Ivanjica and a truck ban on the Kopaonik road - srpske.rs",
-      "summary": "Snow near Ivanjica and a truck ban on the Kopaonik road srpske.rs",
-      "country": "Szerbia",
-      "category": "Útlezárás",
-      "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUVlzMk1tQ2dEZE5nTWw3eTJBNThDUUJpblRmSEs2QTZfQ1M5ZkRvUDZjVkxpSVp3OWtLZnJnbzBJX3poYy1YRlU4bVBzbnlyUDRIWEpuSTJ0dnFGWEU4ZFB6c0s5OG1seEZ3MWJyS2R2S0JyMlBOOHY4MjQ0NmZDVDM5REVfcXNTMVdtWVI2ZDNsRVR3RzktdzhULVBCZkVp?oc=5",
-      "published": "2026-11-04T08:30:00+00:00",
-      "urgent": false,
-      "title_hu": "Hóesés Ivanjica közelében és teherautó-forgalmi korlátozás a Kopaonik felé vezető úton – srpske.rs"
     }
   ],
-  "updated_at": "2026-11-30T05:37:46.366566+00:00",
-  "sources_ok": 34,
+  "updated_at": "2026-11-30T08:00:25.574802+00:00",
+  "sources_ok": 31,
   "sources_total": 34,
-  "sources_failed": [],
+  "sources_failed": [
+    "Google News RSS – Finnország fuvarozás",
+    "Google News RSS – Görögország fuvarozás",
+    "Google News RSS – Egyesült Királyság fuvarozás"
+  ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
