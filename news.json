@@ -9,7 +9,8 @@
       "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPLWdEUlpiNVE4ZUVqVk9kYS01cFo2Tk8wek1aQlg5REdSeHpJVnVxNFdFbWJ4SlhhRHptS1RxWXF4Unh0dGZ0XzRiT3hkV1lCQVZ6ZVlRR0FaX0xJTW5oMmlNMDVqWC1MTnBtVE52c29fVkRSQ2RTRDVrSjkyZzFtcWprd1lJYXNNT3RLNUpsWHZETlJkSENtRGFPNXk?oc=5",
       "published": "2026-11-30T18:41:18+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "A tehergépjármű-gyártók a tehergépjárművek tömegére vonatkozó uniós kompromisszum elutasítását kérik – HGV Ireland"
     },
     {
       "id": "16204a4c555c174f283bef52",
@@ -20,7 +21,21 @@
       "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWXZiUWNGbGc2OUZHV3pUS2l3N05RaDVlMEJkYWtfWEl1RVFRX2NSYWlwVzB0WlQwbkdXOHNDSkJVR3NZanJWcU9nT1R6Nl8xRHQ0MjdqNXlEU0FXcGVUc1RsZklUaDNYUThOZlppYTVKTURCalVWVEF4RXg2NnNOdENneHVSYkp3TGpVTktITQ?oc=5",
       "published": "2026-11-30T18:24:15+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Az EU műszaki alkalmassági csomagja készen áll a további tárgyalásokra – HGV Ireland"
+    },
+    {
+      "id": "3dd85aff1375ab78da4e4d8b",
+      "title": "Germany's hylane eyes four-figure zero-emission truck fleet by 2030 - Quantum Commodity Intelligence",
+      "summary": "Germany's hylane eyes four-figure zero-emission truck fleet by 2030 Quantum Commodity Intelligence",
+      "country": "Németország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQd21sMEs5RGxsOG1TMHRhSDlGVEhKMFNFaEZNTTVoSGFYeXg5RjEycXRtdzVKVjQzbFdlUWtyRVc3amF2N0FVNmFZN3kyakRiM25tSmVRM2w1aE84blZqc2pHS21PQklIY0ZaUjBpSWYzUEZ3TmlCYVVkUlMwRUhpZlo5VC15dG5IX2VOZktDbVhYNllSekNmZk53NHpJc0hvY3J4Z3NXZXhqM3hOYkhYdTUycEx4d2dXZ0NZ?oc=5",
+      "published": "2026-11-30T16:28:33+00:00",
+      "urgent": false,
+      "title_hu": "A német hylane 2030-ra négyjegyű számú kibocsátásmentes teherautó-flottát tervez – Quantum Commodity Intelligence",
+      "summary_hu": "A németországi Hylane 2030-ra négyjegyű számú, kibocsátásmentes teherautóflottát tervez Quantum Commodity Intelligence"
     },
     {
       "id": "c0e59a9fb4a675e4a89aeca4",
@@ -72,6 +87,18 @@
       "urgent": false,
       "title_hu": "A Janus Electric bemutatja az első amerikai dízelről elektromosra átalakított teherautót az Ability Tri-Modal számára, amelyet az Electrovaya akkumulátorai működtetnek – PR Newswire",
       "summary_hu": "A Janus Electric bemutatja az első amerikai dízelről elektromosra átalakított teherautót az Ability Tri-Modal számára, amelyet az Electrovaya akkumulátorai működtetnek PR Newswire"
+    },
+    {
+      "id": "7159b1adf7e8787632617f76",
+      "title": "EU-Ukraine freight transport deal faces opposition - finway.com.ua",
+      "summary": "EU-Ukraine freight transport deal faces opposition finway.com.ua",
+      "country": "Oroszország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2bkRlN0xvdzNvYVJmMHdTTzBNSkNPcDkwWUVxMENaeEpsLVJ6dWk5UV80MlpQVjV4QzI5eEJkQkNoOHhPN3Jhd29IVjRYaE9iWjRLdE5aYnd4ejJ6MWU0Q1JoRDV3OVNpYURzVw?oc=5",
+      "published": "2026-11-30T12:31:46+00:00",
+      "urgent": false,
+      "title_hu": "Ellenzik az EU és Ukrajna közötti árufuvarozási megállapodást – finway.com.ua"
     },
     {
       "id": "f70956f0a53a44a9eef3339d",
@@ -142,7 +169,9 @@
       "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORDNHTmJocWFkSVlIZUdvQk1MaC1WeWg3ei1RY1FoSGVFc2ExMnJiRTFwV3Z3X0xEVGlUV1Rid0tGRG4xY0g4ZWE0M0h4SWRVQV9PVV80ZVlZYVJzSHNaa2c5X3NrVDYzZE01b2RMYm01QklwNlpvaFB5VE9NV0d4eDdBY3NFRGQ2azlaN3kzSkE?oc=5",
       "published": "2026-11-29T13:30:20+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Négy teherautó borult fel Fudzsajrában, ami miatt le kellett zárni a Sejk Khalifa bin Zayed utat – Gulf Business",
+      "summary_hu": "Négy teherautó borult fel Fudzsajrában, ami miatt le kellett zárni a Sejk Khalifa bin Zayed utat – Gulf Business"
     },
     {
       "id": "5fca2e92afb8aaf602ac75b5",
@@ -187,7 +216,7 @@
       "summary": "Heavy truck traffic to Türkiye through two border crossings ᐉ News from Fakti.bg - Bulgaria Fakti.bg",
       "country": "Bulgária",
       "category": "Határ",
-      "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWnZZZzZ0WVJNOTRpc3RVbmlIbVY1X1RIeXRLY0VYQTZmR2pXQTBvT0MzdGpINUh3MHhjbURKdG9PYnBzbHE2TGV4bm4tV0dKemNQR1FVeDhwcVoxZ2p2ZjdmSUJsaEdHZjVNN25zQVkzRWl0TTdwRlljeFBZRXZMajh2am9PVVRiWVF1X1B0Rm5raHZQc0tDem5BRkhpcmd2blE?oc=5",
       "published": "2026-11-29T07:41:00+00:00",
       "urgent": false,
@@ -434,16 +463,16 @@
       "title_hu": "A Solin–Klis út lezárása: éjszakai munkálatok és kerülőút – KarloBag.eu"
     },
     {
-      "id": "0dbc0c232150c3d7dddd9550",
-      "title": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers - HGV Ireland",
-      "summary": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers HGV Ireland",
+      "id": "95fc378f29b3759eaf3c1e12",
+      "title": "CLdN joins Stena in raising Irish Sea freight surcharges from 1 December - HGV Ireland",
+      "summary": "CLdN joins Stena in raising Irish Sea freight surcharges from 1 December HGV Ireland",
       "country": "Írország",
       "category": "Egyéb",
       "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW1xR0NhTno4a2hvWjB0bmJNdE1nLTk4Y0xZMVpoa05JNDZoNzlZZHNZMDNCNkNnS3BXUkFKMno5MmFkejdxRnctd1B0YWxDcVloeXRuYUNoSjBCZ2RCb3hTSGRWVDBSMzk5Ui1Hc19fLUlfa0tiRjNLTUxXOXR2cXkwZHUwXzg2TXk2bG95QVRRSFF4OUlQYll3TVU2dUNQUE5BSg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZHVlQkR5S2lFc0pXY0c1T3dLTkRpb1B2elRhVmNtU3ItcjZFQnJCQks4QzBzNEtibmZJSHRxSDZjOXpWTl9RclNNejJtdTJvaFI2UEFpTkpnODJwZ1RXQUZjS0dsLTV4THlXY1NsWTJBMmpUT19WSWkxaGhfdWswSTNqZ010cXVBTm5lcGVpMGhybm94c2UwanBQWGtvVFJFTHc?oc=5",
       "published": "2026-11-27T09:24:40+00:00",
       "urgent": false,
-      "title_hu": "Az Hibernia Line megszünteti a Cork–Boulogne kompjáratot, ami súlyos csapás a munsteri fuvarozóknak – HGV Ireland"
+      "title_hu": "A CLdN csatlakozik a Stenához az Ír-tengeren érvényes fuvardíjak december 1-jétől történő emelésében – HGV Ireland"
     },
     {
       "id": "99d1cd5f69d755cd890ac373",
@@ -458,16 +487,16 @@
       "title_hu": "A szeptemberi és októberi RTSS-kifizetések várhatóan karácsony előtt érkeznek meg – HGV Írország"
     },
     {
-      "id": "95fc378f29b3759eaf3c1e12",
-      "title": "CLdN joins Stena in raising Irish Sea freight surcharges from 1 December - HGV Ireland",
-      "summary": "CLdN joins Stena in raising Irish Sea freight surcharges from 1 December HGV Ireland",
+      "id": "0dbc0c232150c3d7dddd9550",
+      "title": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers - HGV Ireland",
+      "summary": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers HGV Ireland",
       "country": "Írország",
       "category": "Egyéb",
       "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZHVlQkR5S2lFc0pXY0c1T3dLTkRpb1B2elRhVmNtU3ItcjZFQnJCQks4QzBzNEtibmZJSHRxSDZjOXpWTl9RclNNejJtdTJvaFI2UEFpTkpnODJwZ1RXQUZjS0dsLTV4THlXY1NsWTJBMmpUT19WSWkxaGhfdWswSTNqZ010cXVBTm5lcGVpMGhybm94c2UwanBQWGtvVFJFTHc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW1xR0NhTno4a2hvWjB0bmJNdE1nLTk4Y0xZMVpoa05JNDZoNzlZZHNZMDNCNkNnS3BXUkFKMno5MmFkejdxRnctd1B0YWxDcVloeXRuYUNoSjBCZ2RCb3hTSGRWVDBSMzk5Ui1Hc19fLUlfa0tiRjNLTUxXOXR2cXkwZHUwXzg2TXk2bG95QVRRSFF4OUlQYll3TVU2dUNQUE5BSg?oc=5",
       "published": "2026-11-27T09:24:40+00:00",
       "urgent": false,
-      "title_hu": "A CLdN csatlakozik a Stenához az Ír-tengeren érvényes fuvardíjak december 1-jétől történő emelésében – HGV Ireland"
+      "title_hu": "Az Hibernia Line megszünteti a Cork–Boulogne kompjáratot, ami súlyos csapás a munsteri fuvarozóknak – HGV Ireland"
     },
     {
       "id": "d5ac6724eaa2ffef430a04b7",
@@ -1463,18 +1492,6 @@
       "summary_hu": "A DFDS törli a pénteki Rosslare–Dunkerque járatot, mivel a rossz időjárás zavart okoz a teherfuvarozási menetrendben HGV Írország"
     },
     {
-      "id": "d45f2e43e36766a0322e9722",
-      "title": "The hidden health toll of being a lorry driver tackled in Cannock - BBC",
-      "summary": "The hidden health toll of being a lorry driver tackled in Cannock BBC",
-      "country": "Írország",
-      "category": "Útdíj",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yalhBaFEtbHZfVlN5RFcwNFdWb0VzTG04V0xPc2lZaDhWMmxGUHJYeFJOWjhPMUdVVVF0UWxaV0g5OHlOVTU0aFhwQnBhcFpvRXd0OVlxWTFKb1k?oc=5",
-      "published": "2026-11-20T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A teherautó-sofőrök rejtett egészségügyi terheit veszik górcső alá Cannockban – BBC"
-    },
-    {
       "id": "c056ffd7fa62cce420b38ceb",
       "title": "Black Friday marks weeks of increased pressure for fleets in Ireland according to Geotab - HGV Ireland",
       "summary": "Black Friday marks weeks of increased pressure for fleets in Ireland according to Geotab HGV Ireland",
@@ -1486,6 +1503,18 @@
       "urgent": false,
       "title_hu": "A Geotab szerint a Black Friday hetekig tartó fokozott nyomást jelent az írországi flották számára – HGV Ireland",
       "summary_hu": "A Geotab HGV Ireland szerint a Black Friday hetekig tartó fokozott nyomást jelent az írországi flották számára"
+    },
+    {
+      "id": "d45f2e43e36766a0322e9722",
+      "title": "The hidden health toll of being a lorry driver tackled in Cannock - BBC",
+      "summary": "The hidden health toll of being a lorry driver tackled in Cannock BBC",
+      "country": "Írország",
+      "category": "Útdíj",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yalhBaFEtbHZfVlN5RFcwNFdWb0VzTG04V0xPc2lZaDhWMmxGUHJYeFJOWjhPMUdVVVF0UWxaV0g5OHlOVTU0aFhwQnBhcFpvRXd0OVlxWTFKb1k?oc=5",
+      "published": "2026-11-20T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "A teherautó-sofőrök rejtett egészségügyi terheit veszik górcső alá Cannockban – BBC"
     },
     {
       "id": "27ce05564178a521213ed548",
@@ -1638,6 +1667,32 @@
       "summary_hu": "A gázolaj árának emelkedésével az ingyenes tömegközlekedés és a kerékpárkölcsönzés előnyös lehet az ingázók egészsége és pénzügyei szempontjából Menafn"
     },
     {
+      "id": "a40c768d8b66b85110c1b73d",
+      "title": "Sixteen foreign citizens, hidden in a truck with food storage containers - World Border Security Congress",
+      "summary": "Sixteen foreign citizens, hidden in a truck with food storage containers World Border Security Congress",
+      "country": "Románia",
+      "category": "Határ",
+      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOTY4R0VzcUlMRkxfaUZYUVp2M1htbmpPYTAzUHp1Q2xfXzc5NGZOb1M2aWlzalZKQlJqQ2JndWJ0eXU2VkJaLWktNTB4Vk1ZeXNDUmRHRVlGdTlMY0RtTFpUalFfeFVaSG15cjdLWndiYlNfd0M0UEs4LWxtX3lhQ1lGUjRLdm05emFjZVU5NTFNWHRGWktzN2VuLU42SEtRZjlRLWE3ODZkZw?oc=5",
+      "published": "2026-11-19T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Tizenhat külföldi állampolgár rejtőzött egy élelmiszer-tároló konténereket szállító teherautóban – World Border Security Congress",
+      "summary_hu": "Tizenhat külföldi állampolgár rejtőzött egy élelmiszer-tároló konténereket szállító teherautóban World Border Security Congress"
+    },
+    {
+      "id": "ad62ddbe8ad8f68917745950",
+      "title": "As diesel prices spike, free public transport and bike hire can be beneficial for commuters’ health and their finances - The Conversation",
+      "summary": "As diesel prices spike, free public transport and bike hire can be beneficial for commuters’ health and their finances The Conversation",
+      "country": "Franciaország",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQzVxN1NhUFVJS0ZaaS1OamZHUmR2dUZQNWVxdkdPSE5Kd0RQQUx6YXJRV0dfbDlpa2E2TXdPMU9SU01WTDZYX2tyYnl5OUtZY2QzQVFDaHY2RWQ3RTRGdDd6OEdVcENLdzRQcmZZYlN4dTRFVE1RVEZuREp6RktzU0hQU1JMZDlrT0haTGRjaWJfaEsxRGMwcmJBOWpYdDJobWVXTk9kWS1iNDNCVDFNUVZjT1AzZkFScVhNWE1aVzZwdEN2QW82ZUhpUEU2dG1aVGZfQW1VWmVIcklLMGpoMmxub2Fidw?oc=5",
+      "published": "2026-11-19T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "A dízelüzemanyag-árak emelkedésével az ingyenes tömegközlekedés és a kerékpárkölcsönzés előnyös lehet az ingázók egészsége és pénzügyei szempontjából – The Conversation",
+      "summary_hu": "A dízelüzemanyag árának emelkedésével az ingyenes tömegközlekedés és a kerékpárkölcsönzés előnyös lehet az ingázók egészsége és pénzügyei szempontjából The Conversation"
+    },
+    {
       "id": "90fab94882e1aa426a92e723",
       "title": "NI freight strategy could unlock Belfast’s logistics potential, says Logistics UK - HGV Ireland",
       "summary": "NI freight strategy could unlock Belfast’s logistics potential, says Logistics UK HGV Ireland",
@@ -1661,19 +1716,6 @@
       "published": "2026-11-19T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Az ír fuvarozók pénzforgalmi válsággal néznek szembe, és nincs kitűzve az üzemanyag-támogatási kifizetések dátuma – HGV Ireland"
-    },
-    {
-      "id": "a40c768d8b66b85110c1b73d",
-      "title": "Sixteen foreign citizens, hidden in a truck with food storage containers - World Border Security Congress",
-      "summary": "Sixteen foreign citizens, hidden in a truck with food storage containers World Border Security Congress",
-      "country": "Románia",
-      "category": "Határ",
-      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOTY4R0VzcUlMRkxfaUZYUVp2M1htbmpPYTAzUHp1Q2xfXzc5NGZOb1M2aWlzalZKQlJqQ2JndWJ0eXU2VkJaLWktNTB4Vk1ZeXNDUmRHRVlGdTlMY0RtTFpUalFfeFVaSG15cjdLWndiYlNfd0M0UEs4LWxtX3lhQ1lGUjRLdm05emFjZVU5NTFNWHRGWktzN2VuLU42SEtRZjlRLWE3ODZkZw?oc=5",
-      "published": "2026-11-19T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Tizenhat külföldi állampolgár rejtőzött egy élelmiszer-tároló konténereket szállító teherautóban – World Border Security Congress",
-      "summary_hu": "Tizenhat külföldi állampolgár rejtőzött egy élelmiszer-tároló konténereket szállító teherautóban World Border Security Congress"
     },
     {
       "id": "c3e2bf738c6eb83c6f5d327d",
@@ -1710,19 +1752,6 @@
       "published": "2026-11-19T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Egy kigyulladt teherautó miatt lezárták a 11-es főutat Orilliában – CTV News"
-    },
-    {
-      "id": "ad62ddbe8ad8f68917745950",
-      "title": "As diesel prices spike, free public transport and bike hire can be beneficial for commuters’ health and their finances - The Conversation",
-      "summary": "As diesel prices spike, free public transport and bike hire can be beneficial for commuters’ health and their finances The Conversation",
-      "country": "Franciaország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPQzVxN1NhUFVJS0ZaaS1OamZHUmR2dUZQNWVxdkdPSE5Kd0RQQUx6YXJRV0dfbDlpa2E2TXdPMU9SU01WTDZYX2tyYnl5OUtZY2QzQVFDaHY2RWQ3RTRGdDd6OEdVcENLdzRQcmZZYlN4dTRFVE1RVEZuREp6RktzU0hQU1JMZDlrT0haTGRjaWJfaEsxRGMwcmJBOWpYdDJobWVXTk9kWS1iNDNCVDFNUVZjT1AzZkFScVhNWE1aVzZwdEN2QW82ZUhpUEU2dG1aVGZfQW1VWmVIcklLMGpoMmxub2Fidw?oc=5",
-      "published": "2026-11-19T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A dízelüzemanyag-árak emelkedésével az ingyenes tömegközlekedés és a kerékpárkölcsönzés előnyös lehet az ingázók egészsége és pénzügyei szempontjából – The Conversation",
-      "summary_hu": "A dízelüzemanyag árának emelkedésével az ingyenes tömegközlekedés és a kerékpárkölcsönzés előnyös lehet az ingázók egészsége és pénzügyei szempontjából The Conversation"
     },
     {
       "id": "8c273507f972487b53ec45ff",
@@ -1847,6 +1876,18 @@
       "title_hu": "Atlas Arteria (ASX:ALX): Útdíjas útszakaszokra vonatkozó koncessziók és 2026-os működési prioritások – Kalkine"
     },
     {
+      "id": "17822065ad87cd1d95b4ffd0",
+      "title": "Sallaum adds inland vehicle storage and customs capacity - Freight News",
+      "summary": "Sallaum adds inland vehicle storage and customs capacity Freight News",
+      "country": "Belgium",
+      "category": "Határ",
+      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnpuMXJ1bEJIdjloWks5dF9zT0hiRmQ4clJ1N1psTzlyc2lLX0tyVmxCbG5mMVU5N1I4ODk5cGpkMHNtYzMtalFFSjRNYVkxUmViZmZ0TzhaQjNnd2JZSlEtYUdBX1daSGZ1b3ZzYm9YN3dSdENFY1hXQTNfLXF1TnNLNDRsbmpBTlBSNHlyWUVYaTl2?oc=5",
+      "published": "2026-11-18T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "A Sallaum bővíti a szárazföldi járműtárolási és vámkezelési kapacitását – Szállítmányozási hírek"
+    },
+    {
       "id": "473ead1b2dad9573716bde24",
       "title": "Garfield Road East - Piccadilly Street to Windsor Road - Transport for NSW",
       "summary": "Garfield Road East - Piccadilly Street to Windsor Road Transport for NSW",
@@ -1881,18 +1922,6 @@
       "published": "2026-11-18T08:00:00+00:00",
       "urgent": false,
       "title_hu": "A tehergépjármű-gyártók ötéves halasztást kérnek az Euro 7 fékből származó kibocsátásra vonatkozó szabályok tekintetében – HGV Ireland"
-    },
-    {
-      "id": "17822065ad87cd1d95b4ffd0",
-      "title": "Sallaum adds inland vehicle storage and customs capacity - Freight News",
-      "summary": "Sallaum adds inland vehicle storage and customs capacity Freight News",
-      "country": "Belgium",
-      "category": "Határ",
-      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnpuMXJ1bEJIdjloWks5dF9zT0hiRmQ4clJ1N1psTzlyc2lLX0tyVmxCbG5mMVU5N1I4ODk5cGpkMHNtYzMtalFFSjRNYVkxUmViZmZ0TzhaQjNnd2JZSlEtYUdBX1daSGZ1b3ZzYm9YN3dSdENFY1hXQTNfLXF1TnNLNDRsbmpBTlBSNHlyWUVYaTl2?oc=5",
-      "published": "2026-11-18T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A Sallaum bővíti a szárazföldi járműtárolási és vámkezelési kapacitását – Szállítmányozási hírek"
     },
     {
       "id": "11ea1c00d12a45046acc26e4",
@@ -1950,7 +1979,7 @@
       "summary": "Moldova's National Road Transport Agency warns carriers Estonia to close three border crossing points with Russia as of December 1 Moldpres",
       "country": "EU",
       "category": "Határ",
-      "source": "Google News RSS – Észtország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQd203ekNsTklhM0pwckJZY3FIZFZNYU9QNEp5S3QzWVJ3VkZ1cldzZlZsTHdsMEFwU2twclFWUzNMeTRIZjR4Tm1GVEplSXotNHZ4T2M4QlNlNjFuVHIwRlFmUVZMQkwtanJ2UFRSTEZlN2dfQmF6aElrVUZhX2o4cmZkOWUyZ080TTIxQlh1NnZQQUdDUnVOanZSenhXUWMydUhZWm4wU2tXbUdjWEZGNXpiYzgtNGdISEJaVmctLWIzUjJPak5rTXE3cDlfQTBSYWw4TTdhZG9mZl9wMUVXcFF0QlZyckVEQmI1blhGUjBwS19YVk9ZeGlR?oc=5",
       "published": "2026-11-17T14:29:10+00:00",
       "urgent": false,
@@ -2047,18 +2076,6 @@
       "summary_hu": "17,7%-kal nőtt a Ciprusra irányuló és onnan induló közúti árufuvarozás a második negyedévben Cyprus Business News"
     },
     {
-      "id": "b4a8aa70598dd994216068ae",
-      "title": "EU truck-weight talks postponed as payload issues remain unresolved - HGV Ireland",
-      "summary": "EU truck-weight talks postponed as payload issues remain unresolved HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY3Y4LUxUZE16bDBZWWlKOV9YN1BZbTdhNmEyRDF5R0hRU3BCb2NzNVlaaWxpRFIxOUdxVlVUbk4zZzZRazRDYjdkSUdDc01aYzVqb1lISDJOMDE2c3VIOFZwLURsZzdpVjRmVExaYUU3dThfX2dvUWI4OU9WelJYYTM0OGRUNGpmN3dvbUhNaG50NUhwZHZUQ1kxZw?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Elhalasztották az EU teherautó-tömegről szóló tárgyalásait, mivel a hasznos teherrel kapcsolatos kérdések továbbra sem rendeződtek – HGV Ireland"
-    },
-    {
       "id": "e007152d7ae4f020c0bad6ae",
       "title": "IRHA issues winter driving advice to haulage operators - HGV Ireland",
       "summary": "IRHA issues winter driving advice to haulage operators HGV Ireland",
@@ -2069,6 +2086,18 @@
       "published": "2026-11-17T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Az IRHA téli vezetési tanácsokat ad a fuvarozóknak – HGV Ireland"
+    },
+    {
+      "id": "b4a8aa70598dd994216068ae",
+      "title": "EU truck-weight talks postponed as payload issues remain unresolved - HGV Ireland",
+      "summary": "EU truck-weight talks postponed as payload issues remain unresolved HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY3Y4LUxUZE16bDBZWWlKOV9YN1BZbTdhNmEyRDF5R0hRU3BCb2NzNVlaaWxpRFIxOUdxVlVUbk4zZzZRazRDYjdkSUdDc01aYzVqb1lISDJOMDE2c3VIOFZwLURsZzdpVjRmVExaYUU3dThfX2dvUWI4OU9WelJYYTM0OGRUNGpmN3dvbUhNaG50NUhwZHZUQ1kxZw?oc=5",
+      "published": "2026-11-17T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Elhalasztották az EU teherautó-tömegről szóló tárgyalásait, mivel a hasznos teherrel kapcsolatos kérdések továbbra sem rendeződtek – HGV Ireland"
     },
     {
       "id": "3e95e5059e53ed5fae2f2da9",
@@ -3698,33 +3727,9 @@
       "published": "2026-11-05T13:53:04+00:00",
       "urgent": false,
       "title_hu": "Romániai útdíj: Fizessen előre, hogy elkerülje a késedelmeket a határon – finway.com.ua"
-    },
-    {
-      "id": "c1e81bf784fef9f98a6502e6",
-      "title": "10-day road closure planned at North Alby at Humbert - AdVantageNews.com",
-      "summary": "10-day road closure planned at North Alby at Humbert AdVantageNews.com",
-      "country": "Szlovákia",
-      "category": "Útlezárás",
-      "source": "Google News RSS – Szlovákia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSVhMWkpTVGFHYjlMeDRZS29hUUdrWE9Ncl9Bd3RLSkd3ZWVfa2ZtN0pvQmFldGUyZXJZaUplQUQtMFBxWXM5M2pJVGJEWVQzZ3JLUjJSem9LQ2RFQUpPOHpOMnlENEZBT0VTeWh5LXFETXpTNHB2c1k3RVhtLXZsWjZKZGNRVjBxZmdjYU1lR09jLTV6X0xtYlZVTUR5dExBb3dLOFhXMGxubkdZcVo0TTNNUXpHTDVxWTVyazRTeXpYRVhmNnpuSldqX2JhMVFoNFVKbzBLdUdpZk0?oc=5",
-      "published": "2026-11-05T12:00:00+00:00",
-      "urgent": false,
-      "title_hu": "10 napos útlezárást terveznek North Albynál, a Humbertnél – AdVantageNews.com"
-    },
-    {
-      "id": "aa6e1b45e803ffd4584ace5c",
-      "title": "Driver lived in truck cab for seven months - Trans.INFO",
-      "summary": "Driver lived in truck cab for seven months Trans.INFO",
-      "country": "Svédország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQkRmQ042SGZqcXEzRFRobF9tOVNZS0lEczl5bE9UMWhyQ3hyZ3M5ZVRqeWFaV3hUdElwejEyeGhVUGV1cVVTT3VOUnJVNUZCVFpPc2lfREdrVHVjR0hOMFdSLURzbDJEVENQWTFCenZId29iWjdrVEJPVFo3Tzh0R01sV2N1dTEzbW9zOExn?oc=5",
-      "published": "2026-11-05T09:41:12+00:00",
-      "urgent": false,
-      "title_hu": "Egy sofőr hét hónapig élt a teherautója vezetőfülkéjében – Trans.INFO"
     }
   ],
-  "updated_at": "2026-11-30T19:29:16.834797+00:00",
+  "updated_at": "2026-11-30T21:08:10.524835+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
