@@ -63,19 +63,6 @@
       "summary_hu": "Tűz és útlezárás: A tűzoltók a szellőzőrendszerben keletkezett tüzet oltanak a merli épületben RTL Today"
     },
     {
-      "id": "c9ce7cfb50012aba61dfe66f",
-      "title": "Janus Electric launches first US diesel-to-electric truck conversion for Ability Tri-Modal, powered by Electrovaya batteries - TradingView",
-      "summary": "Janus Electric launches first US diesel-to-electric truck conversion for Ability Tri-Modal, powered by Electrovaya batteries TradingView",
-      "country": "Spanyolország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNVUNHYkY1b3cxVFdhQjN1UmJDczRFMGw5T2dxQjY1ODE0a3B4a0FETHY5X0gzVVYwU05zWlVGRUdXQm1IckxrVU9RNVJnWmlpSnBvTHdVOU1iMHpBTEE3STRZWHVZVGRtUXpKWVhWS3RpYVNtbzRxTjM2cy1kM1dubk9fekJvMUhEcEo5SkdXR0JjSmtNZ2FKaUxUZGJtTmVPQUtXczk3bEFqOXdOQjZhandtT1BvMXduWTRyRi1BcFluWEhjeDk1Mnh1anRVVjlWWkVSSmx2dkhMN0k4dndzOHJFZnNCNzZqYXFSS0M0WkNwdXNyeTVuMThYWVZXclBTS2w1eWVrWjBxTjFYTHdDZW1B?oc=5",
-      "published": "2026-11-30T13:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A Janus Electric bemutatja az első amerikai dízelről elektromosra átalakított teherautót az Ability Tri-Modal számára, amelyet az Electrovaya akkumulátorai működtetnek – TradingView",
-      "summary_hu": "A Janus Electric bemutatja az első amerikai dízelről elektromosra átalakított teherautót az Ability Tri-Modal számára, amelyet az Electrovaya akkumulátorai működtetnek TradingView"
-    },
-    {
       "id": "aac97d55e06bce76ff12956b",
       "title": "Janus Electric launches first US diesel-to-electric truck conversion for Ability Tri-Modal, powered by Electrovaya batteries - PR Newswire",
       "summary": "Janus Electric launches first US diesel-to-electric truck conversion for Ability Tri-Modal, powered by Electrovaya batteries PR Newswire",
@@ -87,6 +74,19 @@
       "urgent": false,
       "title_hu": "A Janus Electric bemutatja az első amerikai dízelről elektromosra átalakított teherautót az Ability Tri-Modal számára, amelyet az Electrovaya akkumulátorai működtetnek – PR Newswire",
       "summary_hu": "A Janus Electric bemutatja az első amerikai dízelről elektromosra átalakított teherautót az Ability Tri-Modal számára, amelyet az Electrovaya akkumulátorai működtetnek PR Newswire"
+    },
+    {
+      "id": "c9ce7cfb50012aba61dfe66f",
+      "title": "Janus Electric launches first US diesel-to-electric truck conversion for Ability Tri-Modal, powered by Electrovaya batteries - TradingView",
+      "summary": "Janus Electric launches first US diesel-to-electric truck conversion for Ability Tri-Modal, powered by Electrovaya batteries TradingView",
+      "country": "Spanyolország",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNVUNHYkY1b3cxVFdhQjN1UmJDczRFMGw5T2dxQjY1ODE0a3B4a0FETHY5X0gzVVYwU05zWlVGRUdXQm1IckxrVU9RNVJnWmlpSnBvTHdVOU1iMHpBTEE3STRZWHVZVGRtUXpKWVhWS3RpYVNtbzRxTjM2cy1kM1dubk9fekJvMUhEcEo5SkdXR0JjSmtNZ2FKaUxUZGJtTmVPQUtXczk3bEFqOXdOQjZhandtT1BvMXduWTRyRi1BcFluWEhjeDk1Mnh1anRVVjlWWkVSSmx2dkhMN0k4dndzOHJFZnNCNzZqYXFSS0M0WkNwdXNyeTVuMThYWVZXclBTS2w1eWVrWjBxTjFYTHdDZW1B?oc=5",
+      "published": "2026-11-30T13:00:00+00:00",
+      "urgent": false,
+      "title_hu": "A Janus Electric bemutatja az első amerikai dízelről elektromosra átalakított teherautót az Ability Tri-Modal számára, amelyet az Electrovaya akkumulátorai működtetnek – TradingView",
+      "summary_hu": "A Janus Electric bemutatja az első amerikai dízelről elektromosra átalakított teherautót az Ability Tri-Modal számára, amelyet az Electrovaya akkumulátorai működtetnek TradingView"
     },
     {
       "id": "7159b1adf7e8787632617f76",
@@ -328,9 +328,9 @@
       "id": "344ef18cc7e50c24f729537d",
       "title": "Hwy. 401 ramp to Hwy. 410 reopens following all-day closure due to truck rollover - CTV News",
       "summary": "Hwy. 401 ramp to Hwy. 410 reopens following all-day closure due to truck rollover CTV News",
-      "country": "Spanyolország",
+      "country": "Lengyelország",
       "category": "Útlezárás",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYXRPUUxTeF8zakRmX0UwM1VaUVU4UG9teFVOamRvRmRGRkxtQzhxSm1LUERZX2NTdVBpWW9qT1FpQk9mSFRiWjlNNjY1b2dJS0I3WVlOeUh2cmZiazl4UDh4cUVmQThQN29MMTQtNmMwalFtVlB1V0hTUE9JcGJDVFc4ajZOMVVwbGF1WGItalZERGRwdzJaV2Y3aGcza2ZMTFRGcEoxNGx0aWl3VmU3YnJUTVBQeXhhMGhGZTI4Q0NFTzVLbDFGWVQtSzdHSzJENFp2TE5fcUVZNzVDcmdlWm44OFN2Zw?oc=5",
       "published": "2026-11-28T02:34:00+00:00",
       "urgent": false,
@@ -412,19 +412,6 @@
       "title_hu": "Az Eurowag megnyitja az első elektromos teherautó-töltőállomást a Prága–Németország útvonalon – Az EV-jelentés"
     },
     {
-      "id": "1e4c5322db07771d1549a09a",
-      "title": "Engen Backs Truck Test 2026 With V-Max Diesel As Fuel Efficiency Takes Centre Stage - SA Trucker",
-      "summary": "Engen Backs Truck Test 2026 With V-Max Diesel As Fuel Efficiency Takes Centre Stage SA Trucker",
-      "country": "Litvánia",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Litvánia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSVVPU2JvM2NzU3VtX2dUbHZEY0p6RDI1TlloOE53MVNUTlczZExJME9WdDlaSGZLNU1tTnlCQUliX3RjUlRFT1YtZTZadTVablg4VEFDN1EzX29xcDJITFVNQ1d1WE02Y1AxNFJBVjJXWWNudU5ESFNtUFdzalpHOdIBhgFBVV95cUxPQVNFTFlMbS1fckVNOXhfdndRMDhyUjZZWENPZlJZOU5QZ2RCV2F6NDFpcm1PbkZEWlF4aW9Fb0RPZ1lUdVRrbGdCX2d4UjdnN09JN3NabDlYWmFHcWUzT1FhWjllcTdub0FSVnF5YnJ4WDIzbTc1Z291Rm9UNXNycUVYZ1RsZw?oc=5",
-      "published": "2026-11-27T10:22:13+00:00",
-      "urgent": false,
-      "title_hu": "Az Engen támogatja a Truck Test 2026 versenyt a V-Max Diesel üzemanyaggal, mivel az üzemanyag-hatékonyság kerül a középpontba – SA Trucker",
-      "summary_hu": "Az Engen támogatja a Truck Test 2026 versenyt a V-Max Diesel üzemanyaggal, mivel az üzemanyag-hatékonyság kerül a középpontba SA Trucker"
-    },
-    {
       "id": "a146bcea297c282dadec4b6f",
       "title": "Engen Backs Truck Test 2026 With V-Max Diesel As Fuel Efficiency Takes Centre Stage - SA Trucker",
       "summary": "Engen Backs Truck Test 2026 With V-Max Diesel As Fuel Efficiency Takes Centre Stage SA Trucker",
@@ -436,6 +423,19 @@
       "urgent": false,
       "title_hu": "Az Engen támogatja a Truck Test 2026-ot a V-Max Diesel üzemanyaggal, mivel az üzemanyag-hatékonyság kerül a középpontba – SA Trucker",
       "summary_hu": "Az Engen a V-Max Diesel üzemanyaggal támogatja a Truck Test 2026 versenyt, mivel az üzemanyag-hatékonyság kerül a középpontba SA Trucker"
+    },
+    {
+      "id": "1e4c5322db07771d1549a09a",
+      "title": "Engen Backs Truck Test 2026 With V-Max Diesel As Fuel Efficiency Takes Centre Stage - SA Trucker",
+      "summary": "Engen Backs Truck Test 2026 With V-Max Diesel As Fuel Efficiency Takes Centre Stage SA Trucker",
+      "country": "Litvánia",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Litvánia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNSVVPU2JvM2NzU3VtX2dUbHZEY0p6RDI1TlloOE53MVNUTlczZExJME9WdDlaSGZLNU1tTnlCQUliX3RjUlRFT1YtZTZadTVablg4VEFDN1EzX29xcDJITFVNQ1d1WE02Y1AxNFJBVjJXWWNudU5ESFNtUFdzalpHOdIBhgFBVV95cUxPQVNFTFlMbS1fckVNOXhfdndRMDhyUjZZWENPZlJZOU5QZ2RCV2F6NDFpcm1PbkZEWlF4aW9Fb0RPZ1lUdVRrbGdCX2d4UjdnN09JN3NabDlYWmFHcWUzT1FhWjllcTdub0FSVnF5YnJ4WDIzbTc1Z291Rm9UNXNycUVYZ1RsZw?oc=5",
+      "published": "2026-11-27T10:22:13+00:00",
+      "urgent": false,
+      "title_hu": "Az Engen támogatja a Truck Test 2026 versenyt a V-Max Diesel üzemanyaggal, mivel az üzemanyag-hatékonyság kerül a középpontba – SA Trucker",
+      "summary_hu": "Az Engen támogatja a Truck Test 2026 versenyt a V-Max Diesel üzemanyaggal, mivel az üzemanyag-hatékonyság kerül a középpontba SA Trucker"
     },
     {
       "id": "b655829b1dd97c2908a9d355",
@@ -913,9 +913,9 @@
       "id": "f4e414bb5f660c9167cc961a",
       "title": "China and Europe: What will drive the green transition? - IRU | World Road Transport Organisation",
       "summary": "China and Europe: What will drive the green transition? IRU | World Road Transport Organisation",
-      "country": "Spanyolország",
+      "country": "Lengyelország",
       "category": "Egyéb",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaDljT0txeHUxOTI4LUZaUW5VSXJUdkV6YkhBeG53RkJCSW1uMHZ2Rktrc3RJV2U3bEhEZlpMNUt0V2dRYmtzRnJyOEJVSmdjUEl3SmhURmMzSW5QcFZMdE9YQW43U3phZWJrek1lRlp5WW03X3pwTm5QLUJfajlUSUVzS2RJb2o4a3h3U3RNVVUxV3lkTm9BUw?oc=5",
       "published": "2026-11-25T08:03:37+00:00",
       "urgent": false,
@@ -1505,6 +1505,18 @@
       "summary_hu": "A Geotab HGV Ireland szerint a Black Friday hetekig tartó fokozott nyomást jelent az írországi flották számára"
     },
     {
+      "id": "27ce05564178a521213ed548",
+      "title": "Transport fuel truck crashes near Trenton, fire closes Highway 401 eastbound - CTV News",
+      "summary": "Transport fuel truck crashes near Trenton, fire closes Highway 401 eastbound CTV News",
+      "country": "Magyarország",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Magyarország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ2dKN0NULUdQcEhSOTk2d2c5bkVwckFJMU9QR01rN0lzR2lFVWtfY0lndlNmSzRSTGtGUjNTOGpfbVQ1MUE2S3VZUXVYUXM3aVNpMkcyZENWck54V1F0VEhJNnpMOEpXaTRGT0NDdnctbmJGS2JBakRIZ3BnemtNdmI5ai0wbGg3LXo4Xzgycm90VUpzT1RBUFh4cktXNm1nU3pfbFBpTmZFR045SmRhcG54aWRaZlUtb0N3dl9GOGtLUG9jVkd4MkZOX3V1WWs?oc=5",
+      "published": "2026-11-20T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Üzemanyag-szállító tartálykocsi balesete Trenton közelében, a tűz miatt lezárták a 401-es autópályát kelet felé – CTV News"
+    },
+    {
       "id": "d45f2e43e36766a0322e9722",
       "title": "The hidden health toll of being a lorry driver tackled in Cannock - BBC",
       "summary": "The hidden health toll of being a lorry driver tackled in Cannock BBC",
@@ -1515,18 +1527,6 @@
       "published": "2026-11-20T08:00:00+00:00",
       "urgent": false,
       "title_hu": "A teherautó-sofőrök rejtett egészségügyi terheit veszik górcső alá Cannockban – BBC"
-    },
-    {
-      "id": "27ce05564178a521213ed548",
-      "title": "Transport fuel truck crashes near Trenton, fire closes Highway 401 eastbound - CTV News",
-      "summary": "Transport fuel truck crashes near Trenton, fire closes Highway 401 eastbound CTV News",
-      "country": "Fehéroroszország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ2dKN0NULUdQcEhSOTk2d2c5bkVwckFJMU9QR01rN0lzR2lFVWtfY0lndlNmSzRSTGtGUjNTOGpfbVQ1MUE2S3VZUXVYUXM3aVNpMkcyZENWck54V1F0VEhJNnpMOEpXaTRGT0NDdnctbmJGS2JBakRIZ3BnemtNdmI5ai0wbGg3LXo4Xzgycm90VUpzT1RBUFh4cktXNm1nU3pfbFBpTmZFR045SmRhcG54aWRaZlUtb0N3dl9GOGtLUG9jVkd4MkZOX3V1WWs?oc=5",
-      "published": "2026-11-20T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Üzemanyag-szállító tartálykocsi balesete Trenton közelében, a tűz miatt lezárták a 401-es autópályát kelet felé – CTV News"
     },
     {
       "id": "e47c200acc9a80a6a697e1dc",
@@ -1622,7 +1622,7 @@
       "summary": "France: Road transport prices fell despite soaring diesel prices Upply",
       "country": "Franciaország",
       "category": "Üzemanyag",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZDY4RmZOcnQwMkhoUXJTbjg0WTREQ3hCdHBTbFVQdW5RbzVUQm1jTmFiWVdCV3YwTm5Xd09lX1lXeGlQM3NTcVQ0cU1VcDJhV2dDcG1xbWswLWllbTdWckZFZ3M0TXp6b3VEZ0xZTzdIaEZLYkpKLVg5YWZtWGd5eXBPWmVCZW56ZzhybDBSTG9uSW00R0kzTF91WFVBSXJra3fSAbIBQVVfeXFMTWZVcTBzZUk2akFWMTFoRFpkcHAwaDY0WGcyWENNdUh0WFVnaDh4ZVVOaXRGZEVFRU9sUVpfb0h6VlJvZ0ltMHBZbjY5OE55aDNWOWdsZlA4YjloU0JhTUNnUnZfTVZVaFVyRmlqck1LeXZ1WUZnQnQzVzRhNGtBbUhnX3RCOEtDRnB6S0NKclBnd2RPX3NSYTJjc0V3ajhuZEROaXRnRmpIMV9xR0dkYUtVdw?oc=5",
       "published": "2026-11-19T16:22:59+00:00",
       "urgent": false,
@@ -1665,6 +1665,19 @@
       "urgent": false,
       "title_hu": "A gázolaj árának emelkedésével az ingyenes tömegközlekedés és a kerékpárkölcsönzés előnyös lehet az ingázók egészségére és pénzügyeire nézve – Menafn",
       "summary_hu": "A gázolaj árának emelkedésével az ingyenes tömegközlekedés és a kerékpárkölcsönzés előnyös lehet az ingázók egészsége és pénzügyei szempontjából Menafn"
+    },
+    {
+      "id": "a40c768d8b66b85110c1b73d",
+      "title": "Sixteen foreign citizens, hidden in a truck with food storage containers - World Border Security Congress",
+      "summary": "Sixteen foreign citizens, hidden in a truck with food storage containers World Border Security Congress",
+      "country": "Lengyelország",
+      "category": "Határ",
+      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOTY4R0VzcUlMRkxfaUZYUVp2M1htbmpPYTAzUHp1Q2xfXzc5NGZOb1M2aWlzalZKQlJqQ2JndWJ0eXU2VkJaLWktNTB4Vk1ZeXNDUmRHRVlGdTlMY0RtTFpUalFfeFVaSG15cjdLWndiYlNfd0M0UEs4LWxtX3lhQ1lGUjRLdm05emFjZVU5NTFNWHRGWktzN2VuLU42SEtRZjlRLWE3ODZkZw?oc=5",
+      "published": "2026-11-19T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Tizenhat külföldi állampolgár rejtőzött egy élelmiszer-tároló konténereket szállító teherautóban – World Border Security Congress",
+      "summary_hu": "Tizenhat külföldi állampolgár rejtőzött egy élelmiszer-tároló konténereket szállító teherautóban World Border Security Congress"
     },
     {
       "id": "ad62ddbe8ad8f68917745950",
@@ -1727,19 +1740,6 @@
       "published": "2026-11-19T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Egy kigyulladt teherautó miatt lezárták a 11-es főutat Orilliában – CTV News"
-    },
-    {
-      "id": "a40c768d8b66b85110c1b73d",
-      "title": "Sixteen foreign citizens, hidden in a truck with food storage containers - World Border Security Congress",
-      "summary": "Sixteen foreign citizens, hidden in a truck with food storage containers World Border Security Congress",
-      "country": "Románia",
-      "category": "Határ",
-      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOTY4R0VzcUlMRkxfaUZYUVp2M1htbmpPYTAzUHp1Q2xfXzc5NGZOb1M2aWlzalZKQlJqQ2JndWJ0eXU2VkJaLWktNTB4Vk1ZeXNDUmRHRVlGdTlMY0RtTFpUalFfeFVaSG15cjdLWndiYlNfd0M0UEs4LWxtX3lhQ1lGUjRLdm05emFjZVU5NTFNWHRGWktzN2VuLU42SEtRZjlRLWE3ODZkZw?oc=5",
-      "published": "2026-11-19T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Tizenhat külföldi állampolgár rejtőzött egy élelmiszer-tároló konténereket szállító teherautóban – World Border Security Congress",
-      "summary_hu": "Tizenhat külföldi állampolgár rejtőzött egy élelmiszer-tároló konténereket szállító teherautóban World Border Security Congress"
     },
     {
       "id": "c3e2bf738c6eb83c6f5d327d",
@@ -1876,18 +1876,6 @@
       "title_hu": "Atlas Arteria (ASX:ALX): Útdíjas útszakaszokra vonatkozó koncessziók és 2026-os működési prioritások – Kalkine"
     },
     {
-      "id": "17822065ad87cd1d95b4ffd0",
-      "title": "Sallaum adds inland vehicle storage and customs capacity - Freight News",
-      "summary": "Sallaum adds inland vehicle storage and customs capacity Freight News",
-      "country": "Belgium",
-      "category": "Határ",
-      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnpuMXJ1bEJIdjloWks5dF9zT0hiRmQ4clJ1N1psTzlyc2lLX0tyVmxCbG5mMVU5N1I4ODk5cGpkMHNtYzMtalFFSjRNYVkxUmViZmZ0TzhaQjNnd2JZSlEtYUdBX1daSGZ1b3ZzYm9YN3dSdENFY1hXQTNfLXF1TnNLNDRsbmpBTlBSNHlyWUVYaTl2?oc=5",
-      "published": "2026-11-18T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A Sallaum bővíti a szárazföldi járműtárolási és vámkezelési kapacitását – Szállítmányozási hírek"
-    },
-    {
       "id": "473ead1b2dad9573716bde24",
       "title": "Garfield Road East - Piccadilly Street to Windsor Road - Transport for NSW",
       "summary": "Garfield Road East - Piccadilly Street to Windsor Road Transport for NSW",
@@ -1922,6 +1910,18 @@
       "published": "2026-11-18T08:00:00+00:00",
       "urgent": false,
       "title_hu": "A tehergépjármű-gyártók ötéves halasztást kérnek az Euro 7 fékből származó kibocsátásra vonatkozó szabályok tekintetében – HGV Ireland"
+    },
+    {
+      "id": "17822065ad87cd1d95b4ffd0",
+      "title": "Sallaum adds inland vehicle storage and customs capacity - Freight News",
+      "summary": "Sallaum adds inland vehicle storage and customs capacity Freight News",
+      "country": "Belgium",
+      "category": "Határ",
+      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnpuMXJ1bEJIdjloWks5dF9zT0hiRmQ4clJ1N1psTzlyc2lLX0tyVmxCbG5mMVU5N1I4ODk5cGpkMHNtYzMtalFFSjRNYVkxUmViZmZ0TzhaQjNnd2JZSlEtYUdBX1daSGZ1b3ZzYm9YN3dSdENFY1hXQTNfLXF1TnNLNDRsbmpBTlBSNHlyWUVYaTl2?oc=5",
+      "published": "2026-11-18T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "A Sallaum bővíti a szárazföldi járműtárolási és vámkezelési kapacitását – Szállítmányozási hírek"
     },
     {
       "id": "11ea1c00d12a45046acc26e4",
@@ -2112,6 +2112,18 @@
       "title_hu": "Miért maradnak magasak a gázolajárak a nyersolajárak csökkenése ellenére? – HGV Ireland"
     },
     {
+      "id": "b6e3701677ab7130b6c25477",
+      "title": "Truck Swerves to Avoid Cyclist Near Zhabinka: Two People Killed - REFORM.news",
+      "summary": "Truck Swerves to Avoid Cyclist Near Zhabinka: Two People Killed REFORM.news",
+      "country": "Fehéroroszország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOWk2Vk5HbE1iTTduZ0ZkdUVidVhhekpiQTJJYThCOVlMQl9IdHRiSVRPLWNUQUhlSVdoVDZ1WVdxQmx4cHpnYjRTcDlNYnNyNWdKTzZ2OERXRnFZb1ZXbDlJOGFham9zdEVjVHRvWTB6LTd1WEE3cFE1VjRYeEtBaEUzaE40dmZuZ1lySjZqTdIBlAFBVV95cUxNTEt5T1NsTXh0ZjhLWDUzN2pLbGk4bVZrZklBMHRsVHBFX2RDU3dWV1JqZDMxaVhocGhRMXVzc0RtbWJHc1JyQVZ0dThkZTlWRExVWkZwOVV1aG11eWFwQTlJeWhwR3dOMVR4NjFnYU9sV1g0NU1oS1M1VWF0TFRMUEN3LTVHMXJBR2k0bjljclB3Q0hH?oc=5",
+      "published": "2026-11-17T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Egy teherautó kitért egy kerékpáros elől Zsabinka közelében: két ember meghalt – REFORM.news"
+    },
+    {
       "id": "b792105c37ab62ee6601605f",
       "title": "Border guards seize 81 kg of cocaine from truck carrying romaine lettuce at B.C. crossing - CTV News",
       "summary": "Border guards seize 81 kg of cocaine from truck carrying romaine lettuce at B.C. crossing CTV News",
@@ -2123,18 +2135,6 @@
       "urgent": false,
       "title_hu": "A határőrök 81 kg kokaint foglaltak le egy római salátát szállító teherautóból a Brit-Kolumbia határán – CTV News",
       "summary_hu": "A határőrök 81 kg kokaint foglaltak le egy római salátát szállító teherautóból a Brit-Kolumbia határán – CTV News"
-    },
-    {
-      "id": "b6e3701677ab7130b6c25477",
-      "title": "Truck Swerves to Avoid Cyclist Near Zhabinka: Two People Killed - REFORM.news",
-      "summary": "Truck Swerves to Avoid Cyclist Near Zhabinka: Two People Killed REFORM.news",
-      "country": "Fehéroroszország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOWk2Vk5HbE1iTTduZ0ZkdUVidVhhekpiQTJJYThCOVlMQl9IdHRiSVRPLWNUQUhlSVdoVDZ1WVdxQmx4cHpnYjRTcDlNYnNyNWdKTzZ2OERXRnFZb1ZXbDlJOGFham9zdEVjVHRvWTB6LTd1WEE3cFE1VjRYeEtBaEUzaE40dmZuZ1lySjZqTdIBlAFBVV95cUxNTEt5T1NsTXh0ZjhLWDUzN2pLbGk4bVZrZklBMHRsVHBFX2RDU3dWV1JqZDMxaVhocGhRMXVzc0RtbWJHc1JyQVZ0dThkZTlWRExVWkZwOVV1aG11eWFwQTlJeWhwR3dOMVR4NjFnYU9sV1g0NU1oS1M1VWF0TFRMUEN3LTVHMXJBR2k0bjljclB3Q0hH?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Egy teherautó kitért egy kerékpáros elől Zsabinka közelében: két ember meghalt – REFORM.news"
     },
     {
       "id": "4ba31b503a4b48afa09cdec5",
@@ -3729,7 +3729,7 @@
       "title_hu": "Romániai útdíj: Fizessen előre, hogy elkerülje a késedelmeket a határon – finway.com.ua"
     }
   ],
-  "updated_at": "2026-11-30T22:25:42.361852+00:00",
+  "updated_at": "2026-12-01T00:08:55.086822+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
