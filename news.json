@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "7ac68f030fe5f2d2bf6809a5",
+      "title": "IRHA urges hauliers to check tachographs before international runs - HGV Ireland",
+      "summary": "IRHA urges hauliers to check tachographs before international runs HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZmxLb0JBa3FKRUswYTF2bTZfZk9MLXpCRlBVdlJfNElteFViZ1FoV1Z3X0tCZk9iTy1wNDBiOEFjRlpRci1FZ0xhaDlLNlNybmNKemtGb1p0UkxmcTN2dWRIYk5qNUVDTFdnMnpwS05UejUxaWo3LVFrZGwtSFoyOTZCbjFWVERiM3BxeFV5aUNPd2QzNm9TN3Nn?oc=5",
+      "published": "2026-12-02T16:53:18+00:00",
+      "urgent": false,
+      "title_hu": "Az IRHA arra kéri a fuvarozókat, hogy a nemzetközi fuvarok előtt ellenőrizzék a tachográfokat – HGV Ireland"
+    },
+    {
+      "id": "c5c5c6015cf4287b6bc91a56",
+      "title": "Freight backlog and road closure cause tailbacks leaving Gib - Gibraltar Chronicle",
+      "summary": "Freight backlog and road closure cause tailbacks leaving Gib Gibraltar Chronicle",
+      "country": "Spanyolország",
+      "category": "Útlezárás",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT215MGpSUWNOOHJ6WXI4cTdVN1gtMWVQc2pZeDZHUFpkS2RCcThFQkVoVlFQQ2ZNdUx5d3hvQnYtdmE3QnM0T3JMb3ZHaDFxWDFYRFVfVXU1X1g3RGpQa0NZUTc1eUVlOW1odndxODJtVnNIYWYxZG5WeGJKRVFXZHhfYWRTcDVnUFNaMnFQZw?oc=5",
+      "published": "2026-12-02T15:10:12+00:00",
+      "urgent": false,
+      "title_hu": "A teherforgalmi torlódások és az útlezárások miatt hosszú sorok alakulnak ki Gibraltár elhagyásakor – Gibraltar Chronicle"
+    },
+    {
       "id": "1e509b88c3b03736f1fc09c5",
       "title": "Task force looks at truck and trailer rear underrun protection - HGV Ireland",
       "summary": "Task force looks at truck and trailer rear underrun protection HGV Ireland",
@@ -175,6 +199,19 @@
       "summary_hu": "Rossz sorrend? Hogyan kell sorrendbe állítani a közúti közlekedés dekarbonizációját? IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
     },
     {
+      "id": "4f0298f1a95c102cb9ccb648",
+      "title": "The suspension of border crossings at the Estonian-Russian road border crossing points - Kriis.ee",
+      "summary": "The suspension of border crossings at the Estonian-Russian road border crossing points Kriis.ee",
+      "country": "EU",
+      "category": "Határ",
+      "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50b0JreTJxWmtiTzlDbnd0U3kxdktqbF9EV2ZUenVnY3h4N0kwbmw2M18xNnVVQTZUYUhrSjE5NDlFZEJhZWE2T25JS2U4UmRHaWhBRjhKZzdZX0U?oc=5",
+      "published": "2026-12-01T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Az észt–orosz közúti határátkelőhelyeken történő határátlépés felfüggesztése – Kriis.ee",
+      "summary_hu": "Az észt–orosz közúti határátkelőhelyeken történő határátlépés felfüggesztése Kriis.ee"
+    },
+    {
       "id": "71e1a29cf05ddd65bf0be5f0",
       "title": "Bulgaria’s January – November 2026 road death toll is 457 - The Sofia Globe",
       "summary": "Bulgaria’s January – November 2026 road death toll is 457 The Sofia Globe",
@@ -275,9 +312,9 @@
       "id": "815985ef6e5e49ed5c6fa9ea",
       "title": "St1 opens a Vantaa truck station offering biogas and renewable diesel - energynews.pro",
       "summary": "St1 opens a Vantaa truck station offering biogas and renewable diesel energynews.pro",
-      "country": "Svédország",
+      "country": "Finnország",
       "category": "Üzemanyag",
-      "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Finnország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMFlieHdEUjZDcjFFa2dBZk15ZjFVOFlRTVpxN3d5QmZLNHFJdWZDVF9EcmJ2MmM4MmRlSDhBcTdIY3I2RE1yZFh5RWxXZmZPcWpRM05pbUhodlBIYVhvWkxKejNMQWdRWXBuNEdkMWZ1czJZdk5IX3JveGgyRm9UTENfSkZoSEZkNjJRMW5YdVJKQ1dYYk5teDdXVQ?oc=5",
       "published": "2026-11-30T16:20:39+00:00",
       "urgent": false,
@@ -326,7 +363,7 @@
       "summary": "Scania R45 electric truck: 802 kWh battery, 720 km range and 20 more ordered by Swedish logistics firms KarloBag.eu",
       "country": "Svédország",
       "category": "Egyéb",
-      "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSnRtVXloOTJncEhrSnFoN0FPaTVZNEpkVlBUVF9fNmh2akFlczVHalc2cDhuVmxrVzZ1SkNWTkdFYzByMWNfNm1oeDVTejlXLWhHTTRrTzVqWmVMUTUwZkkxTzVnOHd5RUEzR1dxT1Y5S2xPeElYVUMxX1JQeGxEM2NBd0ZJWlFjcm9mWTQwNGd3S1hkOHRfbkJOSU9IMUlQenVQUEpSMkFfc2xtLUVUSlZJaFo1d1g2SmY4d05B?oc=5",
       "published": "2026-11-30T13:49:46+00:00",
       "urgent": false,
@@ -739,7 +776,7 @@
       "summary": "New dual-fuel BELAZ dump truck on its way to Russia’s premier coal-mining region for field trials СБ. Беларусь сегодня",
       "country": "Oroszország",
       "category": "Üzemanyag",
-      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeXFzenFsOHdDTWhCeUNlRDZuVmJ5cXpYMFNVZmpuSGE4WGVyRDBCSkFDSEM1aGl5eGZCYmtYdnFDVXhhWnFHSm5TcElLOG05XzNXSWYydGw1SUJQckVkZzJ6RDRPaTNySC03YWdvek82NWhYUVViQUlzLTNuMkZBcU1JUktyUkNYbnM3VFZxSmlHY2tZcnNvMUx2QjVMbmdDWk1wVGtrR1FqcW5PQklqTWxfSGpaNzBXY0xYaDF6UVI?oc=5",
       "published": "2026-11-27T09:38:00+00:00",
       "urgent": false,
@@ -1259,9 +1296,9 @@
       "id": "f4e414bb5f660c9167cc961a",
       "title": "China and Europe: What will drive the green transition? - IRU | World Road Transport Organisation",
       "summary": "China and Europe: What will drive the green transition? IRU | World Road Transport Organisation",
-      "country": "Németország",
+      "country": "Bosznia-Hercegovina",
       "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Bosznia-Hercegovina fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaDljT0txeHUxOTI4LUZaUW5VSXJUdkV6YkhBeG53RkJCSW1uMHZ2Rktrc3RJV2U3bEhEZlpMNUt0V2dRYmtzRnJyOEJVSmdjUEl3SmhURmMzSW5QcFZMdE9YQW43U3phZWJrek1lRlp5WW03X3pwTm5QLUJfajlUSUVzS2RJb2o4a3h3U3RNVVUxV3lkTm9BUw?oc=5",
       "published": "2026-11-25T08:03:37+00:00",
       "urgent": false,
@@ -2038,6 +2075,19 @@
       "title_hu": "Nairobi–Thika út: Mennyivel többet fognak fizetni az ingázók az új útdíjrendszer szerint? – People Daily"
     },
     {
+      "id": "467d2f0d989bbd80cde59c9f",
+      "title": "Moyale fighting leaves truck drivers stranded in Ethiopia as some risk deadly escape into Kenya - People Daily",
+      "summary": "Moyale fighting leaves truck drivers stranded in Ethiopia as some risk deadly escape into Kenya People Daily",
+      "country": "Hollandia",
+      "category": "Egyéb",
+      "source": "Google News RSS – Hollandia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOXd1UXlIYnI1U1FUb3JEbjc2QWJGajRMaUJYdGloTi04MWVYdjU5Sl9nSXVUNFVIcGRkaXY0OFlWTEVwREVqbFNJWUlDUENiTmFKb3RYZEZ0YVV2NDdoZmxaUk9qYjV1aU0xUEdnX29OZS1qRFJtY0sxdzREUG83Mi1sX3NWU2NKaHAzdWE5bEd3NVlpNWhfcGY2N0VvdGdhQ2F6WEhfQ1NJaE1ISnVDd0JZc1lWN3VfS2MxOXdYMlJEeS1qaE53?oc=5",
+      "published": "2026-11-19T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "A moyalei harcok miatt teherautó-sofőrök rekedtek meg Etiópiában, és néhányan kockáztatják az életüket, hogy eljussanak Kenyába – People Daily",
+      "summary_hu": "A moyalei harcok miatt teherautó-sofőrök rekedtek Étiópiában, és néhányan kockáztatják az életüket, hogy Kenyába meneküljenek People Daily"
+    },
+    {
       "id": "90fab94882e1aa426a92e723",
       "title": "NI freight strategy could unlock Belfast’s logistics potential, says Logistics UK - HGV Ireland",
       "summary": "NI freight strategy could unlock Belfast’s logistics potential, says Logistics UK HGV Ireland",
@@ -2088,6 +2138,18 @@
       "summary_hu": "Az Irish Ferries törli az összes Rosslare–Pembroke járatot, mivel a rossz időjárás a Cherbourg–Írország tehergépjármű-járatot is érinti"
     },
     {
+      "id": "bd62be025ab00419476364a8",
+      "title": "Portugal: Government aims to reduce diesel, petrol use in transport - Macau Business",
+      "summary": "Portugal: Government aims to reduce diesel, petrol use in transport Macau Business",
+      "country": "Portugália",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Portugália fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGF4OTdVLVpMdEttblBRdENoNlR1YkRlR1RkR1RGay1yb3pSUjk4UWdSVHVZOXZiOUpTU3lKZWFieG85a2x0MXhjNEM2dE5xaWlrcWJLb2hmQUJmR3JFWTZJQm0wVDNjanRUcTl1X2ZQaGlSVFBZUnhXUy0zUlZuRE84SXU0ZDZEdXhfTF9VZ05aOEhEelVJ?oc=5",
+      "published": "2026-11-19T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Portugália: A kormány célja a dízel- és a benzinhasználat csökkentése a közlekedésben – Macau Business"
+    },
+    {
       "id": "a40c768d8b66b85110c1b73d",
       "title": "Sixteen foreign citizens, hidden in a truck with food storage containers - World Border Security Congress",
       "summary": "Sixteen foreign citizens, hidden in a truck with food storage containers World Border Security Congress",
@@ -2099,18 +2161,6 @@
       "urgent": false,
       "title_hu": "Tizenhat külföldi állampolgár rejtőzött egy élelmiszer-tároló konténereket szállító teherautóban – World Border Security Congress",
       "summary_hu": "Tizenhat külföldi állampolgár rejtőzött egy élelmiszer-tároló konténereket szállító teherautóban World Border Security Congress"
-    },
-    {
-      "id": "bd62be025ab00419476364a8",
-      "title": "Portugal: Government aims to reduce diesel, petrol use in transport - Macau Business",
-      "summary": "Portugal: Government aims to reduce diesel, petrol use in transport Macau Business",
-      "country": "Portugália",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Portugália fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGF4OTdVLVpMdEttblBRdENoNlR1YkRlR1RkR1RGay1yb3pSUjk4UWdSVHVZOXZiOUpTU3lKZWFieG85a2x0MXhjNEM2dE5xaWlrcWJLb2hmQUJmR3JFWTZJQm0wVDNjanRUcTl1X2ZQaGlSVFBZUnhXUy0zUlZuRE84SXU0ZDZEdXhfTF9VZ05aOEhEelVJ?oc=5",
-      "published": "2026-11-19T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Portugália: A kormány célja a dízel- és a benzinhasználat csökkentése a közlekedésben – Macau Business"
     },
     {
       "id": "38765739bd25e0683eeb6437",
@@ -3671,59 +3721,9 @@
       "urgent": false,
       "title_hu": "Az európai közúti fuvarozási díjak továbbra is rekordmagasságban vannak – IRU | Nemzetközi Közúti Szállítmányozási Szervezet",
       "summary_hu": "Az európai közúti fuvarozási díjak továbbra is rekordmagasságban vannak IRU | Nemzetközi Közúti Szállítmányozási Egyesület"
-    },
-    {
-      "id": "1ecea9846704600807b05960",
-      "title": "Rusinova: A stopped truck may have caused the crash on the Trakia Motorway ᐉ News from Fakti.bg - Bulgaria - Fakti.bg",
-      "summary": "Rusinova: A stopped truck may have caused the crash on the Trakia Motorway ᐉ News from Fakti.bg - Bulgaria Fakti.bg",
-      "country": "Bulgária",
-      "category": "Egyéb",
-      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONE0tU1NiQkdISTRlZnV2djBSQUZ4Znk1RWZfTVVfNlAyclhpM21fVHFNVzJuemZkc0FQNnVMd2pON014R1Y2ME9XR3hDemJRRE5FQ19pODBmeGxJX25QRmw5bGRfV2o3NFZyYm5aa2NtNURJZU1mOXVYOHlJM3RGbUVjNXdQTVpSSHBmWDJKdFZZY0g0bnQ1RlVxT3NQaDFJeGpaZ3EzTTZiTE5yX21B?oc=5",
-      "published": "2026-11-10T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Ruszinova: Egy megállt teherautó okozhatta a balesetet a Trakia autópályán ᐉ Hírek a Fakti.bg-ről – Bulgária – Fakti.bg",
-      "summary_hu": "Ruszinova: Egy megállt teherautó okozhatta a balesetet a Trákia autópályán ᐉ Hírek a Fakti.bg-ről – Bulgária Fakti.bg"
-    },
-    {
-      "id": "b55b311358842ca2e8107488",
-      "title": "Automechanika Dubai 2026 - IRU | World Road Transport Organisation",
-      "summary": "Automechanika Dubai 2026 IRU | World Road Transport Organisation",
-      "country": "Görögország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Görögország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1BUWNFLUo3U2dIQjktYkJZSXdKdUhhdFFXM0p4VEpCQ3dxMlBkUTdrYW1GM1k5U19kNk5uWmt3S2tnY1BPcUhSZnBWdzRxVXEzcWd3YkJGNkw1MjJhQ1cxd3JOVVhRZXpqX2RBVlRGZW5pOVdYTFNYV01B?oc=5",
-      "published": "2026-11-10T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Automechanika Dubai 2026 – IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
-    },
-    {
-      "id": "22a8b5b2f0777a3baabdba6c",
-      "title": "Polish summer truck driving bans start on 26 June. Hours, exemptions and the 50 km border rule - trafficban.com",
-      "summary": "Polish summer truck driving bans start on 26 June. Hours, exemptions and the 50 km border rule trafficban.com",
-      "country": "Lengyelország",
-      "category": "Határ",
-      "source": "Google News RSS – Horvátország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5mZ29iYkd4WHpYZEtkM2VyenNGQktaTmt0bUQxXzJXbGdwYjBWYWtJMW9sQ1hzcjVKT05oSmVTX2U2NVBrS01xbTJCdDdBZw?oc=5",
-      "published": "2026-11-10T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Június 26-án kezdődnek a lengyelországi nyári teherautó-forgalmi korlátozások. Időtartamok, mentességek és az 50 km-es határszabály – trafficban.com",
-      "summary_hu": "Június 26-án kezdődnek a lengyelországi nyári teherautó-forgalmi korlátozások. Időpontok, mentességek és az 50 km-es határszabály trafficban.com"
-    },
-    {
-      "id": "5e38d9dbb8fd4b3966731ec6",
-      "title": "Call for Govt to scrap toll, public transport fare hikes - RTE.ie",
-      "summary": "Call for Govt to scrap toll, public transport fare hikes RTE.ie",
-      "country": "Írország",
-      "category": "Útdíj",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA0MUFNM0dSZDFvRHJULVpucFc4ZTgxREpWY2ZZNVh3SVpiTF9KWF82SGM2eTNRczg0eVd5ODBoSGRjakNNVGp1U1Ewak1tNHdmcUFmN3R6VkJBNmljb1AyR21BQXhDNUx4NUp0OElwOA?oc=5",
-      "published": "2026-11-10T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Felhívás a kormányhoz az útdíjak és a tömegközlekedési díjak emelésének visszavonására – RTE.ie"
     }
   ],
-  "updated_at": "2026-12-02T14:40:44.165244+00:00",
+  "updated_at": "2026-12-02T17:21:00.009716+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
