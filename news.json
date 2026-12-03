@@ -16,9 +16,9 @@
       "id": "dc25807fa528875c1b79789c",
       "title": "Moroccan Transport Minister Raises Unresolved Truck Driver Visa Problems With EU Ambassador - SchengenVisaInfo",
       "summary": "Moroccan Transport Minister Raises Unresolved Truck Driver Visa Problems With EU Ambassador SchengenVisaInfo",
-      "country": "Spanyolország",
+      "country": "Magyarország",
       "category": "Vízum",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Magyarország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRVl5VzJuYTdCQ3hidmNsenhuWFdzM3E1VjItb0xaQmlsWWVtNURNc1pGZmFwZkhpM3FSSUFsRzlQbHNGbGJHYm1rQWIxeVBNeVNaU2VvRjFlVWxnUUFwN0J3MV9lV1ZIcHRpZWZ4dENkX0I1Vl9DSXQzd1RZSmw5MHp5a0xkaFZnNzVJaGNDYmxXdjFnb0RvajVSUm5LQnc1UVpqZVlhVFZDeVlNcGZBdTdTa3Q1OGllbDRZOEI4SkpaQlBJ?oc=5",
       "published": "2026-12-02T15:56:11+00:00",
       "urgent": false,
@@ -192,7 +192,7 @@
       "summary": "Where will Cork–Boulogne freight go after Hibernia Line’s exit? HGV Ireland",
       "country": "Írország",
       "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWVMxa3VfYThfeXc1bHdiU2VqcWRLX1J5MERFMDFQZFMwUnRPOUJLYkhaZ0FsV2RpTnBOdmpyOThrc2xPV2psYVpOLTVncnRjOTlXVENLS1l2bVBBd2hpVF9adl84b3NpcTdLRHZQWG5zRWFLNG1nZktkQmx0Y3p5N2xMXzdPRVRLekVCQzlFZURBdkk?oc=5",
       "published": "2026-12-01T11:40:34+00:00",
       "urgent": false,
@@ -212,6 +212,18 @@
       "summary_hu": "Rossz sorrend? Hogyan kell sorrendbe állítani a közúti közlekedés dekarbonizációját? IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
     },
     {
+      "id": "61a966a055b8dade75f2007f",
+      "title": "Diesel no longer part of trucking future, say investors - Transport & Environment",
+      "summary": "Diesel no longer part of trucking future, say investors Transport & Environment",
+      "country": "Egyesült Királyság",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZnZaOUxQcW5ZOG5QaVdVZDFZQXljRURBMFZqeUtyN1owbWpmTWltbDZUN3cta290WUhwY1VHNDE1NWszSkhUSjV2czRzdUJuX3V4cFNsTkxGWUdocjExTExMU0lSeFppT2lmSXdxWEE3X0wxLWNyamVMeGFXeXFtb1ZTNW5jMERodTVNU3c1NmJXWUFrTnhpbXl2T2NhUlA2VXc?oc=5",
+      "published": "2026-12-01T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "A befektetők szerint a dízelnek már nincs helye a teherautók jövőjében – Transport & Environment"
+    },
+    {
       "id": "4f0298f1a95c102cb9ccb648",
       "title": "The suspension of border crossings at the Estonian-Russian road border crossing points - Kriis.ee",
       "summary": "The suspension of border crossings at the Estonian-Russian road border crossing points Kriis.ee",
@@ -223,18 +235,6 @@
       "urgent": false,
       "title_hu": "Az észt–orosz közúti határátkelőhelyeken történő határátlépés felfüggesztése – Kriis.ee",
       "summary_hu": "Az észt–orosz közúti határátkelőhelyeken történő határátlépés felfüggesztése Kriis.ee"
-    },
-    {
-      "id": "61a966a055b8dade75f2007f",
-      "title": "Diesel no longer part of trucking future, say investors - Transport & Environment",
-      "summary": "Diesel no longer part of trucking future, say investors Transport & Environment",
-      "country": "Egyesült Királyság",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZnZaOUxQcW5ZOG5QaVdVZDFZQXljRURBMFZqeUtyN1owbWpmTWltbDZUN3cta290WUhwY1VHNDE1NWszSkhUSjV2czRzdUJuX3V4cFNsTkxGWUdocjExTExMU0lSeFppT2lmSXdxWEE3X0wxLWNyamVMeGFXeXFtb1ZTNW5jMERodTVNU3c1NmJXWUFrTnhpbXl2T2NhUlA2VXc?oc=5",
-      "published": "2026-12-01T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A befektetők szerint a dízelnek már nincs helye a teherautók jövőjében – Transport & Environment"
     },
     {
       "id": "71e1a29cf05ddd65bf0be5f0",
@@ -249,18 +249,6 @@
       "title_hu": "Bulgáriában 2023 januárja és novembere között 457-en haltak meg közúti balesetekben – The Sofia Globe"
     },
     {
-      "id": "e9659343e44aab00ca48e7d4",
-      "title": "UK truck driver gets one-year Schengen ban over EES data - Trans.INFO",
-      "summary": "UK truck driver gets one-year Schengen ban over EES data Trans.INFO",
-      "country": "Egyesült Királyság",
-      "category": "Egyéb",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMmhyZ0gtNGZKRUZsaC1makdYaVh5SDl5aGdRMUNoQXI4T3F4dDNyQXNnVU5hbzhXbEtYODVDZzl4LUpkMkpLS2xaMG5RT2hwbFl5ekd1UWVQaUt5STBvdVdmY1hQcG01ZHJaOHFWNmxhWm1JQWJKdkJKbm95bkNfejQzeVNpQ0Myc2pJWVBDRHUtQy1MNk1iNUdQaHJUTXBodUtUYXVWSjVEUW1lZUFIZmVkT3lMd09QTTJJZXY2bDZXRS1rRmhRSWFhVVVyQW1SQXBBVUFVMWY4VnV1TGFzMnU2SnZpcC00TEZhRHo5em55ZUd4VkJkRkswN1ZfUQ?oc=5",
-      "published": "2026-12-01T05:07:17+00:00",
-      "urgent": false,
-      "title_hu": "Egy brit kamionsofőr egyéves schengeni tilalmat kapott a határregisztrációs rendszer (EES) adatainak megsértése miatt – Trans.INFO"
-    },
-    {
       "id": "93b3fcaa81f472a57dd18293",
       "title": "UK truck driver gets one-year Schengen ban over EES data - Trans.INFO",
       "summary": "UK truck driver gets one-year Schengen ban over EES data Trans.INFO",
@@ -268,6 +256,18 @@
       "category": "Egyéb",
       "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOandzLUVJaFROU1NQSDhORWtldkpXVkwxOUE1TzhHR05FTGRoMDctc0thTGJuOFBxQlNQZFZnY0Zsa1E5dHBHcFZiRnNnd25NVC1FTU45SG8zR3lSTk1rcXE2Q3hSRnNRTFFUSXVzWnJmRnFpV2JaeFRMN1ZLZHlJLVJ4YjhjYTV3Ry1BT1pWZDVfb3l0TFFLMjVYSnFFVENSdUxQNG9QVHRsYVExakk5Tk0xTTNiQzdLbFBaQUlOOUxaYkt1b3YtTE5EQ1UzN3VFeXlOMWxHRGJNMFc5Rm1QRzB3QzBLdjJ1SU9zbjFDd0lFUDNYdEZodkpn?oc=5",
+      "published": "2026-12-01T05:07:17+00:00",
+      "urgent": false,
+      "title_hu": "Egy brit kamionsofőr egyéves schengeni tilalmat kapott a határregisztrációs rendszer (EES) adatainak megsértése miatt – Trans.INFO"
+    },
+    {
+      "id": "e9659343e44aab00ca48e7d4",
+      "title": "UK truck driver gets one-year Schengen ban over EES data - Trans.INFO",
+      "summary": "UK truck driver gets one-year Schengen ban over EES data Trans.INFO",
+      "country": "Egyesült Királyság",
+      "category": "Egyéb",
+      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMmhyZ0gtNGZKRUZsaC1makdYaVh5SDl5aGdRMUNoQXI4T3F4dDNyQXNnVU5hbzhXbEtYODVDZzl4LUpkMkpLS2xaMG5RT2hwbFl5ekd1UWVQaUt5STBvdVdmY1hQcG01ZHJaOHFWNmxhWm1JQWJKdkJKbm95bkNfejQzeVNpQ0Myc2pJWVBDRHUtQy1MNk1iNUdQaHJUTXBodUtUYXVWSjVEUW1lZUFIZmVkT3lMd09QTTJJZXY2bDZXRS1rRmhRSWFhVVVyQW1SQXBBVUFVMWY4VnV1TGFzMnU2SnZpcC00TEZhRHo5em55ZUd4VkJkRkswN1ZfUQ?oc=5",
       "published": "2026-12-01T05:07:17+00:00",
       "urgent": false,
       "title_hu": "Egy brit kamionsofőr egyéves schengeni tilalmat kapott a határregisztrációs rendszer (EES) adatainak megsértése miatt – Trans.INFO"
@@ -696,6 +696,18 @@
       "title_hu": "Két halott az N11-es úton történt kamionbalesetben Chuffies közelében – SA Trucker"
     },
     {
+      "id": "9629bb73b7102e592205fabb",
+      "title": "Council responds to chaos caused by 'poorly organised' Glasgow road closure - Glasgow Times",
+      "summary": "Council responds to chaos caused by 'poorly organised' Glasgow road closure Glasgow Times",
+      "country": "Olaszország",
+      "category": "Útlezárás",
+      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRjk1Q0hRRUwwT0lLRlZaSHBjWTR1RmQ0QUtSQVc1bWdpUUFBMVk0aTlOUUFnOXVVREJjaFVsWVczXzdNakZ1Nm5GTHlpX2xOVENacXcyX0hRNTU2OWYtakU1Z0F5cjMyTC1oVkFHWWdpY3h2Y1VSZVphS1FyTkpUMXB0WjB3X0VJUU9VaVU2RmxFbWRJUElTMUxId1ZITGc1?oc=5",
+      "published": "2026-11-27T17:30:56+00:00",
+      "urgent": false,
+      "title_hu": "A tanács reagál a „rosszul szervezett” glasgow-i útlezárás által okozott káoszra – Glasgow Times"
+    },
+    {
       "id": "5ed6b6f36185bc80b78278c3",
       "title": "EEA sets out charging and grid needs as Europe’s electric truck sales accelerate - INSIGHT EU MONITORING",
       "summary": "EEA sets out charging and grid needs as Europe’s electric truck sales accelerate INSIGHT EU MONITORING",
@@ -801,7 +813,7 @@
       "summary": "New dual-fuel BELAZ dump truck on its way to Russia’s premier coal-mining region for field trials СБ. Беларусь сегодня",
       "country": "Oroszország",
       "category": "Üzemanyag",
-      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeXFzenFsOHdDTWhCeUNlRDZuVmJ5cXpYMFNVZmpuSGE4WGVyRDBCSkFDSEM1aGl5eGZCYmtYdnFDVXhhWnFHSm5TcElLOG05XzNXSWYydGw1SUJQckVkZzJ6RDRPaTNySC03YWdvek82NWhYUVViQUlzLTNuMkZBcU1JUktyUkNYbnM3VFZxSmlHY2tZcnNvMUx2QjVMbmdDWk1wVGtrR1FqcW5PQklqTWxfSGpaNzBXY0xYaDF6UVI?oc=5",
       "published": "2026-11-27T09:38:00+00:00",
       "urgent": false,
@@ -826,7 +838,7 @@
       "summary": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers HGV Ireland",
       "country": "Írország",
       "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW1xR0NhTno4a2hvWjB0bmJNdE1nLTk4Y0xZMVpoa05JNDZoNzlZZHNZMDNCNkNnS3BXUkFKMno5MmFkejdxRnctd1B0YWxDcVloeXRuYUNoSjBCZ2RCb3hTSGRWVDBSMzk5Ui1Hc19fLUlfa0tiRjNLTUxXOXR2cXkwZHUwXzg2TXk2bG95QVRRSFF4OUlQYll3TVU2dUNQUE5BSg?oc=5",
       "published": "2026-11-27T09:24:40+00:00",
       "urgent": false,
@@ -1273,7 +1285,7 @@
       "summary": "New truck toll in France’s Alsace: How operators can prepare IRU | World Road Transport Organisation",
       "country": "Franciaország",
       "category": "Útdíj",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmgwRDR3bDNxSGhQTHdadVo3cEJYMEFzRDF1U1RJRmZ5cDBfQjBZZldweW0wUklheTl0WjJELWl3eWl3WjVkeG9BZ3IySWl2cEJ4NjJqbWJIVmFHUVplaUIyUVplb3o1dWZKdVVxbWo3QmZrS2tGR0dCMjUtcG1mTzRYaDdYeVpQZ3pRSnVaaXJoUHFWeHRicHRKT1JwN3l1?oc=5",
       "published": "2026-11-25T13:02:50+00:00",
       "urgent": false,
@@ -1334,9 +1346,9 @@
       "id": "f4e414bb5f660c9167cc961a",
       "title": "China and Europe: What will drive the green transition? - IRU | World Road Transport Organisation",
       "summary": "China and Europe: What will drive the green transition? IRU | World Road Transport Organisation",
-      "country": "Bosznia-Hercegovina",
+      "country": "Franciaország",
       "category": "Egyéb",
-      "source": "Google News RSS – Bosznia-Hercegovina fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaDljT0txeHUxOTI4LUZaUW5VSXJUdkV6YkhBeG53RkJCSW1uMHZ2Rktrc3RJV2U3bEhEZlpMNUt0V2dRYmtzRnJyOEJVSmdjUEl3SmhURmMzSW5QcFZMdE9YQW43U3phZWJrek1lRlp5WW03X3pwTm5QLUJfajlUSUVzS2RJb2o4a3h3U3RNVVUxV3lkTm9BUw?oc=5",
       "published": "2026-11-25T08:03:37+00:00",
       "urgent": false,
@@ -1901,19 +1913,6 @@
       "urgent": false
     },
     {
-      "id": "095b8cfcb8fb0830544475d4",
-      "title": "Romania Receives an Infringement Notice Over Road-Toll Rules, Alongside Eight Other EU States - Informat.ro",
-      "summary": "Romania Receives an Infringement Notice Over Road-Toll Rules, Alongside Eight Other EU States Informat.ro",
-      "country": "Románia",
-      "category": "Útdíj",
-      "source": "Google News RSS – Szlovénia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQzdLRzJWNkE3alRoN1Z2cEgySzdwZGljLXJYdVpGTkxkc2hMUlp2OE90NnYya0FRYi1GeWVmQ3d5endyRXJtZkVWU0FaUTRfT0FmTUVLeGtaQXJBWDdocFJESTI3UjNwdUNOOExZZGswNS1Xb0lmY1BtN3lyamlmeWQtd1E2QUJSQlNCUXRGV2RIUWZmaHh0cUZBd2NqYXdYcGJONFF0Rzh6YWx3VEJNNURCRFIxNXdHU2oyMVJvSWVWcUk?oc=5",
-      "published": "2026-11-20T12:15:01+00:00",
-      "urgent": false,
-      "title_hu": "Románia nyolc másik uniós állammal együtt jogsértési értesítést kapott az útdíjra vonatkozó szabályok miatt – Informat.ro",
-      "summary_hu": "Románia az útdíjra vonatkozó szabályok miatt jogsértési értesítést kapott nyolc másik uniós állammal együtt Informat.ro"
-    },
-    {
       "id": "c15844ec075ae5c28c2a7c09",
       "title": "Uzbekistan says truck queues at Kazakhstan border are normal - UzDaily",
       "summary": "Uzbekistan says truck queues at Kazakhstan border are normal UzDaily",
@@ -1937,6 +1936,19 @@
       "urgent": false,
       "title_hu": "Súlyos forgalmi zavar és útzár Small Heathben keletkezett tűz miatt – https://www.birmingham-now.co.uk/",
       "summary_hu": "Súlyos forgalmi zavar és útlezárás Small Heathben keletkezett tűz miatt https://www.birmingham-now.co.uk/"
+    },
+    {
+      "id": "095b8cfcb8fb0830544475d4",
+      "title": "Romania Receives an Infringement Notice Over Road-Toll Rules, Alongside Eight Other EU States - Informat.ro",
+      "summary": "Romania Receives an Infringement Notice Over Road-Toll Rules, Alongside Eight Other EU States Informat.ro",
+      "country": "Románia",
+      "category": "Útdíj",
+      "source": "Google News RSS – Szlovénia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQzdLRzJWNkE3alRoN1Z2cEgySzdwZGljLXJYdVpGTkxkc2hMUlp2OE90NnYya0FRYi1GeWVmQ3d5endyRXJtZkVWU0FaUTRfT0FmTUVLeGtaQXJBWDdocFJESTI3UjNwdUNOOExZZGswNS1Xb0lmY1BtN3lyamlmeWQtd1E2QUJSQlNCUXRGV2RIUWZmaHh0cUZBd2NqYXdYcGJONFF0Rzh6YWx3VEJNNURCRFIxNXdHU2oyMVJvSWVWcUk?oc=5",
+      "published": "2026-11-20T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Románia nyolc másik uniós állammal együtt jogsértési értesítést kapott az útdíjra vonatkozó szabályok miatt – Informat.ro",
+      "summary_hu": "Románia az útdíjra vonatkozó szabályok miatt jogsértési értesítést kapott nyolc másik uniós állammal együtt Informat.ro"
     },
     {
       "id": "90b2dc7f79f281d826bb4a11",
@@ -2095,7 +2107,7 @@
       "summary": "France: Road transport prices fell despite soaring diesel prices Upply",
       "country": "Franciaország",
       "category": "Üzemanyag",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZDY4RmZOcnQwMkhoUXJTbjg0WTREQ3hCdHBTbFVQdW5RbzVUQm1jTmFiWVdCV3YwTm5Xd09lX1lXeGlQM3NTcVQ0cU1VcDJhV2dDcG1xbWswLWllbTdWckZFZ3M0TXp6b3VEZ0xZTzdIaEZLYkpKLVg5YWZtWGd5eXBPWmVCZW56ZzhybDBSTG9uSW00R0kzTF91WFVBSXJra3fSAbIBQVVfeXFMTWZVcTBzZUk2akFWMTFoRFpkcHAwaDY0WGcyWENNdUh0WFVnaDh4ZVVOaXRGZEVFRU9sUVpfb0h6VlJvZ0ltMHBZbjY5OE55aDNWOWdsZlA4YjloU0JhTUNnUnZfTVZVaFVyRmlqck1LeXZ1WUZnQnQzVzRhNGtBbUhnX3RCOEtDRnB6S0NKclBnd2RPX3NSYTJjc0V3ajhuZEROaXRnRmpIMV9xR0dkYUtVdw?oc=5",
       "published": "2026-11-19T16:22:59+00:00",
       "urgent": false,
@@ -2112,6 +2124,19 @@
       "published": "2026-11-19T13:58:19+00:00",
       "urgent": false,
       "title_hu": "Egy elektromos teherautó megtett 2800 kilométert Spanyolországból Svédországba – Wisevoter"
+    },
+    {
+      "id": "2524dc7bf56daa20e6a0f8ac",
+      "title": "For the first time, a fully electric truck transports fruit and vegetables from Spain to Sweden - FloralDaily",
+      "summary": "For the first time, a fully electric truck transports fruit and vegetables from Spain to Sweden FloralDaily",
+      "country": "EU",
+      "category": "Egyéb",
+      "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUm9CbDJ2dWs4N3k1TUVBUnBxcjNQbW4teUsxTk11OUNjd0Fqai1YREZTY1NKUGlVMkNtWVNqZlNFUndYd0MzdGZQb0ZOcjkwRWdDOVNGVFhIeldFVHVRYmtDcWlWTVA5Q3lJMHNpd2hzOE41aVRFb2pnckJnaFNySExRYjQ5NzRsbTVKempSVW9kalYtNlVVTXlGS04wOUJ4aXUwRmpnWVBuNlc0N0dHazdzMkFPWkF3eTlkT1UxTWh5UkpVSXdmNjNaSHRjbFVidXJjOVZR?oc=5",
+      "published": "2026-11-19T13:40:43+00:00",
+      "urgent": false,
+      "title_hu": "Első alkalommal szállít teljesen elektromos teherautó gyümölcsöt és zöldséget Spanyolországból Svédországba – FloralDaily",
+      "summary_hu": "Első alkalommal szállít teljesen elektromos teherautó gyümölcsöt és zöldséget Spanyolországból Svédországba FloralDaily"
     },
     {
       "id": "c26c57f37f2c7437a81be251",
@@ -3698,37 +3723,20 @@
       "published": "2026-11-11T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Bíróság: A szállító tagadta az állatszállítást, annak ellenére, hogy 60 juhot találtak a teherautón – Agriland UK"
-    },
-    {
-      "id": "f5136b1c38abb71e6c5f93a8",
-      "title": "Europe paying €200 million a day diesel premium, report shows - Transport & Environment",
-      "summary": "Europe paying €200 million a day diesel premium, report shows Transport & Environment",
-      "country": "Franciaország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbGFmSGJDNUJfcGFZS1FjcG02Sy0wMGN0N19LWk53T1RrZ1N3dUQzSTRISlV0M0RmMU4wdnhJV2pLSGRrOEU4RTJrdndZUldzZmYwX3ZLNkMzYU9rRWZUaEZRSlcwUmNCYWFsTXpBSXU1cjJwUmRyRTJ6NkFPT0s3OWVMRjhSZEVVYTc0MVhwUUl4T1R3WWJMWGxRbTNua1MyR0NEaWtRVy15YnB3?oc=5",
-      "published": "2026-11-11T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Egy jelentés szerint Európa naponta 200 millió eurót fizet dízelprémiumként – Transport & Environment"
-    },
-    {
-      "id": "3f5f72da4258377c69c8cc00",
-      "title": "Fuel aid deadline looms as diesel pressure set to continue into 2027 - HGV Ireland",
-      "summary": "Fuel aid deadline looms as diesel pressure set to continue into 2027 HGV Ireland",
-      "country": "Írország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZm1CQVVmak5zUmI0eGE2RWluYlN6VjR4LUFQQ3Zseks0ZzdKckN0RUgyX1JJV2JwV3ZYMzJsZjltbUxNUGJUZ29zd2U3NVI5anc5NnY0dXV6ZGRfbEdBd3M3X2cydUpJeGZzUzZsdkVXTmlPdHpQNjdHY0dnT1pMUDQxSVFIX0YyajVkMG9qakxXRWE5Vm1VTGhnSDI?oc=5",
-      "published": "2026-11-11T06:27:05+00:00",
-      "urgent": false,
-      "title_hu": "Közeleg az üzemanyag-támogatás határideje, mivel a dízelre nehezedő nyomás várhatóan 2027-ig folytatódik – HGV Ireland"
     }
   ],
-  "updated_at": "2026-12-03T06:46:10.673815+00:00",
-  "sources_ok": 33,
+  "updated_at": "2026-12-03T10:02:46.219786+00:00",
+  "sources_ok": 26,
   "sources_total": 34,
   "sources_failed": [
-    "Google News RSS – Románia fuvarozás"
+    "Google News RSS – Ausztria fuvarozás",
+    "Google News RSS – Belgium fuvarozás",
+    "Google News RSS – Bulgária fuvarozás",
+    "Google News RSS – Finnország fuvarozás",
+    "Google News RSS – Görögország fuvarozás",
+    "Google News RSS – Hollandia fuvarozás",
+    "Google News RSS – Írország fuvarozás",
+    "Google News RSS – Bosznia-Hercegovina fuvarozás"
   ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
