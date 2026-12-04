@@ -163,18 +163,6 @@
       "title_hu": "A teherforgalmi torlódások és az útlezárások miatt hosszú sorok alakulnak ki Gibraltár elhagyásakor – Gibraltar Chronicle"
     },
     {
-      "id": "7949fa2d40cd3594fe224fef",
-      "title": "ETSC focuses on Megatrucks and Roadworthiness - HGV Ireland",
-      "summary": "ETSC focuses on Megatrucks and Roadworthiness HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Ba2E2aUhaUUVWcjZjRlE5WXJ6TGM1SV9OdnJVMWNuX1VYLUtpaGp0QlVxTUVWTWVQY2pRaWMzUzczN2pxOGdka3d5b2JvMXVmTE1hU08tQjlZR1VQZVlQVkZRT0pJelFuSGUwZWlJSnZsVVJDRlU0aGNqMHFzUQ?oc=5",
-      "published": "2026-12-02T06:58:13+00:00",
-      "urgent": false,
-      "title_hu": "Az ETSC a megatruckokra és a műszaki alkalmasságra összpontosít – HGV Ireland"
-    },
-    {
       "id": "1e509b88c3b03736f1fc09c5",
       "title": "Task force looks at truck and trailer rear underrun protection - HGV Ireland",
       "summary": "Task force looks at truck and trailer rear underrun protection HGV Ireland",
@@ -185,6 +173,18 @@
       "published": "2026-12-02T06:58:13+00:00",
       "urgent": false,
       "title_hu": "A munkacsoport a tehergépjárművek és pótkocsik hátsó aláfutásgátlóit vizsgálja – HGV Ireland"
+    },
+    {
+      "id": "7949fa2d40cd3594fe224fef",
+      "title": "ETSC focuses on Megatrucks and Roadworthiness - HGV Ireland",
+      "summary": "ETSC focuses on Megatrucks and Roadworthiness HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Ba2E2aUhaUUVWcjZjRlE5WXJ6TGM1SV9OdnJVMWNuX1VYLUtpaGp0QlVxTUVWTWVQY2pRaWMzUzczN2pxOGdka3d5b2JvMXVmTE1hU08tQjlZR1VQZVlQVkZRT0pJelFuSGUwZWlJSnZsVVJDRlU0aGNqMHFzUQ?oc=5",
+      "published": "2026-12-02T06:58:13+00:00",
+      "urgent": false,
+      "title_hu": "Az ETSC a megatruckokra és a műszaki alkalmasságra összpontosít – HGV Ireland"
     },
     {
       "id": "3b45c7ae836353f51bfc8f08",
@@ -279,7 +279,7 @@
       "summary": "Türkiye, Bulgaria agree to open new freight border crossing to ease congestion A News",
       "country": "Bulgária",
       "category": "Határ",
-      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Görögország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb1k0dTdNZFkxLWZCUU9velNESEJpeWN5THZEOWFXbXBPUERYN05Nb2xlWTFPZjlxYnlxVFZpQXlZcWFBM3E4YUZfQVJOVmRUUHJJSGwybk1xUUJ6TmVGNVFOcENPOWlGb3lvem03QmFCSVlUb2U5UjhYRGhISUwwc2puRHZIVG5VUzlHa0VWRkU2Y0p1ZFZhSElJZFVUV0tFc004UlZxZHNFWDBqYlQtdFNUeDR2cWJtcHBudA?oc=5",
       "published": "2026-12-01T18:00:49+00:00",
       "urgent": false,
@@ -352,9 +352,9 @@
       "id": "b57a579c4a37132b82fd0e58",
       "title": "Out of order? How to sequence decarbonisation in road transport - IRU | World Road Transport Organisation",
       "summary": "Out of order? How to sequence decarbonisation in road transport IRU | World Road Transport Organisation",
-      "country": "Románia",
+      "country": "Egyesült Királyság",
       "category": "Egyéb",
-      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTTRvR2otZ0tzdGZrQ29tYWxBVHlIZGZLaEh3UXNPVW9CNFJQWkx0Zk1FdE5QYTRtUlV2NnVMLXZJa0V4Rm4xSFlBNkFnS25TR21BaldPYTFPdWdWQU9WekVIaXQzazFCUThadXpEcExVeDNkOTJOMzNCcjdLTldYNnlPUDljRHV3cGVxUmpOUFQybFh1dVRhWlg0c0F2dw?oc=5",
       "published": "2026-12-01T10:13:18+00:00",
       "urgent": false,
@@ -1013,7 +1013,7 @@
       "summary": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers HGV Ireland",
       "country": "Írország",
       "category": "Egyéb",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW1xR0NhTno4a2hvWjB0bmJNdE1nLTk4Y0xZMVpoa05JNDZoNzlZZHNZMDNCNkNnS3BXUkFKMno5MmFkejdxRnctd1B0YWxDcVloeXRuYUNoSjBCZ2RCb3hTSGRWVDBSMzk5Ui1Hc19fLUlfa0tiRjNLTUxXOXR2cXkwZHUwXzg2TXk2bG95QVRRSFF4OUlQYll3TVU2dUNQUE5BSg?oc=5",
       "published": "2026-11-27T09:24:40+00:00",
       "urgent": false,
@@ -1085,9 +1085,9 @@
       "id": "2ab675acf73ce95c47e32b66",
       "title": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - БНР Новини",
       "summary": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings БНР Новини",
-      "country": "Bulgária",
+      "country": "Szerbia",
       "category": "Határ",
-      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZHNpTnF2a1dBQmZJYlVtdm1mVms0NlI1TW00SllmS0tKY1A2eGZpampxclBWV1NzdGtHVmdtNFpfdmZiMDVRXzNJNGZ4cnVfekVoXzNST0RtSEdFMXlDWEtCd0dYNWo4ZGJGX2xpSS1GeUxwXzluSTFVcGxQWEt1SlNfd21yTEJXMURZclhJQTdiQUZaWnZuRnhtOGJiV0VNQ1lF?oc=5",
       "published": "2026-11-27T07:48:57+00:00",
       "urgent": false,
@@ -2118,7 +2118,7 @@
       "summary": "Romania Receives an Infringement Notice Over Road-Toll Rules, Alongside Eight Other EU States Informat.ro",
       "country": "Románia",
       "category": "Útdíj",
-      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Szlovénia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQzdLRzJWNkE3alRoN1Z2cEgySzdwZGljLXJYdVpGTkxkc2hMUlp2OE90NnYya0FRYi1GeWVmQ3d5endyRXJtZkVWU0FaUTRfT0FmTUVLeGtaQXJBWDdocFJESTI3UjNwdUNOOExZZGswNS1Xb0lmY1BtN3lyamlmeWQtd1E2QUJSQlNCUXRGV2RIUWZmaHh0cUZBd2NqYXdYcGJONFF0Rzh6YWx3VEJNNURCRFIxNXdHU2oyMVJvSWVWcUk?oc=5",
       "published": "2026-11-20T08:00:00+00:00",
       "urgent": false,
@@ -2129,9 +2129,9 @@
       "id": "f5136b1c38abb71e6c5f93a8",
       "title": "Europe paying €200 million a day diesel premium, report shows - Transport & Environment",
       "summary": "Europe paying €200 million a day diesel premium, report shows Transport & Environment",
-      "country": "Egyesült Királyság",
+      "country": "Franciaország",
       "category": "Üzemanyag",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbGFmSGJDNUJfcGFZS1FjcG02Sy0wMGN0N19LWk53T1RrZ1N3dUQzSTRISlV0M0RmMU4wdnhJV2pLSGRrOEU4RTJrdndZUldzZmYwX3ZLNkMzYU9rRWZUaEZRSlcwUmNCYWFsTXpBSXU1cjJwUmRyRTJ6NkFPT0s3OWVMRjhSZEVVYTc0MVhwUUl4T1R3WWJMWGxRbTNua1MyR0NEaWtRVy15YnB3?oc=5",
       "published": "2026-11-20T08:00:00+00:00",
       "urgent": false,
@@ -2143,12 +2143,24 @@
       "summary": "DFDS cancels Friday Rosslare–Dunkirk sailing as bad weather disrupts freight schedule HGV Ireland",
       "country": "Írország",
       "category": "Egyéb",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOC15V3ZLX2lhdW90N3dMNHFrSlpPYVFXaUEtdXpjT012OWxSVjJYRlJFY2Y2TUhLY3JkbzJRNE1vUzVqNEVWaUdJNEYxMnV6eU5BeVZBTGJoN2VBamRCd0VET3V0S3dDWEM3UXBuQUsxazl6Y2xIR1pFYVZ2YTRIczRWQzJGbXY3bmIzbEh2ZzRyMkJXdzhHa0R4QTZiWmVVZ3VIZlM0UEIyQU8tZWJLbEdFYw?oc=5",
       "published": "2026-11-20T08:00:00+00:00",
       "urgent": false,
       "title_hu": "A DFDS törli a pénteki Rosslare–Dunkerque járatot, mivel a rossz időjárás zavarja a teherfuvarozási menetrendet – HGV Ireland",
       "summary_hu": "A DFDS törli a pénteki Rosslare–Dunkerque járatot, mivel a rossz időjárás zavart okoz a teherfuvarozási menetrendben HGV Írország"
+    },
+    {
+      "id": "d45f2e43e36766a0322e9722",
+      "title": "The hidden health toll of being a lorry driver tackled in Cannock - BBC",
+      "summary": "The hidden health toll of being a lorry driver tackled in Cannock BBC",
+      "country": "Írország",
+      "category": "Útdíj",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yalhBaFEtbHZfVlN5RFcwNFdWb0VzTG04V0xPc2lZaDhWMmxGUHJYeFJOWjhPMUdVVVF0UWxaV0g5OHlOVTU0aFhwQnBhcFpvRXd0OVlxWTFKb1k?oc=5",
+      "published": "2026-11-20T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "A teherautó-sofőrök rejtett egészségügyi terheit veszik górcső alá Cannockban – BBC"
     },
     {
       "id": "e47c200acc9a80a6a697e1dc",
@@ -2164,31 +2176,6 @@
       "summary_hu": "ADR 2027: Amit az ír fuvarozóknak tudniuk kell az új veszélyes árukra vonatkozó szabályokról HGV Ireland"
     },
     {
-      "id": "6d57eb8d7b0506613de22025",
-      "title": "Autonomous truck firm Einride's quarterly revenue climbs on new customer additions - ET Auto",
-      "summary": "Autonomous truck firm Einride's quarterly revenue climbs on new customer additions ET Auto",
-      "country": "Svédország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPZkZ2aFpkWTJhVmdHU1gzZV9pSTQyN3N6d185cEJ5MG1sMnU4UzZQS0E1VThjWlJfVWJUZXdCZjFUX3Fxck9ORGxVZk01ZG5rTlMxOGJKX0pUTmN6WFl5dUxTZTFZdXVaY1c5Q0lndTFUTnliZVpybHVTMld4TlJVdnZuYV9oNWpiUHZvQkhyQkpwb25GQTlQYVMya2dtUTY3WWstVnRlLXR4ZFd4NUJpbUR2cUVTNzJDdnotRGxOWHdjdWtOdTBUZFhfRDY0RFRQbDNJVjRGbWQyODVWUzJuVEswZWVIZ0dNNDhwdmk4T2lEdEo2cjVjeFFLb2JJaG5XVFR2MTlZcVJJUi1jZXlDVnBCWTI4bkFKVUY2VEl0X3pJZml0cXItbFNGWEZzOHBQM1FhdDhn0gHzAUFVX3lxTE9GdEE0VWdwTlJvcXhxc2FnUUcyVFN4ZWgza081cnZTYk1LWnM2WmV2UWtjRnFrdFU5d09saXNLOEw5bFFuWXhSY3Rrb25oMnZ3QWhKaGRFbG8tdnJBWDYwaWFkWDZKUmxHYkxyMjhlcVBKTDZrTU1LLWZnYmM5YmtzTXBtaHNuclFoQVJlT1pJMzJob0g2aGhtQ2xlSDBRTkRHdG00LXVtcHJ1SnRMbWplNFpFRjZQckxUc0NsNFI2ZHRSRnluU0EyUVlkdHBkNW5zWGNERzEtR0NaNEtwU1UteDV1RXpzOFYtWlU5NzduSnltcw?oc=5",
-      "published": "2026-11-20T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Az önvezető teherautókat gyártó Einride negyedéves árbevétele az új ügyfelek megjelenésének köszönhetően nőtt – ET Auto",
-      "summary_hu": "Az önvezető teherautókat gyártó Einride negyedéves árbevétele az új ügyfeleknek köszönhetően növekedett ET Auto"
-    },
-    {
-      "id": "d45f2e43e36766a0322e9722",
-      "title": "The hidden health toll of being a lorry driver tackled in Cannock - BBC",
-      "summary": "The hidden health toll of being a lorry driver tackled in Cannock BBC",
-      "country": "Írország",
-      "category": "Útdíj",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yalhBaFEtbHZfVlN5RFcwNFdWb0VzTG04V0xPc2lZaDhWMmxGUHJYeFJOWjhPMUdVVVF0UWxaV0g5OHlOVTU0aFhwQnBhcFpvRXd0OVlxWTFKb1k?oc=5",
-      "published": "2026-11-20T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A teherautó-sofőrök rejtett egészségügyi terheit veszik górcső alá Cannockban – BBC"
-    },
-    {
       "id": "c056ffd7fa62cce420b38ceb",
       "title": "Black Friday marks weeks of increased pressure for fleets in Ireland according to Geotab - HGV Ireland",
       "summary": "Black Friday marks weeks of increased pressure for fleets in Ireland according to Geotab HGV Ireland",
@@ -2200,6 +2187,19 @@
       "urgent": false,
       "title_hu": "A Geotab szerint a Black Friday hetekig tartó fokozott nyomást jelent az írországi flották számára – HGV Ireland",
       "summary_hu": "A Geotab HGV Ireland szerint a Black Friday hetekig tartó fokozott nyomást jelent az írországi flották számára"
+    },
+    {
+      "id": "6d57eb8d7b0506613de22025",
+      "title": "Autonomous truck firm Einride's quarterly revenue climbs on new customer additions - ET Auto",
+      "summary": "Autonomous truck firm Einride's quarterly revenue climbs on new customer additions ET Auto",
+      "country": "Svédország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPZkZ2aFpkWTJhVmdHU1gzZV9pSTQyN3N6d185cEJ5MG1sMnU4UzZQS0E1VThjWlJfVWJUZXdCZjFUX3Fxck9ORGxVZk01ZG5rTlMxOGJKX0pUTmN6WFl5dUxTZTFZdXVaY1c5Q0lndTFUTnliZVpybHVTMld4TlJVdnZuYV9oNWpiUHZvQkhyQkpwb25GQTlQYVMya2dtUTY3WWstVnRlLXR4ZFd4NUJpbUR2cUVTNzJDdnotRGxOWHdjdWtOdTBUZFhfRDY0RFRQbDNJVjRGbWQyODVWUzJuVEswZWVIZ0dNNDhwdmk4T2lEdEo2cjVjeFFLb2JJaG5XVFR2MTlZcVJJUi1jZXlDVnBCWTI4bkFKVUY2VEl0X3pJZml0cXItbFNGWEZzOHBQM1FhdDhn0gHzAUFVX3lxTE9GdEE0VWdwTlJvcXhxc2FnUUcyVFN4ZWgza081cnZTYk1LWnM2WmV2UWtjRnFrdFU5d09saXNLOEw5bFFuWXhSY3Rrb25oMnZ3QWhKaGRFbG8tdnJBWDYwaWFkWDZKUmxHYkxyMjhlcVBKTDZrTU1LLWZnYmM5YmtzTXBtaHNuclFoQVJlT1pJMzJob0g2aGhtQ2xlSDBRTkRHdG00LXVtcHJ1SnRMbWplNFpFRjZQckxUc0NsNFI2ZHRSRnluU0EyUVlkdHBkNW5zWGNERzEtR0NaNEtwU1UteDV1RXpzOFYtWlU5NzduSnltcw?oc=5",
+      "published": "2026-11-20T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Az önvezető teherautókat gyártó Einride negyedéves árbevétele az új ügyfelek megjelenésének köszönhetően nőtt – ET Auto",
+      "summary_hu": "Az önvezető teherautókat gyártó Einride negyedéves árbevétele az új ügyfeleknek köszönhetően növekedett ET Auto"
     },
     {
       "id": "cb86ded63fe4aed6a9c829a6",
@@ -3726,12 +3726,9 @@
       "summary_hu": "Új kézikönyv szállítmányozóknak a Közép-folyosóra összpontosítva IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
     }
   ],
-  "updated_at": "2026-12-04T02:43:21.062948+00:00",
-  "sources_ok": 32,
+  "updated_at": "2026-12-04T04:39:58.769235+00:00",
+  "sources_ok": 34,
   "sources_total": 34,
-  "sources_failed": [
-    "Google News RSS – Belgium fuvarozás",
-    "Google News RSS – Szlovénia fuvarozás"
-  ],
+  "sources_failed": [],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
