@@ -1,6 +1,43 @@
 {
   "items": [
     {
+      "id": "dba7aeedc2492eee396969ae",
+      "title": "European Trucking Rates Climb as Freight Volumes Fall - Wisevoter",
+      "summary": "European Trucking Rates Climb as Freight Volumes Fall Wisevoter",
+      "country": "Németország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdjJxeGFEaml3TmY5UFZfdGh5OERyNm1aSlNROWtteUxFMGJrVmZtVnRCWVdoZEZCanA1Y2prak9WQk55bmpiUm5tNWhlSVBCU2dpcVVCN09VSVh3MjA1Z1RsekZGSkF0cDh1Z2JOREdzUHJVX1JPNVYzZEFtaXd5QjN0QjRQWVNDSVgyVnVB?oc=5",
+      "published": "2026-12-04T06:01:01+00:00",
+      "urgent": false,
+      "title_hu": "Emelkednek az európai teherfuvarozási díjak, miközben csökken a szállított áruk mennyisége – Wisevoter"
+    },
+    {
+      "id": "05537406282552ef3b061fa6",
+      "title": "Four Hungarians die after car crashes into lorry on Italian motorway - Daily News Hungary",
+      "summary": "Four Hungarians die after car crashes into lorry on Italian motorway Daily News Hungary",
+      "country": "EU",
+      "category": "Egyéb",
+      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yLVJWZThXeVBFMTdxcDZsLVpHT0ZmVnVsSFZEWENaMTJjZ0RpaDdjNVJRUGFKazdFQXI0WG9ybjBpZDl6RDBjVzhxOGdzT25YQnlYdzBEZEp3dUUycDRlTUR0SlpfeG9XQklrOUF0RlRVMWZXUk9INEljR3ZMNE0?oc=5",
+      "published": "2026-12-04T05:34:00+00:00",
+      "urgent": false,
+      "title_hu": "Négy magyar halt meg, miután egy autó teherautónak ütközött egy olasz autópályán – Daily News Hungary"
+    },
+    {
+      "id": "855b536090e986016cd529df",
+      "title": "‘Keeps eating into profits’: China’s electric truck surge hits insurance wall - South China Morning Post",
+      "summary": "‘Keeps eating into profits’: China’s electric truck surge hits insurance wall South China Morning Post",
+      "country": "Magyarország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Magyarország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQR3NvaFdaOVE5dFlyT1FaX2MzcmZScUQ3YmNzYWhEN1JrbnRRWVNHWnMzb0o5dE9CMXU5OHBmbk03WTFLQkJLc3I4QVZMdmEzNTJLdW5tclRQb0MxMXBTYWVhUnJNLWk1cTFuTF83dE5KYkpYeWdhelVTWTB5am1OanREV19uOVJRYW1CaDZtWjNIaThzV2lab3FFczB0dk55ZzlQbkQwaEtpcDBWSjVIeHRJVUlydlY1aWZoQ0pUbEF5dzNDSDdYZFJB0gHKAUFVX3lxTFBHc29oV1o5UTl0WXJPUVpfYzNyZlJxRDdiY3NhaEQ3UmtudFFZU0daczNvSjl0T0IxdTk4cGZuTTdZMUtCQktzcjhBVkx2YTM1Mkt1bm1yVFBvQzExcFNhZWFSck0taTVxMW5MXzd0TkpiSlh5Z2F6VVNZMHlqbU5qdERXX245UlFhbUJoNm1aM0hpOHNXaVpvcUVzMHR2TnlnOVBuRDBoS2lwMFZKNUh4dElVSXJ2VjVpZmhDSlRsQXl3M0NIN1hkUkE?oc=5",
+      "published": "2026-12-04T04:19:07+00:00",
+      "urgent": false,
+      "title_hu": "„Egyre jobban csökkenti a nyereséget”: Kína elektromos teherautó-boomja ütközik a biztosítási falba – South China Morning Post",
+      "summary_hu": "„Egyre jobban csökkenti a nyereséget”: Kína elektromos teherautó-boomja ütközik a biztosítási falba South China Morning Post"
+    },
+    {
       "id": "3b4a0412ebaaf22783556357",
       "title": "Nationwide Tugboat Strike Starts in France to Defend Cabotage Regulation - The Maritime Executive",
       "summary": "Nationwide Tugboat Strike Starts in France to Defend Cabotage Regulation The Maritime Executive",
@@ -141,9 +178,9 @@
       "id": "dc25807fa528875c1b79789c",
       "title": "Moroccan Transport Minister Raises Unresolved Truck Driver Visa Problems With EU Ambassador - SchengenVisaInfo",
       "summary": "Moroccan Transport Minister Raises Unresolved Truck Driver Visa Problems With EU Ambassador SchengenVisaInfo",
-      "country": "Spanyolország",
+      "country": "Németország",
       "category": "Vízum",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRVl5VzJuYTdCQ3hidmNsenhuWFdzM3E1VjItb0xaQmlsWWVtNURNc1pGZmFwZkhpM3FSSUFsRzlQbHNGbGJHYm1rQWIxeVBNeVNaU2VvRjFlVWxnUUFwN0J3MV9lV1ZIcHRpZWZ4dENkX0I1Vl9DSXQzd1RZSmw5MHp5a0xkaFZnNzVJaGNDYmxXdjFnb0RvajVSUm5LQnc1UVpqZVlhVFZDeVlNcGZBdTdTa3Q1OGllbDRZOEI4SkpaQlBJ?oc=5",
       "published": "2026-12-02T15:56:11+00:00",
       "urgent": false,
@@ -303,7 +340,7 @@
       "summary": "Türkiye, Bulgaria agree to open new freight border crossing to ease congestion Anadolu Ajansı",
       "country": "Bulgária",
       "category": "Határ",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVXN0VWdfUFpVWFA4SWtEajE0dFhxRFZuT2ZLV09XMlhpanNycFYtREZQQ2NuUkt1U2czU0lTLWQ4TDZSSlRqaTVSUEJSeEdjM1c1S3I1cVkwdTNYelp3Y0dLeDQxOGJ6c0UyeWdVejhaRndFMHhfQzBudkhJYnV3Wmgzc1Q1X3lnb1hpelBBTVhLbkJyX0VnS2dYOTFkR2JlaTF2QW1RTnRYd0pXeHJVeGFXQ1dkT0k4X0E?oc=5",
       "published": "2026-12-01T16:05:20+00:00",
       "urgent": false,
@@ -601,7 +638,7 @@
       "summary": "Poland Opposes Extending EU-Ukraine Road Transport Deal Wisevoter",
       "country": "Lengyelország",
       "category": "Egyéb",
-      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Szlovákia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON19CcjNCTmpxQ1lLWm9hNF9jNkNSd0haTHVmb190MS1iaFZXcUw5T1h6aExfLUN1V3h2Vk9PdFU0YlYxR3B6bWZBelVTaHROOGtObXowRzJhTWdvVEowZTdRRHh4UjI1dGlIN2Y5V0lGeUg3SWxfM2RBZ1NTRnFaZ2xWR09SUTNvckNCVl93YU5FMlU?oc=5",
       "published": "2026-11-30T12:18:56+00:00",
       "urgent": false,
@@ -1008,18 +1045,6 @@
       "title_hu": "A Solin–Klis út lezárása: éjszakai munkálatok és kerülőút – KarloBag.eu"
     },
     {
-      "id": "0dbc0c232150c3d7dddd9550",
-      "title": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers - HGV Ireland",
-      "summary": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW1xR0NhTno4a2hvWjB0bmJNdE1nLTk4Y0xZMVpoa05JNDZoNzlZZHNZMDNCNkNnS3BXUkFKMno5MmFkejdxRnctd1B0YWxDcVloeXRuYUNoSjBCZ2RCb3hTSGRWVDBSMzk5Ui1Hc19fLUlfa0tiRjNLTUxXOXR2cXkwZHUwXzg2TXk2bG95QVRRSFF4OUlQYll3TVU2dUNQUE5BSg?oc=5",
-      "published": "2026-11-27T09:24:40+00:00",
-      "urgent": false,
-      "title_hu": "Az Hibernia Line megszünteti a Cork–Boulogne kompjáratot, ami súlyos csapás a munsteri fuvarozóknak – HGV Ireland"
-    },
-    {
       "id": "95fc378f29b3759eaf3c1e12",
       "title": "CLdN joins Stena in raising Irish Sea freight surcharges from 1 December - HGV Ireland",
       "summary": "CLdN joins Stena in raising Irish Sea freight surcharges from 1 December HGV Ireland",
@@ -1042,6 +1067,18 @@
       "published": "2026-11-27T09:24:40+00:00",
       "urgent": false,
       "title_hu": "A szeptemberi és októberi RTSS-kifizetések várhatóan karácsony előtt érkeznek meg – HGV Írország"
+    },
+    {
+      "id": "0dbc0c232150c3d7dddd9550",
+      "title": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers - HGV Ireland",
+      "summary": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW1xR0NhTno4a2hvWjB0bmJNdE1nLTk4Y0xZMVpoa05JNDZoNzlZZHNZMDNCNkNnS3BXUkFKMno5MmFkejdxRnctd1B0YWxDcVloeXRuYUNoSjBCZ2RCb3hTSGRWVDBSMzk5Ui1Hc19fLUlfa0tiRjNLTUxXOXR2cXkwZHUwXzg2TXk2bG95QVRRSFF4OUlQYll3TVU2dUNQUE5BSg?oc=5",
+      "published": "2026-11-27T09:24:40+00:00",
+      "urgent": false,
+      "title_hu": "Az Hibernia Line megszünteti a Cork–Boulogne kompjáratot, ami súlyos csapás a munsteri fuvarozóknak – HGV Ireland"
     },
     {
       "id": "3b6b2c29df0404f5ed4525ae",
@@ -2126,31 +2163,6 @@
       "summary_hu": "Románia az útdíjra vonatkozó szabályok miatt jogsértési értesítést kapott nyolc másik uniós állammal együtt Informat.ro"
     },
     {
-      "id": "f5136b1c38abb71e6c5f93a8",
-      "title": "Europe paying €200 million a day diesel premium, report shows - Transport & Environment",
-      "summary": "Europe paying €200 million a day diesel premium, report shows Transport & Environment",
-      "country": "Franciaország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbGFmSGJDNUJfcGFZS1FjcG02Sy0wMGN0N19LWk53T1RrZ1N3dUQzSTRISlV0M0RmMU4wdnhJV2pLSGRrOEU4RTJrdndZUldzZmYwX3ZLNkMzYU9rRWZUaEZRSlcwUmNCYWFsTXpBSXU1cjJwUmRyRTJ6NkFPT0s3OWVMRjhSZEVVYTc0MVhwUUl4T1R3WWJMWGxRbTNua1MyR0NEaWtRVy15YnB3?oc=5",
-      "published": "2026-11-20T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Egy jelentés szerint Európa naponta 200 millió eurót fizet dízelprémiumként – Transport & Environment"
-    },
-    {
-      "id": "90b2dc7f79f281d826bb4a11",
-      "title": "DFDS cancels Friday Rosslare–Dunkirk sailing as bad weather disrupts freight schedule - HGV Ireland",
-      "summary": "DFDS cancels Friday Rosslare–Dunkirk sailing as bad weather disrupts freight schedule HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOC15V3ZLX2lhdW90N3dMNHFrSlpPYVFXaUEtdXpjT012OWxSVjJYRlJFY2Y2TUhLY3JkbzJRNE1vUzVqNEVWaUdJNEYxMnV6eU5BeVZBTGJoN2VBamRCd0VET3V0S3dDWEM3UXBuQUsxazl6Y2xIR1pFYVZ2YTRIczRWQzJGbXY3bmIzbEh2ZzRyMkJXdzhHa0R4QTZiWmVVZ3VIZlM0UEIyQU8tZWJLbEdFYw?oc=5",
-      "published": "2026-11-20T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A DFDS törli a pénteki Rosslare–Dunkerque járatot, mivel a rossz időjárás zavarja a teherfuvarozási menetrendet – HGV Ireland",
-      "summary_hu": "A DFDS törli a pénteki Rosslare–Dunkerque járatot, mivel a rossz időjárás zavart okoz a teherfuvarozási menetrendben HGV Írország"
-    },
-    {
       "id": "d45f2e43e36766a0322e9722",
       "title": "The hidden health toll of being a lorry driver tackled in Cannock - BBC",
       "summary": "The hidden health toll of being a lorry driver tackled in Cannock BBC",
@@ -2174,6 +2186,19 @@
       "urgent": false,
       "title_hu": "ADR 2027: Amit az ír fuvarozóknak tudniuk kell az új, veszélyes árukra vonatkozó szabályokról – HGV Ireland",
       "summary_hu": "ADR 2027: Amit az ír fuvarozóknak tudniuk kell az új veszélyes árukra vonatkozó szabályokról HGV Ireland"
+    },
+    {
+      "id": "90b2dc7f79f281d826bb4a11",
+      "title": "DFDS cancels Friday Rosslare–Dunkirk sailing as bad weather disrupts freight schedule - HGV Ireland",
+      "summary": "DFDS cancels Friday Rosslare–Dunkirk sailing as bad weather disrupts freight schedule HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOOC15V3ZLX2lhdW90N3dMNHFrSlpPYVFXaUEtdXpjT012OWxSVjJYRlJFY2Y2TUhLY3JkbzJRNE1vUzVqNEVWaUdJNEYxMnV6eU5BeVZBTGJoN2VBamRCd0VET3V0S3dDWEM3UXBuQUsxazl6Y2xIR1pFYVZ2YTRIczRWQzJGbXY3bmIzbEh2ZzRyMkJXdzhHa0R4QTZiWmVVZ3VIZlM0UEIyQU8tZWJLbEdFYw?oc=5",
+      "published": "2026-11-20T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "A DFDS törli a pénteki Rosslare–Dunkerque járatot, mivel a rossz időjárás zavarja a teherfuvarozási menetrendet – HGV Ireland",
+      "summary_hu": "A DFDS törli a pénteki Rosslare–Dunkerque járatot, mivel a rossz időjárás zavart okoz a teherfuvarozási menetrendben HGV Írország"
     },
     {
       "id": "c056ffd7fa62cce420b38ceb",
@@ -2200,6 +2225,18 @@
       "urgent": false,
       "title_hu": "Az önvezető teherautókat gyártó Einride negyedéves árbevétele az új ügyfelek megjelenésének köszönhetően nőtt – ET Auto",
       "summary_hu": "Az önvezető teherautókat gyártó Einride negyedéves árbevétele az új ügyfeleknek köszönhetően növekedett ET Auto"
+    },
+    {
+      "id": "f5136b1c38abb71e6c5f93a8",
+      "title": "Europe paying €200 million a day diesel premium, report shows - Transport & Environment",
+      "summary": "Europe paying €200 million a day diesel premium, report shows Transport & Environment",
+      "country": "Franciaország",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbGFmSGJDNUJfcGFZS1FjcG02Sy0wMGN0N19LWk53T1RrZ1N3dUQzSTRISlV0M0RmMU4wdnhJV2pLSGRrOEU4RTJrdndZUldzZmYwX3ZLNkMzYU9rRWZUaEZRSlcwUmNCYWFsTXpBSXU1cjJwUmRyRTJ6NkFPT0s3OWVMRjhSZEVVYTc0MVhwUUl4T1R3WWJMWGxRbTNua1MyR0NEaWtRVy15YnB3?oc=5",
+      "published": "2026-11-20T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Egy jelentés szerint Európa naponta 200 millió eurót fizet dízelprémiumként – Transport & Environment"
     },
     {
       "id": "cb86ded63fe4aed6a9c829a6",
@@ -3687,48 +3724,15 @@
       "published": "2026-11-12T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Spanyolország: A közúti árufuvarozás gazdasága és piaca 2026 harmadik negyedévében – Upply"
-    },
-    {
-      "id": "501af7cc3f5704c8472eb253",
-      "title": "Friday fuel convoys cancelled as Dublin protest remains planned - HGV Ireland",
-      "summary": "Friday fuel convoys cancelled as Dublin protest remains planned HGV Ireland",
-      "country": "Írország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYW5Dal8tMGJheEFKYUVfZTdXR3hteW5nUkpnbGhIblVrSVQ1VFoxb3M0azJzejRsMmVObVJUeXdObW9GTzJGdG10eXdnbU01Ql9vY2RCaW91M2tzVmp6SG54TElCYmVxYjNFWTNYNkpIVWllRDAyVVpyNnlfMjl0Qm51ZThjMHozRVotS3VOMVd2bUNzZHc?oc=5",
-      "published": "2026-11-12T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A pénteki üzemanyag-konvojokat törölték, mivel a dublini tiltakozás továbbra is tervben van – HGV Ireland"
-    },
-    {
-      "id": "06a8558ed96f33cbaa73d62d",
-      "title": "IRU backs €91.3 billion EU infrastructure funding proposal - HGV Ireland",
-      "summary": "IRU backs €91.3 billion EU infrastructure funding proposal HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOV0Vfc2FyX28tS3BOdXl5OXNKVTRVOWEwZ3lhY1BZbmRydU1NRHpVbHRyLUt0cjY3TDlQM3JweV9LU2x3aEoyNFZ4WUtUeXc1ci1VY2ZxdUh4aW5CSEw2dDVZbmpnakhldnFLOG1rdDZsT0RRclVuUzRQb0V1Z2dROUhqQXhlc0ltbktsbm1EWQ?oc=5",
-      "published": "2026-11-12T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Az IRU támogatja az EU 91,3 milliárd eurós infrastrukturális finanszírozási javaslatát – HGV Ireland"
-    },
-    {
-      "id": "c2b48c81268e5e7d6fe597a0",
-      "title": "New handbook for freight forwarders with Middle Corridor focus - IRU | World Road Transport Organisation",
-      "summary": "New handbook for freight forwarders with Middle Corridor focus IRU | World Road Transport Organisation",
-      "country": "Lengyelország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS3pBbk5qNkJkNHlWYkNFaF9heXZxZUZhdkZPaGU3ZDZUbTRPbGpLUG5kYVA4X1F5SHZYT2l0dEVlYWlvYmZTRnlTZkVIWVFhRjNFakxOSjAyWmNNZkc4RmNtWFdJRHRSaHcxcE1GejVEeVBqcnlZOVo5blpDSzlDblBNMXdZdW9QTG9FX3JyTlNXWi1ra2hwMVJOaF85Zw?oc=5",
-      "published": "2026-11-12T07:52:49+00:00",
-      "urgent": false,
-      "title_hu": "Új kézikönyv a szállítmányozóknak a Közép-folyosóra összpontosítva – IRU | Nemzetközi Közúti Szállítmányozási Szervezet",
-      "summary_hu": "Új kézikönyv szállítmányozóknak a Közép-folyosóra összpontosítva IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
     }
   ],
-  "updated_at": "2026-12-04T04:39:58.769235+00:00",
-  "sources_ok": 34,
+  "updated_at": "2026-12-04T06:22:24.969261+00:00",
+  "sources_ok": 31,
   "sources_total": 34,
-  "sources_failed": [],
+  "sources_failed": [
+    "Google News RSS – Bulgária fuvarozás",
+    "Google News RSS – Franciaország fuvarozás",
+    "Google News RSS – Hollandia fuvarozás"
+  ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
