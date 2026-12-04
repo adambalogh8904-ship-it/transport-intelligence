@@ -61,6 +61,19 @@
       "title_hu": "Kibocsátásmentes tehergépjárművek tesztelése – IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
     },
     {
+      "id": "c8c266338eb333cc52f3a2fc",
+      "title": "In Moldova, truck traffic has been restricted due to icy roads, and a yellow alert has been issued in Poland - UA.NEWS",
+      "summary": "In Moldova, truck traffic has been restricted due to icy roads, and a yellow alert has been issued in Poland UA.NEWS",
+      "country": "Lengyelország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRU92TUNDR0EwRzdXQ1dEYnluVzRLYU5DSEtZaDdvZ1JyUTZibVE0QkVxLUZseEhOcm1HVnl2X2xNRVNGVy1IZndnTXZySFNTYV9NRHBaNFkyZUJ0YnA2cFczdk9oa3gyQ3Z4LXFjWUpNZTRGbWgxWWI5TWRHaHVhaXJaVFl2ZnNmZTY2akNCcmZqV1JvOGNNdklBMlhPTE1lakpjWDY4VHpXN1RfejF5UWV5QkViMW9aRmpCRVVkUXRqWUVI?oc=5",
+      "published": "2026-12-04T09:11:28+00:00",
+      "urgent": false,
+      "title_hu": "Moldovában a jeges utak miatt korlátozták a tehergépjármű-forgalmat, Lengyelországban pedig sárga riasztást adtak ki – UA.NEWS",
+      "summary_hu": "Moldovában a jeges utak miatt korlátozták a tehergépkocsiforgalmat, Lengyelországban pedig sárga riasztást adtak ki. UA.NEWS"
+    },
+    {
       "id": "00c9c8062ca4fbb19d4ee840",
       "title": "Drivers in France launch court case against 2.5% motorway toll rise - connexionfrance",
       "summary": "Drivers in France launch court case against 2.5% motorway toll rise connexionfrance",
@@ -3709,26 +3722,11 @@
       "urgent": false,
       "title_hu": "Olaszországban letartóztattak egy román kamionsofőrt, aki állítólag megpróbált gázolajat lopni egy kamion tartályából – Informat.ro",
       "summary_hu": "Olaszországban letartóztattak egy román kamionsofőrt, aki állítólag megpróbált gázolajat lopni egy kamion tartályából – Informat.ro"
-    },
-    {
-      "id": "28680b71b05130b5af46c959",
-      "title": "MAN Truck & Bus and Hylane Agree Long-term Rental Partnership - Automotive / Trucking / RV - MAN Group - NewswireToday",
-      "summary": "MAN Truck & Bus and Hylane Agree Long-term Rental Partnership - Automotive / Trucking / RV - MAN Group NewswireToday",
-      "country": "Hollandia",
-      "category": "Egyéb",
-      "source": "Google News RSS – Hollandia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU01PbTkxcms3bFFuNWZ0NmFIVW16bmo2QkF3YmlnWEVrSzVtOGU3N2ZUZmF0emhFdVZRUFhnS0lLbWd5R3Z1aVdackxNVzhLQnFRUWpkblVhVVF3R09rYjRYYk52cFJlb0VZMm55SjVKUFFQckRWLXMyNERTcU4yNkFyTkZTREx6X1R6ODcwWGNmTjZNMFlCdTJwYUllQU9FX3NUSEp5TEdSUQ?oc=5",
-      "published": "2026-11-12T17:54:17+00:00",
-      "urgent": false,
-      "title_hu": "A MAN Truck & Bus és a Hylane hosszú távú bérleti partnerségről állapodtak meg – Autóipar / Tehergépjármű-ipar / Lakóautók – MAN Csoport – NewswireToday",
-      "summary_hu": "A MAN Truck & Bus és a Hylane hosszú távú bérleti partnerségről állapodtak meg – Gépjárműipar / Tehergépkocsik / Lakóautók – MAN Csoport Hírügynökség Ma"
     }
   ],
-  "updated_at": "2026-12-04T21:11:32.516028+00:00",
-  "sources_ok": 33,
+  "updated_at": "2026-12-04T22:12:40.027871+00:00",
+  "sources_ok": 34,
   "sources_total": 34,
-  "sources_failed": [
-    "Google News RSS – Bulgária fuvarozás"
-  ],
+  "sources_failed": [],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
