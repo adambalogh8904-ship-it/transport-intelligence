@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "8f757acd7f7fab2bd56672dc",
+      "title": "A New Era for Freight Transport and Connectivity in Greece - ΟΦΑΕ",
+      "summary": "A New Era for Freight Transport and Connectivity in Greece ΟΦΑΕ",
+      "country": "Görögország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Görögország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUkg1QU13V002M2dvVGtWT1R5ZlFtTmFZTTJDU0pnTE94X3dweWFnM2ptZ2VobnhRSE14THVjR3h6YmxGN2Vjcld0X3RmNXZnQS14ZkFONExYY1M4UG9KX3NXd0Nsb3NTZW50TmJDQUJOZi1Gcm5sd2tjNHprdXJFSHhTUUdxQ09CUFdhVE5VWVRvZjA?oc=5",
+      "published": "2026-12-04T22:13:20+00:00",
+      "urgent": false,
+      "title_hu": "Új korszak az árufuvarozásban és az összeköttetésekben Görögországban – ΟΦΑΕ"
+    },
+    {
       "id": "c9ff595aaa2d2a971cea5182",
       "title": "Maersk and IKEA Start Electric Freight Transport in Spain - Fuel Cells Works",
       "summary": "Maersk and IKEA Start Electric Freight Transport in Spain Fuel Cells Works",
@@ -39,8 +51,8 @@
     },
     {
       "id": "c3b6598c864052b696a42ffa",
-      "title": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic betwee - Facebook",
-      "summary": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic betwee Facebook",
+      "title": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic between 9am and 4pm on Saturday 5th and Sunday 6th December. The road will remain open for traffic attending the Christmas Market, however all other motorists wishing to travel through the area will be diverted. Drivers are advised to plan their journeys in advance, allow extra time and follow the signed diversion routes while the event is taking place. The restrictions are being put in place to help manage traffic and ensure the Christmas Market can take place safely over the weekend. #Christmas #christmasmarket #normanbyhall - Facebook",
+      "summary": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic between 9am and 4pm on Saturday 5th and Sunday 6th December. The road will remain open for traffic attending the Christmas Market, however all other motorists wishing to travel through the area will be diverted. Drivers are advised to plan their journeys in advance, allow extra time and follow the signed diversion routes while the event is taking place. The restrictions are being put in place to help manage traffic and ensure the Christmas Market can take place safely over the weekend. #Christmas #christmasmarket #normanbyhall Facebook",
       "country": "Egyesült Királyság",
       "category": "Útlezárás",
       "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
@@ -612,7 +624,7 @@
       "summary": "Heavy truck traffic at the border with Turkey ᐉ News from Fakti.bg - Bulgaria Fakti.bg",
       "country": "Bulgária",
       "category": "Határ",
-      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Görögország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVkJ0TVNwcXlhOG16WXRRTktnUGxmNzZwNU1Md0lvQjM3cnlZV1NNV090SmFpdWlzMlliYUpyeTRjUU5JYy1jMllUVkhDcjNFTm4tb2hjcW1UU0NDek5Db1lNcmpBbHhuc19UMXVpVEVudkxtTzlWcGRwRnd5c2V3UldEbko4UGJ2amc?oc=5",
       "published": "2026-12-01T04:22:00+00:00",
       "urgent": false,
@@ -1269,9 +1281,9 @@
       "id": "2ab675acf73ce95c47e32b66",
       "title": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - БНР Новини",
       "summary": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings БНР Новини",
-      "country": "Bulgária",
+      "country": "Szerbia",
       "category": "Határ",
-      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZHNpTnF2a1dBQmZJYlVtdm1mVms0NlI1TW00SllmS0tKY1A2eGZpampxclBWV1NzdGtHVmdtNFpfdmZiMDVRXzNJNGZ4cnVfekVoXzNST0RtSEdFMXlDWEtCd0dYNWo4ZGJGX2xpSS1GeUxwXzluSTFVcGxQWEt1SlNfd21yTEJXMURZclhJQTdiQUZaWnZuRnhtOGJiV0VNQ1lF?oc=5",
       "published": "2026-11-27T07:48:57+00:00",
       "urgent": false,
@@ -3711,21 +3723,9 @@
       "urgent": false,
       "title_hu": "A walesi alapítású logisztikai csoport 60 teherautós mérföldkövet ünnepel az európai üzleti tevékenységének bővülésével – Herald.Wales",
       "summary_hu": "A walesi alapítású logisztikai csoport 60 teherautós mérföldkövet ünnepel, miközben európai üzleti tevékenysége bővül – Herald.Wales"
-    },
-    {
-      "id": "791b179928e7732f263b3e45",
-      "title": "🚨A road closure is currently in place this evening - Facebook",
-      "summary": "🚨A road closure is currently in place this evening Facebook",
-      "country": "Egyesült Királyság",
-      "category": "Útlezárás",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTzRLdVBhOXNKaWd5cWpidFJVTDlTVjVyREJyc240S3FBb0VjRk5QZ0gzS3d0Q2ZieW80YW9Kak9hNmhRWFJucFM4eEQ4TGJMRnp3NWIzcGVQUVEwLTkwcG1XZlg4M2ppbzUtc0RSci11U00wckxPSFg2OVotMDNqbjBlOFprcGNpMUVZWjkyb1hyUUhmQVpYV3Z5WDFqbXJQS1ZBZ1Z6VXI3Ukp3Z2FzUTZ5NS16QQ?oc=5",
-      "published": "2026-11-12T19:48:03+00:00",
-      "urgent": false,
-      "title_hu": "🚨Ma este jelenleg útlezárás van érvényben – Facebook"
     }
   ],
-  "updated_at": "2026-12-04T23:16:14.529725+00:00",
+  "updated_at": "2026-12-05T00:17:17.142307+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
