@@ -150,8 +150,8 @@
     },
     {
       "id": "c3b6598c864052b696a42ffa",
-      "title": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic between 9am and 4pm on Saturday 5th and Sunday 6th December. The road will remain open for traffic attending the Christmas Market, however all other motorists wishing to travel through the area will be diverted. Drivers are advised to plan their journeys in advance, allow extra time and follow the signed diversion routes while the event is taking place. The restrictions are being put in place to help manage traffic and ensure the Christmas Market can take place safely over the weekend. #Christmas #christmasmarket #normanbyhall - Facebook",
-      "summary": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic between 9am and 4pm on Saturday 5th and Sunday 6th December. The road will remain open for traffic attending the Christmas Market, however all other motorists wishing to travel through the area will be diverted. Drivers are advised to plan their journeys in advance, allow extra time and follow the signed diversion routes while the event is taking place. The restrictions are being put in place to help manage traffic and ensure the Christmas Market can take place safely over the weekend. #Christmas #christmasmarket #normanbyhall Facebook",
+      "title": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic betwee - Facebook",
+      "summary": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic betwee Facebook",
       "country": "Egyesült Királyság",
       "category": "Útlezárás",
       "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
@@ -252,7 +252,7 @@
       "summary": "Four Hungarians die after car crashes into lorry on Italian motorway Daily News Hungary",
       "country": "EU",
       "category": "Egyéb",
-      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Magyarország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yLVJWZThXeVBFMTdxcDZsLVpHT0ZmVnVsSFZEWENaMTJjZ0RpaDdjNVJRUGFKazdFQXI0WG9ybjBpZDl6RDBjVzhxOGdzT25YQnlYdzBEZEp3dUUycDRlTUR0SlpfeG9XQklrOUF0RlRVMWZXUk9INEljR3ZMNE0?oc=5",
       "published": "2026-12-04T05:34:00+00:00",
       "urgent": false,
@@ -1743,7 +1743,7 @@
       "summary": "New truck toll in France’s Alsace: How operators can prepare IRU | World Road Transport Organisation",
       "country": "Franciaország",
       "category": "Útdíj",
-      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmgwRDR3bDNxSGhQTHdadVo3cEJYMEFzRDF1U1RJRmZ5cDBfQjBZZldweW0wUklheTl0WjJELWl3eWl3WjVkeG9BZ3IySWl2cEJ4NjJqbWJIVmFHUVplaUIyUVplb3o1dWZKdVVxbWo3QmZrS2tGR0dCMjUtcG1mTzRYaDdYeVpQZ3pRSnVaaXJoUHFWeHRicHRKT1JwN3l1?oc=5",
       "published": "2026-11-25T13:02:50+00:00",
       "urgent": false,
@@ -3727,9 +3727,23 @@
       "summary_hu": "Az akkumulátoros pótkocsik jelentősen csökkenthetik a teherautó-üzemeltetők dízelköltségeit ABC News & Headlines – Australian Broadcasting Corporation"
     }
   ],
-  "updated_at": "2026-12-05T17:10:46.013865+00:00",
-  "sources_ok": 34,
+  "updated_at": "2026-12-05T18:02:16.078904+00:00",
+  "sources_ok": 21,
   "sources_total": 34,
-  "sources_failed": [],
+  "sources_failed": [
+    "Google News RSS – Belgium fuvarozás",
+    "Google News RSS – Bulgária fuvarozás",
+    "Google News RSS – Ciprus fuvarozás",
+    "Google News RSS – Dánia fuvarozás",
+    "Google News RSS – Finnország fuvarozás",
+    "Google News RSS – Görögország fuvarozás",
+    "Google News RSS – Lengyelország fuvarozás",
+    "Google News RSS – Luxemburg fuvarozás",
+    "Google News RSS – Málta fuvarozás",
+    "Google News RSS – Németország fuvarozás",
+    "Google News RSS – Olaszország fuvarozás",
+    "Google News RSS – Románia fuvarozás",
+    "Google News RSS – Montenegró fuvarozás"
+  ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
