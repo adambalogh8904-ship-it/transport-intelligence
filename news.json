@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "id": "d76d9f852a4ebbe755f84557",
+      "title": "Ireland needs a road safety commissioner to tackle troubling death toll, says TD - The Irish Sun",
+      "summary": "Ireland needs a road safety commissioner to tackle troubling death toll, says TD The Irish Sun",
+      "country": "Írország",
+      "category": "Útdíj",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSDV1NVFhY2doZEkwYW1LaUQ0WkVlc0tNNFdpZm13dzlfdW9lNVBnZV91a0FINm0yVW90YW5vaXhfVnFDMnhKRDRhT043VnJzX0lNZ25rclJmNkN3MG5fNHZrRmlVYTFKd1JMUGp5S05HRFlXVWVNZEdiVE9haUlaeFdwMnYzTC1YTkdaOHBB?oc=5",
+      "published": "2026-12-05T08:02:18+00:00",
+      "urgent": false,
+      "title_hu": "Írországnak közúti biztonsági biztost kell kineveznie a riasztó halálozási arány kezelése érdekében – mondja egy parlamenti képviselő – The Irish Sun",
+      "summary_hu": "Írországnak közlekedésbiztonsági biztost kell kineveznie a riasztó halálozási számok kezelésére – mondja egy parlamenti képviselő The Irish Sun"
+    },
+    {
       "id": "2a65a3154448c45d179f8724",
       "title": "IRU calls for more practical Driver CPC training across the EU - HGV Ireland",
       "summary": "IRU calls for more practical Driver CPC training across the EU HGV Ireland",
@@ -87,8 +100,8 @@
     },
     {
       "id": "c3b6598c864052b696a42ffa",
-      "title": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic betwee - Facebook",
-      "summary": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic betwee Facebook",
+      "title": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic between 9am and 4pm on Saturday 5th and Sunday 6th December. The road will remain open for traffic attending the Christmas Market, however all other motorists wishing to travel through the area will be diverted. Drivers are advised to plan their journeys in advance, allow extra time and follow the signed diversion routes while the event is taking place. The restrictions are being put in place to help manage traffic and ensure the Christmas Market can take place safely over the weekend. #Christmas #christmasmarket #normanbyhall - Facebook",
+      "summary": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic between 9am and 4pm on Saturday 5th and Sunday 6th December. The road will remain open for traffic attending the Christmas Market, however all other motorists wishing to travel through the area will be diverted. Drivers are advised to plan their journeys in advance, allow extra time and follow the signed diversion routes while the event is taking place. The restrictions are being put in place to help manage traffic and ensure the Christmas Market can take place safely over the weekend. #Christmas #christmasmarket #normanbyhall Facebook",
       "country": "Egyesült Királyság",
       "category": "Útlezárás",
       "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
@@ -582,18 +595,6 @@
       "summary_hu": "Rossz sorrend? Hogyan kell sorrendbe állítani a közúti közlekedés dekarbonizációját? IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
     },
     {
-      "id": "344f6a3991bdc0e62fcdd303",
-      "title": "Hylane Turns Five: Expanding Zero-Emission Truck Fleet - Fuel Cells Works",
-      "summary": "Hylane Turns Five: Expanding Zero-Emission Truck Fleet Fuel Cells Works",
-      "country": "Németország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUFJfZWhJOUJ0Y1UxMHQwQmVoTjlkVlpPUFBQMGNwNVU1OHdWbUNFQlRpLThnQmdfX29sVW5pbEZHMU5HOXJrN2ZTT1N4Wl9JbnNZQzJDbW1uQVdTTkFGamV5S1U4R2Viemtjd1VrWUgzVG5QaFNYeVJGTEpfeTZwcE1VN1lXN1NSOUFqUUdWallJOXo3VGlYc3NrMVF5S2lRWWw0eHowWVk4WURfN1BMS0xkYU1rODVSOEx2ejZkSlFRZEt0eHhrbU13V3l0b1VmZTdLR3JrQWJRUQ?oc=5",
-      "published": "2026-12-01T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A Hylane ötéves lett: bővül a kibocsátásmentes teherautóflotta – Fuel Cells Works"
-    },
-    {
       "id": "61a966a055b8dade75f2007f",
       "title": "Diesel no longer part of trucking future, say investors - Transport & Environment",
       "summary": "Diesel no longer part of trucking future, say investors Transport & Environment",
@@ -604,6 +605,18 @@
       "published": "2026-12-01T08:00:00+00:00",
       "urgent": false,
       "title_hu": "A befektetők szerint a dízelnek már nincs helye a teherautók jövőjében – Transport & Environment"
+    },
+    {
+      "id": "344f6a3991bdc0e62fcdd303",
+      "title": "Hylane Turns Five: Expanding Zero-Emission Truck Fleet - Fuel Cells Works",
+      "summary": "Hylane Turns Five: Expanding Zero-Emission Truck Fleet Fuel Cells Works",
+      "country": "Németország",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUFJfZWhJOUJ0Y1UxMHQwQmVoTjlkVlpPUFBQMGNwNVU1OHdWbUNFQlRpLThnQmdfX29sVW5pbEZHMU5HOXJrN2ZTT1N4Wl9JbnNZQzJDbW1uQVdTTkFGamV5S1U4R2Viemtjd1VrWUgzVG5QaFNYeVJGTEpfeTZwcE1VN1lXN1NSOUFqUUdWallJOXo3VGlYc3NrMVF5S2lRWWw0eHowWVk4WURfN1BMS0xkYU1rODVSOEx2ejZkSlFRZEt0eHhrbU13V3l0b1VmZTdLR3JrQWJRUQ?oc=5",
+      "published": "2026-12-01T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "A Hylane ötéves lett: bővül a kibocsátásmentes teherautóflotta – Fuel Cells Works"
     },
     {
       "id": "4f0298f1a95c102cb9ccb648",
@@ -3710,21 +3723,9 @@
       "published": "2026-11-13T08:00:00+00:00",
       "urgent": false,
       "title_hu": "A LeShuttle Freight elindítja a Bedtime Stories szolgáltatást, hogy közelebb hozza a sofőröket az otthonukhoz – Nehéz tehergépjárművek, Írország"
-    },
-    {
-      "id": "9d10cd93c5833ead1a6998cf",
-      "title": "EU cabotage 2025: where foreign hauliers dominate domestic markets - Trans.INFO",
-      "summary": "EU cabotage 2025: where foreign hauliers dominate domestic markets Trans.INFO",
-      "country": "Luxemburg",
-      "category": "Egyéb",
-      "source": "Google News RSS – Luxemburg fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPRGJSdVFSNHFkQ29zZ0d4LVR6ZmpIN1FicGdFZU9zTlRlT0ZqNk15UzI5LWpSRVNNMk5CRGdoaDcwNlYzczRFQ2c3SDBqRU9fTjRhZm9mTzNDYUdTemNVemExRkRLYWpPWU42dDMzY1hqc2x1QnI4NTZibE1FYVgtcWpLSDJGanc?oc=5",
-      "published": "2026-11-13T04:51:40+00:00",
-      "urgent": false,
-      "title_hu": "Kabotázs az EU-ban 2025-ben: a külföldi fuvarozók uralják a belföldi piacokat – Trans.INFO"
     }
   ],
-  "updated_at": "2026-12-05T07:39:06.471886+00:00",
+  "updated_at": "2026-12-05T09:15:06.278781+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
