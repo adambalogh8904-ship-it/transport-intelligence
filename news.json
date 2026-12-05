@@ -659,9 +659,9 @@
       "id": "b57a579c4a37132b82fd0e58",
       "title": "Out of order? How to sequence decarbonisation in road transport - IRU | World Road Transport Organisation",
       "summary": "Out of order? How to sequence decarbonisation in road transport IRU | World Road Transport Organisation",
-      "country": "Románia",
+      "country": "Egyesült Királyság",
       "category": "Egyéb",
-      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTTRvR2otZ0tzdGZrQ29tYWxBVHlIZGZLaEh3UXNPVW9CNFJQWkx0Zk1FdE5QYTRtUlV2NnVMLXZJa0V4Rm4xSFlBNkFnS25TR21BaldPYTFPdWdWQU9WekVIaXQzazFCUThadXpEcExVeDNkOTJOMzNCcjdLTldYNnlPUDljRHV3cGVxUmpOUFQybFh1dVRhWlg0c0F2dw?oc=5",
       "published": "2026-12-01T10:13:18+00:00",
       "urgent": false,
@@ -908,7 +908,7 @@
       "summary": "Poland Opposes Extending EU-Ukraine Road Transport Deal Wisevoter",
       "country": "Lengyelország",
       "category": "Egyéb",
-      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxON19CcjNCTmpxQ1lLWm9hNF9jNkNSd0haTHVmb190MS1iaFZXcUw5T1h6aExfLUN1V3h2Vk9PdFU0YlYxR3B6bWZBelVTaHROOGtObXowRzJhTWdvVEowZTdRRHh4UjI1dGlIN2Y5V0lGeUg3SWxfM2RBZ1NTRnFaZ2xWR09SUTNvckNCVl93YU5FMlU?oc=5",
       "published": "2026-11-30T12:18:56+00:00",
       "urgent": false,
@@ -3725,14 +3725,9 @@
       "title_hu": "A műhelyeknek fel kell készülniük a szigorúbb kibocsátás-ellenőrzésekre – HGV Ireland"
     }
   ],
-  "updated_at": "2026-12-05T23:02:42.473008+00:00",
-  "sources_ok": 30,
+  "updated_at": "2026-12-05T23:59:55.603683+00:00",
+  "sources_ok": 34,
   "sources_total": 34,
-  "sources_failed": [
-    "Google News RSS – Belgium fuvarozás",
-    "Google News RSS – Csehország fuvarozás",
-    "Google News RSS – Szlovákia fuvarozás",
-    "Google News RSS – Egyesült Királyság fuvarozás"
-  ],
+  "sources_failed": [],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
