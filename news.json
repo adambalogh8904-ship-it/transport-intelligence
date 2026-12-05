@@ -9,7 +9,8 @@
       "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY3diUHlVRHkyTVRIdzNfdzhZM2VUOUxGdkxsM0UtVHZUMDhHbFBQXzB2X0dtVlNWU1lYLTk2NkJzSnZrR2hoR19DelpFdE50eHl4aU5GWVgyaExSMVpoMmlTZjlvUVNmZllicUdBdHpvV3dCcDJIYkpDRkJBQWxoRlRMbUdubFZDQ0Nya1ZveTdiaXZ0OWFSZnA4bw?oc=5",
       "published": "2026-12-05T18:18:01+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "A Mossos 8000 eurós bírságot szabott ki egy török kamionsofőrre 23 órás vezetés után – RUSSPAIN.com"
     },
     {
       "id": "ce318c975620c29f46132477",
@@ -20,7 +21,8 @@
       "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc1d4Y09QeFZWdUVxaXlOcUpzalRIWG9Dc1A1VENyODRWd2tSMGxWNDBoYXczMFZSWFlBZEctb1Voelo3ZU9UamQwemhtQjNLejc4WUFkU0JHTGF2TjVyb0JaNXpFdEpQbGtvU3dTZzhNaGFoTUtqaUZNR1VUWEdrTzBmNVRXTXhjblhYSFJxcXlCcEVFbnBycmNSV3Q5dHVnckZZeDNER2pfTzNPSUNIS1MtVVA?oc=5",
       "published": "2026-12-05T16:03:23+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "10 kilométeres teherautó-torlódás alakult ki a Kapitan Andreevo határátkelőhelyen – БТА"
     },
     {
       "id": "1d9488265c3037be5239a9c5",
@@ -172,8 +174,8 @@
     },
     {
       "id": "c3b6598c864052b696a42ffa",
-      "title": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic between 9am and 4pm on Saturday 5th and Sunday 6th December. The road will remain open for traffic attending the Christmas Market, however all other motorists wishing to travel through the area will be diverted. Drivers are advised to plan their journeys in advance, allow extra time and follow the signed diversion routes while the event is taking place. The restrictions are being put in place to help manage traffic and ensure the Christmas Market can take place safely over the weekend. #Christmas #christmasmarket #normanbyhall - Facebook",
-      "summary": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic between 9am and 4pm on Saturday 5th and Sunday 6th December. The road will remain open for traffic attending the Christmas Market, however all other motorists wishing to travel through the area will be diverted. Drivers are advised to plan their journeys in advance, allow extra time and follow the signed diversion routes while the event is taking place. The restrictions are being put in place to help manage traffic and ensure the Christmas Market can take place safely over the weekend. #Christmas #christmasmarket #normanbyhall Facebook",
+      "title": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic betwee - Facebook",
+      "summary": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic betwee Facebook",
       "country": "Egyesült Királyság",
       "category": "Útlezárás",
       "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
@@ -2187,9 +2189,9 @@
       "id": "6a3187ef82286fcf2d76b1aa",
       "title": "114.6 kg kokainë të fshehura në kamion, arrestohet në Francë shoferi shqiptar - Reporteri.net",
       "summary": "114.6 kg kokainë të fshehura në kamion, arrestohet në Francë shoferi shqiptar Reporteri.net",
-      "country": "Szerbia",
+      "country": "Franciaország",
       "category": "Egyéb",
-      "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVGR6RWp6QzVmVXJ0aS1QMkZmLTNZaUMyQkstN3VFd2xJYm1mTjVub1lvVnl6Tm1kelpJY2hYdTBMd3B6ZExRSElFSnBXbmRzajBlcm1oWjY2R0x1dFN0Rkd2aThuY0htbTlZekR5WUhvOEV2TTBNOWRuZ1c5azRJYVh3QlktZmJTZXI0d25iZ3lJZm43UmxOWFprdmRSRGxaZEx0U1pUemg0Xzg?oc=5",
       "published": "2026-11-22T09:34:13+00:00",
       "urgent": false,
@@ -3723,7 +3725,7 @@
       "title_hu": "A műhelyeknek fel kell készülniük a szigorúbb kibocsátás-ellenőrzésekre – HGV Ireland"
     }
   ],
-  "updated_at": "2026-12-05T19:17:45.578629+00:00",
+  "updated_at": "2026-12-05T21:07:52.810910+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
