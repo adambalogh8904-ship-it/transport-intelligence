@@ -21,7 +21,8 @@
       "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUlpQZ0l2T3hydU5QNFBER2l2SFpYXzE1YTlNSURhSjlpSEo5WXZQdHNvMVg4YkZaT3dWajk4Z1NMM1hBc0NJdUgxYXVRT2lUdDlTTTJKbmtfNHB4QlRpakVOMU1nOVVlMkRGQ1pidnpKNE5TbzFrZmdYOHQyaWRlcnJ3V2dFWWlTeFRVdWRn?oc=5",
       "published": "2026-12-04T20:41:59+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Az Egyesült Államok szerint az angol szabályozás 35 000 kamionsofőrt távolított el az utakról – MLQ.ai"
     },
     {
       "id": "c9ff595aaa2d2a971cea5182",
@@ -44,7 +45,8 @@
       "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPLXJnclVyYmtTT2dZVmZiUnNsNFY1UFMwLVlQSUpGSmNHenZxZ1dEN3Vidk1xU0ljaktIR1RULUZRa05YQnFza3ZPVTJFdUw3a0J2cERKSEczdC1mb081enRkVWhkUlBsTTBuRjRTNG4weXNwd3I0Rk55VVhKMzhCbEhRSDdIWF9qeUVBN2ExUVJ2YlhjRnVmRWFoUnpFdw?oc=5",
       "published": "2026-12-04T15:51:00+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "A chatterisi vállalkozások attól tartanak, hogy veszteségeket szenvednek az út 10 hetes lezárása miatt – Cambs Times"
     },
     {
       "id": "6ea9c175bac7a3a0b059cf02",
@@ -73,8 +75,8 @@
     },
     {
       "id": "c3b6598c864052b696a42ffa",
-      "title": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic betwee - Facebook",
-      "summary": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic betwee Facebook",
+      "title": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic between 9am and 4pm on Saturday 5th and Sunday 6th December. The road will remain open for traffic attending the Christmas Market, however all other motorists wishing to travel through the area will be diverted. Drivers are advised to plan their journeys in advance, allow extra time and follow the signed diversion routes while the event is taking place. The restrictions are being put in place to help manage traffic and ensure the Christmas Market can take place safely over the weekend. #Christmas #christmasmarket #normanbyhall - Facebook",
+      "summary": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic between 9am and 4pm on Saturday 5th and Sunday 6th December. The road will remain open for traffic attending the Christmas Market, however all other motorists wishing to travel through the area will be diverted. Drivers are advised to plan their journeys in advance, allow extra time and follow the signed diversion routes while the event is taking place. The restrictions are being put in place to help manage traffic and ensure the Christmas Market can take place safely over the weekend. #Christmas #christmasmarket #normanbyhall Facebook",
       "country": "Egyesült Királyság",
       "category": "Útlezárás",
       "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
@@ -3722,7 +3724,7 @@
       "title_hu": "Közel 498 kilogramm marihuánát találtak egy teherautóban a bulgáriai Kulata határátkelőn – Novinite.com"
     }
   ],
-  "updated_at": "2026-12-05T03:24:14.740430+00:00",
+  "updated_at": "2026-12-05T05:24:36.115867+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
