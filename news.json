@@ -211,18 +211,6 @@
       "title_hu": "A franciaországi autósok bírósági eljárást indítanak az autópályadíjak 2,5%-os emelése ellen – connexionfrance"
     },
     {
-      "id": "b84b9e7b6b4a52e70a71cf21",
-      "title": "Winter tyre rules put axle fitment in focus for Irish hauliers - HGV Ireland",
-      "summary": "Winter tyre rules put axle fitment in focus for Irish hauliers HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQckhaUkFMQTVrbXhzWDE5QzFTVjg4SHh4bXlQcW9JWU1zeENOWDZ1YUp4SVZkbzFBdkxCWTNLQ3IzUkhTVXlIYW5FU1M1aDZuLTV4NE9FTl9JOTJNOEJZUDJkNEhabHBlVU9wb2FxaVVTQnJoWjJ6UlpUUVFNNGtCNkJxOE9NRWdDbjlzODQ2M2w3NmdE?oc=5",
-      "published": "2026-12-04T06:28:20+00:00",
-      "urgent": false,
-      "title_hu": "A téli gumiabroncsokra vonatkozó szabályok az ír fuvarozók számára a tengelyek felszerelését helyezik a középpontba – HGV Ireland"
-    },
-    {
       "id": "a0e258154a2d91c78f1a85e7",
       "title": "Brittany Ferries freight volumes rise 71% on Rosslare–Cherbourg route - HGV Ireland",
       "summary": "Brittany Ferries freight volumes rise 71% on Rosslare–Cherbourg route HGV Ireland",
@@ -233,6 +221,18 @@
       "published": "2026-12-04T06:28:20+00:00",
       "urgent": false,
       "title_hu": "A Brittany Ferries teherszállítási forgalma 71%-kal nőtt a Rosslare–Cherbourg útvonalon – HGV Ireland"
+    },
+    {
+      "id": "b84b9e7b6b4a52e70a71cf21",
+      "title": "Winter tyre rules put axle fitment in focus for Irish hauliers - HGV Ireland",
+      "summary": "Winter tyre rules put axle fitment in focus for Irish hauliers HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQckhaUkFMQTVrbXhzWDE5QzFTVjg4SHh4bXlQcW9JWU1zeENOWDZ1YUp4SVZkbzFBdkxCWTNLQ3IzUkhTVXlIYW5FU1M1aDZuLTV4NE9FTl9JOTJNOEJZUDJkNEhabHBlVU9wb2FxaVVTQnJoWjJ6UlpUUVFNNGtCNkJxOE9NRWdDbjlzODQ2M2w3NmdE?oc=5",
+      "published": "2026-12-04T06:28:20+00:00",
+      "urgent": false,
+      "title_hu": "A téli gumiabroncsokra vonatkozó szabályok az ír fuvarozók számára a tengelyek felszerelését helyezik a középpontba – HGV Ireland"
     },
     {
       "id": "e4724dbc3a3db248a492885c",
@@ -659,9 +659,9 @@
       "id": "b57a579c4a37132b82fd0e58",
       "title": "Out of order? How to sequence decarbonisation in road transport - IRU | World Road Transport Organisation",
       "summary": "Out of order? How to sequence decarbonisation in road transport IRU | World Road Transport Organisation",
-      "country": "Egyesült Királyság",
+      "country": "Románia",
       "category": "Egyéb",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTTRvR2otZ0tzdGZrQ29tYWxBVHlIZGZLaEh3UXNPVW9CNFJQWkx0Zk1FdE5QYTRtUlV2NnVMLXZJa0V4Rm4xSFlBNkFnS25TR21BaldPYTFPdWdWQU9WekVIaXQzazFCUThadXpEcExVeDNkOTJOMzNCcjdLTldYNnlPUDljRHV3cGVxUmpOUFQybFh1dVRhWlg0c0F2dw?oc=5",
       "published": "2026-12-01T10:13:18+00:00",
       "urgent": false,
@@ -3725,11 +3725,14 @@
       "title_hu": "A műhelyeknek fel kell készülniük a szigorúbb kibocsátás-ellenőrzésekre – HGV Ireland"
     }
   ],
-  "updated_at": "2026-12-05T22:06:09.393332+00:00",
-  "sources_ok": 33,
+  "updated_at": "2026-12-05T23:02:42.473008+00:00",
+  "sources_ok": 30,
   "sources_total": 34,
   "sources_failed": [
-    "Google News RSS – Fehéroroszország fuvarozás"
+    "Google News RSS – Belgium fuvarozás",
+    "Google News RSS – Csehország fuvarozás",
+    "Google News RSS – Szlovákia fuvarozás",
+    "Google News RSS – Egyesült Királyság fuvarozás"
   ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
