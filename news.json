@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "d55c278daafe3b202ab6fecb",
+      "title": "Zero-emission trucks put to the test - IRU | World Road Transport Organisation",
+      "summary": "Zero-emission trucks put to the test IRU | World Road Transport Organisation",
+      "country": "Franciaország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TWVlkTEotMW1hSzNzZjdueU1Yajc1VFJyb0NGQlRQbmFmbGxYbEE2ZmZBa3Y2cUt3ZXRyYmtmcnlZRmVBUUZjQXZnWUlCN0FrQm1aVFJfc2NCbTgwSzZ2MzFUZUZUVXVzZmdtb2pCV0N5U1E0bHZrVHk0ZjJPZw?oc=5",
+      "published": "2026-12-05T10:30:14+00:00",
+      "urgent": false,
+      "title_hu": "Kibocsátásmentes tehergépjárművek tesztelése – IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
+    },
+    {
       "id": "d76d9f852a4ebbe755f84557",
       "title": "Ireland needs a road safety commissioner to tackle troubling death toll, says TD - The Irish Sun",
       "summary": "Ireland needs a road safety commissioner to tackle troubling death toll, says TD The Irish Sun",
@@ -125,8 +137,8 @@
     },
     {
       "id": "c3b6598c864052b696a42ffa",
-      "title": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic between 9am and 4pm on Saturday 5th and Sunday 6th December. The road will remain open for traffic attending the Christmas Market, however all other motorists wishing to travel through the area will be diverted. Drivers are advised to plan their journeys in advance, allow extra time and follow the signed diversion routes while the event is taking place. The restrictions are being put in place to help manage traffic and ensure the Christmas Market can take place safely over the weekend. #Christmas #christmasmarket #normanbyhall - Facebook",
-      "summary": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic between 9am and 4pm on Saturday 5th and Sunday 6th December. The road will remain open for traffic attending the Christmas Market, however all other motorists wishing to travel through the area will be diverted. Drivers are advised to plan their journeys in advance, allow extra time and follow the signed diversion routes while the event is taking place. The restrictions are being put in place to help manage traffic and ensure the Christmas Market can take place safely over the weekend. #Christmas #christmasmarket #normanbyhall Facebook",
+      "title": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic betwee - Facebook",
+      "summary": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic betwee Facebook",
       "country": "Egyesült Királyság",
       "category": "Útlezárás",
       "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
@@ -135,18 +147,6 @@
       "urgent": false,
       "title_hu": "Útzár a karácsonyi vásár miatt A Normanby és Thealby között közlekedő gépjárművezetőket figyelmeztetik, hogy ezen a hétvégén útzár lesz érvényben a Normanby Hall Country Park karácsonyi vására miatt. Az útlezárás érinti az átmenő forgalmat a következő helyek között – Facebook",
       "summary_hu": "Útzár a karácsonyi vásár miatt A Normanby és Thealby között közlekedő gépjárművezetőket figyelmeztetik, hogy ezen a hétvégén útzár lesz érvényben a Normanby Hall Country Park karácsonyi vására miatt. Az útlezárás érinti a Normanby és Thealby közötti átmenő forgalmat. Facebook"
-    },
-    {
-      "id": "d55c278daafe3b202ab6fecb",
-      "title": "Zero-emission trucks put to the test - IRU | World Road Transport Organisation",
-      "summary": "Zero-emission trucks put to the test IRU | World Road Transport Organisation",
-      "country": "Franciaország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TWVlkTEotMW1hSzNzZjdueU1Yajc1VFJyb0NGQlRQbmFmbGxYbEE2ZmZBa3Y2cUt3ZXRyYmtmcnlZRmVBUUZjQXZnWUlCN0FrQm1aVFJfc2NCbTgwSzZ2MzFUZUZUVXVzZmdtb2pCV0N5U1E0bHZrVHk0ZjJPZw?oc=5",
-      "published": "2026-12-04T09:19:34+00:00",
-      "urgent": false,
-      "title_hu": "Kibocsátásmentes tehergépjárművek tesztelése – IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
     },
     {
       "id": "c8c266338eb333cc52f3a2fc",
@@ -1258,7 +1258,7 @@
       "summary": "New dual-fuel BELAZ dump truck on its way to Russia’s premier coal-mining region for field trials СБ. Беларусь сегодня",
       "country": "Oroszország",
       "category": "Üzemanyag",
-      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeXFzenFsOHdDTWhCeUNlRDZuVmJ5cXpYMFNVZmpuSGE4WGVyRDBCSkFDSEM1aGl5eGZCYmtYdnFDVXhhWnFHSm5TcElLOG05XzNXSWYydGw1SUJQckVkZzJ6RDRPaTNySC03YWdvek82NWhYUVViQUlzLTNuMkZBcU1JUktyUkNYbnM3VFZxSmlHY2tZcnNvMUx2QjVMbmdDWk1wVGtrR1FqcW5PQklqTWxfSGpaNzBXY0xYaDF6UVI?oc=5",
       "published": "2026-11-27T09:38:00+00:00",
       "urgent": false,
@@ -1730,7 +1730,7 @@
       "summary": "New truck toll in France’s Alsace: How operators can prepare IRU | World Road Transport Organisation",
       "country": "Franciaország",
       "category": "Útdíj",
-      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUmgwRDR3bDNxSGhQTHdadVo3cEJYMEFzRDF1U1RJRmZ5cDBfQjBZZldweW0wUklheTl0WjJELWl3eWl3WjVkeG9BZ3IySWl2cEJ4NjJqbWJIVmFHUVplaUIyUVplb3o1dWZKdVVxbWo3QmZrS2tGR0dCMjUtcG1mTzRYaDdYeVpQZ3pRSnVaaXJoUHFWeHRicHRKT1JwN3l1?oc=5",
       "published": "2026-11-25T13:02:50+00:00",
       "urgent": false,
@@ -1791,9 +1791,9 @@
       "id": "f4e414bb5f660c9167cc961a",
       "title": "China and Europe: What will drive the green transition? - IRU | World Road Transport Organisation",
       "summary": "China and Europe: What will drive the green transition? IRU | World Road Transport Organisation",
-      "country": "Bosznia-Hercegovina",
+      "country": "Spanyolország",
       "category": "Egyéb",
-      "source": "Google News RSS – Bosznia-Hercegovina fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaDljT0txeHUxOTI4LUZaUW5VSXJUdkV6YkhBeG53RkJCSW1uMHZ2Rktrc3RJV2U3bEhEZlpMNUt0V2dRYmtzRnJyOEJVSmdjUEl3SmhURmMzSW5QcFZMdE9YQW43U3phZWJrek1lRlp5WW03X3pwTm5QLUJfajlUSUVzS2RJb2o4a3h3U3RNVVUxV3lkTm9BUw?oc=5",
       "published": "2026-11-25T08:03:37+00:00",
       "urgent": false,
@@ -3726,9 +3726,19 @@
       "title_hu": "A 6 legjobb FAW vontató teherautó-szállító 2026-os beszerzési felmérés – The Des Moines Register"
     }
   ],
-  "updated_at": "2026-12-05T13:29:11.412574+00:00",
-  "sources_ok": 34,
+  "updated_at": "2026-12-05T15:02:19.890857+00:00",
+  "sources_ok": 25,
   "sources_total": 34,
-  "sources_failed": [],
+  "sources_failed": [
+    "Google News RSS – Ausztria fuvarozás",
+    "Google News RSS – Bulgária fuvarozás",
+    "Google News RSS – Ciprus fuvarozás",
+    "Google News RSS – Horvátország fuvarozás",
+    "Google News RSS – Magyarország fuvarozás",
+    "Google News RSS – Románia fuvarozás",
+    "Google News RSS – Szlovénia fuvarozás",
+    "Google News RSS – Fehéroroszország fuvarozás",
+    "Google News RSS – Bosznia-Hercegovina fuvarozás"
+  ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
