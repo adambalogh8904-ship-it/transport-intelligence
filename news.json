@@ -612,7 +612,7 @@
       "summary": "Türkiye, Bulgaria Plan New Freight Border Crossing Wisevoter",
       "country": "Bulgária",
       "category": "Határ",
-      "source": "Google News RSS – Görögország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPd0dzWUhVb2s4MHh3MVo0LUFRRjNiOGkyZ2ZzdjZKWlFvaDFDME1nUDYwQS1lcXFTZTdfZXM4MF9ZR2ZDZ2NQNFRNV0dXTjJ3RTRZNUMxRWwwdEtLZVJEcmJRZUY4WTBMTWIteGo3eUF5RU04MUpCTTltRnp2T3U2R2VQQUdaT1QyZFVR?oc=5",
       "published": "2026-12-02T00:12:14+00:00",
       "urgent": false,
@@ -1437,6 +1437,18 @@
       "title_hu": "A szeptemberi és októberi RTSS-kifizetések várhatóan karácsony előtt érkeznek meg – HGV Írország"
     },
     {
+      "id": "a98c9a290d731ad7c1d3ecfa",
+      "title": "New Eurovignette Directive revises truck CO2 emission classes - TrasportoEuropa",
+      "summary": "New Eurovignette Directive revises truck CO2 emission classes TrasportoEuropa",
+      "country": "Olaszország",
+      "category": "Útdíj",
+      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY0ZSTVV5TlhRakFPX096X01SeU5UTWFNQUt2SG50YUlNdDJYbzRwclAwRWFkZmRHTmdtSlFacWVYa05CUkNZb2NuTERFWDN6NU5HTmJTdG5GcldnbnA2U1pKU2U1emN3Q2FjVkRrbGpkb3gtQnZvM0FNeXUxN3FxT0dOSXh5RHlpQ3RhdC14QjdhTllxVVlabkJqOTRHWjVYa3ln?oc=5",
+      "published": "2026-11-27T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Az új euromatrica-irányelv felülvizsgálja a tehergépjárművek CO2-kibocsátási osztályait – TrasportoEuropa"
+    },
+    {
       "id": "344ef18cc7e50c24f729537d",
       "title": "Hwy. 401 ramp to Hwy. 410 reopens following all-day closure due to truck rollover - CTV News",
       "summary": "Hwy. 401 ramp to Hwy. 410 reopens following all-day closure due to truck rollover CTV News",
@@ -1448,18 +1460,6 @@
       "urgent": false,
       "title_hu": "A 401-es autópálya felhajtója a 410-es autópályára újra megnyílik, miután egy teherautó felborulása miatt egész nap zárva volt – CTV News",
       "summary_hu": "A 401-es autópálya felhajtója a 410-es autópályára újra megnyílik az egész napos lezárást követően, amelyet egy felborult teherautó okozott CTV News"
-    },
-    {
-      "id": "a98c9a290d731ad7c1d3ecfa",
-      "title": "New Eurovignette Directive revises truck CO2 emission classes - TrasportoEuropa",
-      "summary": "New Eurovignette Directive revises truck CO2 emission classes TrasportoEuropa",
-      "country": "Olaszország",
-      "category": "Útdíj",
-      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPY0ZSTVV5TlhRakFPX096X01SeU5UTWFNQUt2SG50YUlNdDJYbzRwclAwRWFkZmRHTmdtSlFacWVYa05CUkNZb2NuTERFWDN6NU5HTmJTdG5GcldnbnA2U1pKU2U1emN3Q2FjVkRrbGpkb3gtQnZvM0FNeXUxN3FxT0dOSXh5RHlpQ3RhdC14QjdhTllxVVlabkJqOTRHWjVYa3ln?oc=5",
-      "published": "2026-11-27T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Az új euromatrica-irányelv felülvizsgálja a tehergépjárművek CO2-kibocsátási osztályait – TrasportoEuropa"
     },
     {
       "id": "3b6b2c29df0404f5ed4525ae",
@@ -3725,7 +3725,7 @@
       "title_hu": "A 6 legjobb FAW vontatógépjármű-beszállító a 2026-os beszerzési felmérés szerint – The Detroit News"
     }
   ],
-  "updated_at": "2026-12-06T22:08:11.414025+00:00",
+  "updated_at": "2026-12-06T23:05:25.562184+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
