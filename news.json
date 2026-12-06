@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "id": "3e56e985fda47beae74679e8",
+      "title": "A Working Hydrogen Station Drew Zero Bids. Germany's Hydrogen Truck Exit Has a Disposal Problem - CleanTechnica",
+      "summary": "A Working Hydrogen Station Drew Zero Bids. Germany's Hydrogen Truck Exit Has a Disposal Problem CleanTechnica",
+      "country": "Németország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeXR1VV9DdU5uUGtVQkZQZ3hCXzFBcm80VWFRU3lxbFRQMWhZOHJkZlNsc2YyWWFfeVdIR1J1WU5GbmhGemV2TUExcm0zWmY3cWFUMHRtZ0MtNG05SUJPRERQaDYwbzJONmVDWjRlZmZYSDR2OWV4YVFLWHp3d1R4RjF4Q0MzWnJH?oc=5",
+      "published": "2026-12-06T15:05:44+00:00",
+      "urgent": false,
+      "title_hu": "Egy működő hidrogén töltőállomásra nulla ajánlat érkezett. Németország hidrogénüzemű teherautókból való kivonulása hulladékkezelési problémát vet fel – CleanTechnica",
+      "summary_hu": "Egy működő hidrogénkútállomásra nulla ajánlat érkezett. Németország hidrogénüzemű teherautókból való kivonulása hulladékkezelési problémát vet fel – CleanTechnica"
+    },
+    {
       "id": "207551c85dfe6aae9eca1e2e",
       "title": "Heavy lorry traffic towards Turkey, Svishtov–Zimnicea ferry suspended - BurgasMedia",
       "summary": "Heavy lorry traffic towards Turkey, Svishtov–Zimnicea ferry suspended BurgasMedia",
@@ -3710,21 +3723,9 @@
       "published": "2026-11-13T16:41:05+00:00",
       "urgent": false,
       "title_hu": "A 6 legjobb FAW vontatógépjármű-beszállító a 2026-os beszerzési felmérés szerint – The Detroit News"
-    },
-    {
-      "id": "d73d37cb0aaebb26271dcb04",
-      "title": "Diesel: prices ease, supply doesn't - IRU | World Road Transport Organisation",
-      "summary": "Diesel: prices ease, supply doesn't IRU | World Road Transport Organisation",
-      "country": "Lengyelország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUGdxeU5jaktSZDZfNXlRYXFHRVJaal9uUnBBeEV2RXNoN0ZYUVBkVVc0eTB4YjhxS1E2Xy02QWNDZXBhUGpDNS12ZlR3Z0lyRXVoQjdYOFo4LW43TkVtaG5Sdmt3dE52RUs4U1FabnhQekZ5UmptWWJDY013N3ZZN2VB?oc=5",
-      "published": "2026-11-13T15:32:58+00:00",
-      "urgent": false,
-      "title_hu": "Dízel: az árak csökkennek, a kínálat nem – IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
     }
   ],
-  "updated_at": "2026-12-06T16:07:01.943402+00:00",
+  "updated_at": "2026-12-06T17:08:43.053317+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
