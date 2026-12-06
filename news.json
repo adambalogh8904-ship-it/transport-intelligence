@@ -346,18 +346,6 @@
       "title_hu": "Az EU mérlegeli a tehergépkocsi- és buszvezetők képzésének módosítását – HGV Ireland"
     },
     {
-      "id": "dba7aeedc2492eee396969ae",
-      "title": "European Trucking Rates Climb as Freight Volumes Fall - Wisevoter",
-      "summary": "European Trucking Rates Climb as Freight Volumes Fall Wisevoter",
-      "country": "Németország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdjJxeGFEaml3TmY5UFZfdGh5OERyNm1aSlNROWtteUxFMGJrVmZtVnRCWVdoZEZCanA1Y2prak9WQk55bmpiUm5tNWhlSVBCU2dpcVVCN09VSVh3MjA1Z1RsekZGSkF0cDh1Z2JOREdzUHJVX1JPNVYzZEFtaXd5QjN0QjRQWVNDSVgyVnVB?oc=5",
-      "published": "2026-12-04T06:01:01+00:00",
-      "urgent": false,
-      "title_hu": "Emelkednek az európai teherfuvarozási díjak, miközben csökken a szállított áruk mennyisége – Wisevoter"
-    },
-    {
       "id": "1093cdc27ed959a11ecb33ac",
       "title": "AI lorries tested on French motorways as autonomous truck trials expand - connexionfrance",
       "summary": "AI lorries tested on French motorways as autonomous truck trials expand connexionfrance",
@@ -368,6 +356,18 @@
       "published": "2026-12-04T06:00:00+00:00",
       "urgent": false,
       "title_hu": "Mesterséges intelligenciával működő teherautókat teszteltek a francia autópályákon, ahogy az önvezető teherautókra vonatkozó kísérletek száma növekszik – connexionfrance"
+    },
+    {
+      "id": "dba7aeedc2492eee396969ae",
+      "title": "European Trucking Rates Climb as Freight Volumes Fall - Wisevoter",
+      "summary": "European Trucking Rates Climb as Freight Volumes Fall Wisevoter",
+      "country": "Németország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdjJxeGFEaml3TmY5UFZfdGh5OERyNm1aSlNROWtteUxFMGJrVmZtVnRCWVdoZEZCanA1Y2prak9WQk55bmpiUm5tNWhlSVBCU2dpcVVCN09VSVh3MjA1Z1RsekZGSkF0cDh1Z2JOREdzUHJVX1JPNVYzZEFtaXd5QjN0QjRQWVNDSVgyVnVB?oc=5",
+      "published": "2026-12-04T05:54:00+00:00",
+      "urgent": false,
+      "title_hu": "Emelkednek az európai teherfuvarozási díjak, miközben csökken a szállított áruk mennyisége – Wisevoter"
     },
     {
       "id": "05537406282552ef3b061fa6",
@@ -1450,18 +1450,6 @@
       "title_hu": "A szeptemberi és októberi RTSS-kifizetések várhatóan karácsony előtt érkeznek meg – HGV Írország"
     },
     {
-      "id": "3b6b2c29df0404f5ed4525ae",
-      "title": "Industry leaders scale full value chain for hydrogen mobility across Europe - Daimler Truck",
-      "summary": "Industry leaders scale full value chain for hydrogen mobility across Europe Daimler Truck",
-      "country": "Németország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd3FlRVFnaGR5Z3NRWlFzbVJmc2ZmcGNwWWdnd3pxYTUzazRXczdXanB0ZmhLZXg2LWV2a2MyRkdiMElaYXVBZEFObDVLZVdXSWliSklZOWZaUG55NHBjQ3kzZEpFSWhxeGRSQ0JBQmdPbllyTnVDWVh3Ym5GWUVkR291SXpONWV0YVI2QmVHWnhmX1pkb3g3ZWx0UEMzTGhaNFZDcnhHNmNXSlMwRmRNVktQRUEyUUNNQTFOWU82bHg3eGw0VFUyaDE0TG43LUNYTlhWTQ?oc=5",
-      "published": "2026-11-27T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Az iparág vezetői Európa-szerte kiterjesztik a hidrogénmobilitás teljes értékláncát – Daimler Truck"
-    },
-    {
       "id": "a98c9a290d731ad7c1d3ecfa",
       "title": "New Eurovignette Directive revises truck CO2 emission classes - TrasportoEuropa",
       "summary": "New Eurovignette Directive revises truck CO2 emission classes TrasportoEuropa",
@@ -1472,6 +1460,18 @@
       "published": "2026-11-27T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Az új euromatrica-irányelv felülvizsgálja a tehergépjárművek CO2-kibocsátási osztályait – TrasportoEuropa"
+    },
+    {
+      "id": "3b6b2c29df0404f5ed4525ae",
+      "title": "Industry leaders scale full value chain for hydrogen mobility across Europe - Daimler Truck",
+      "summary": "Industry leaders scale full value chain for hydrogen mobility across Europe Daimler Truck",
+      "country": "Németország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd3FlRVFnaGR5Z3NRWlFzbVJmc2ZmcGNwWWdnd3pxYTUzazRXczdXanB0ZmhLZXg2LWV2a2MyRkdiMElaYXVBZEFObDVLZVdXSWliSklZOWZaUG55NHBjQ3kzZEpFSWhxeGRSQ0JBQmdPbllyTnVDWVh3Ym5GWUVkR291SXpONWV0YVI2QmVHWnhmX1pkb3g3ZWx0UEMzTGhaNFZDcnhHNmNXSlMwRmRNVktQRUEyUUNNQTFOWU82bHg3eGw0VFUyaDE0TG43LUNYTlhWTQ?oc=5",
+      "published": "2026-11-27T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Az iparág vezetői Európa-szerte kiterjesztik a hidrogénmobilitás teljes értékláncát – Daimler Truck"
     },
     {
       "id": "a9d0e42ce7d23602620f837c",
@@ -3725,7 +3725,7 @@
       "title_hu": "A 6 legjobb FAW vontatógépjármű-beszállító a 2026-os beszerzési felmérés szerint – The Detroit News"
     }
   ],
-  "updated_at": "2026-12-06T19:18:29.853856+00:00",
+  "updated_at": "2026-12-06T21:08:56.670835+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
