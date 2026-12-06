@@ -123,19 +123,6 @@
       "title_hu": "Kibocsátásmentes tehergépjárművek tesztelése – IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
     },
     {
-      "id": "266276313f82b64a4f34a4eb",
-      "title": "Ireland needs a road safety commissioner to tackle troubling death toll, says TD - The Irish Sun",
-      "summary": "Ireland needs a road safety commissioner to tackle troubling death toll, says TD The Irish Sun",
-      "country": "Írország",
-      "category": "Útdíj",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR29HdjltQl9mQkltcTdNd1FBdnFCUW8waUpxTEdURWxRRHFscjh5d2c2bzFqWTVlczZWRzBubXJTNnFvdmZmcWFySFpYMl9YOXM4Zlh0N29BNEdiOEM5MzNobGFVNUIxUzRyQmpSY0ZONFBJMWpSZXhtUTFNTUg2Rl93bVpXTGNNZGdTaA?oc=5",
-      "published": "2026-12-05T08:03:00+00:00",
-      "urgent": false,
-      "title_hu": "Egy parlamenti képviselő szerint Írországnak szüksége van egy közlekedésbiztonsági biztosra, hogy kezelni tudja a riasztó halálozási számokat – The Irish Sun",
-      "summary_hu": "Írországnak közlekedésbiztonsági biztost kell kineveznie a nyugtalanító halálozási számok kezelésére – mondja egy parlamenti képviselő The Irish Sun"
-    },
-    {
       "id": "d76d9f852a4ebbe755f84557",
       "title": "Ireland needs a road safety commissioner to tackle troubling death toll, says TD - The Irish Sun",
       "summary": "Ireland needs a road safety commissioner to tackle troubling death toll, says TD The Irish Sun",
@@ -147,6 +134,19 @@
       "urgent": false,
       "title_hu": "Írországnak közúti biztonsági biztost kell kineveznie a riasztó halálozási arány kezelése érdekében – mondja egy parlamenti képviselő – The Irish Sun",
       "summary_hu": "Írországnak közlekedésbiztonsági biztost kell kineveznie a riasztó halálozási számok kezelésére – mondja egy parlamenti képviselő The Irish Sun"
+    },
+    {
+      "id": "266276313f82b64a4f34a4eb",
+      "title": "Ireland needs a road safety commissioner to tackle troubling death toll, says TD - The Irish Sun",
+      "summary": "Ireland needs a road safety commissioner to tackle troubling death toll, says TD The Irish Sun",
+      "country": "Írország",
+      "category": "Útdíj",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQR29HdjltQl9mQkltcTdNd1FBdnFCUW8waUpxTEdURWxRRHFscjh5d2c2bzFqWTVlczZWRzBubXJTNnFvdmZmcWFySFpYMl9YOXM4Zlh0N29BNEdiOEM5MzNobGFVNUIxUzRyQmpSY0ZONFBJMWpSZXhtUTFNTUg2Rl93bVpXTGNNZGdTaA?oc=5",
+      "published": "2026-12-05T08:03:00+00:00",
+      "urgent": false,
+      "title_hu": "Egy parlamenti képviselő szerint Írországnak szüksége van egy közlekedésbiztonsági biztosra, hogy kezelni tudja a riasztó halálozási számokat – The Irish Sun",
+      "summary_hu": "Írországnak közlekedésbiztonsági biztost kell kineveznie a nyugtalanító halálozási számok kezelésére – mondja egy parlamenti képviselő The Irish Sun"
     },
     {
       "id": "ad7ca89cd486545fec470582",
@@ -3724,12 +3724,9 @@
       "title_hu": "Dízel: az árak csökkennek, a kínálat nem – IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
     }
   ],
-  "updated_at": "2026-12-06T15:06:19.406810+00:00",
-  "sources_ok": 32,
+  "updated_at": "2026-12-06T16:07:01.943402+00:00",
+  "sources_ok": 34,
   "sources_total": 34,
-  "sources_failed": [
-    "Google News RSS – Horvátország fuvarozás",
-    "Google News RSS – Montenegró fuvarozás"
-  ],
+  "sources_failed": [],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
