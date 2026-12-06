@@ -42,7 +42,7 @@
       "summary": "The Truck Queue at Kapitan Andreevo Is 5–6 Kilometres Long ᐉ News from Fakti.bg - Bulgaria Fakti.bg",
       "country": "Bulgária",
       "category": "Egyéb",
-      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYkotdlZCbXhINW04SzhtdE5zMVE5bGVlLUVkWklNNFRPR3M5eklXVTVSU1VIZUxKU1RreDdqZU85Nl9FSmhZUV8tVjZkaTYxT0NsRzJ0RkpuVld1b1lUbFVjMjJETTQ3QjRzcUxuUjM2ZmU1cHlIWERnU0V0bDBUMGhTWVVrQVNTa0xISnc0MGJVY0tyWlptRWQyOVZ5Vm8?oc=5",
       "published": "2026-12-05T11:47:00+00:00",
       "urgent": false,
@@ -212,8 +212,8 @@
     },
     {
       "id": "c3b6598c864052b696a42ffa",
-      "title": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic betwee - Facebook",
-      "summary": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic betwee Facebook",
+      "title": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic between 9am and 4pm on Saturday 5th and Sunday 6th December. The road will remain open for traffic attending the Christmas Market, however all other motorists wishing to travel through the area will be diverted. Drivers are advised to plan their journeys in advance, allow extra time and follow the signed diversion routes while the event is taking place. The restrictions are being put in place to help manage traffic and ensure the Christmas Market can take place safely over the weekend. #Christmas #christmasmarket #normanbyhall - Facebook",
+      "summary": "Road Closure In Place For Christmas Market Motorists travelling between Normanby and Thealby are being warned of a road closure in place this weekend due to the Normanby Hall Country Park Christmas Market. The closure will affect through traffic between 9am and 4pm on Saturday 5th and Sunday 6th December. The road will remain open for traffic attending the Christmas Market, however all other motorists wishing to travel through the area will be diverted. Drivers are advised to plan their journeys in advance, allow extra time and follow the signed diversion routes while the event is taking place. The restrictions are being put in place to help manage traffic and ensure the Christmas Market can take place safely over the weekend. #Christmas #christmasmarket #normanbyhall Facebook",
       "country": "Egyesült Királyság",
       "category": "Útlezárás",
       "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
@@ -249,18 +249,6 @@
       "title_hu": "A franciaországi autósok bírósági eljárást indítanak az autópályadíjak 2,5%-os emelése ellen – connexionfrance"
     },
     {
-      "id": "a0e258154a2d91c78f1a85e7",
-      "title": "Brittany Ferries freight volumes rise 71% on Rosslare–Cherbourg route - HGV Ireland",
-      "summary": "Brittany Ferries freight volumes rise 71% on Rosslare–Cherbourg route HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTQxOTVjTlN6UFpNY3lDQ1FRN2VmRXowZVJFdUdQS1hCc0VYWlA5em1TTDd1T1UtejAzTl9hb3FFb1Q3LUVDbXVfVWRXV0JMcnBFSXVDRm1OUHp0YVZlRmZoeUY5NU5mUEpVc2ZfRURZMUVXRTIwUVJsRXV3RXVLU3VOUHhBLWt1UHF1cHlNU2tXNmQtMGhLU00zYUQ?oc=5",
-      "published": "2026-12-04T06:28:20+00:00",
-      "urgent": false,
-      "title_hu": "A Brittany Ferries teherszállítási forgalma 71%-kal nőtt a Rosslare–Cherbourg útvonalon – HGV Ireland"
-    },
-    {
       "id": "b84b9e7b6b4a52e70a71cf21",
       "title": "Winter tyre rules put axle fitment in focus for Irish hauliers - HGV Ireland",
       "summary": "Winter tyre rules put axle fitment in focus for Irish hauliers HGV Ireland",
@@ -283,6 +271,18 @@
       "published": "2026-12-04T06:28:20+00:00",
       "urgent": false,
       "title_hu": "Az EU mérlegeli a tehergépkocsi- és buszvezetők képzésének módosítását – HGV Ireland"
+    },
+    {
+      "id": "a0e258154a2d91c78f1a85e7",
+      "title": "Brittany Ferries freight volumes rise 71% on Rosslare–Cherbourg route - HGV Ireland",
+      "summary": "Brittany Ferries freight volumes rise 71% on Rosslare–Cherbourg route HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTQxOTVjTlN6UFpNY3lDQ1FRN2VmRXowZVJFdUdQS1hCc0VYWlA5em1TTDd1T1UtejAzTl9hb3FFb1Q3LUVDbXVfVWRXV0JMcnBFSXVDRm1OUHp0YVZlRmZoeUY5NU5mUEpVc2ZfRURZMUVXRTIwUVJsRXV3RXVLU3VOUHhBLWt1UHF1cHlNU2tXNmQtMGhLU00zYUQ?oc=5",
+      "published": "2026-12-04T06:28:20+00:00",
+      "urgent": false,
+      "title_hu": "A Brittany Ferries teherszállítási forgalma 71%-kal nőtt a Rosslare–Cherbourg útvonalon – HGV Ireland"
     },
     {
       "id": "dba7aeedc2492eee396969ae",
@@ -3727,7 +3727,7 @@
       "title_hu": "A vizsgálat szerint nem a román teherautó okozta a halálos tömegbalesetet Bulgáriában – The Romania Journal"
     }
   ],
-  "updated_at": "2026-12-06T04:23:20.922822+00:00",
+  "updated_at": "2026-12-06T06:15:51.659631+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
