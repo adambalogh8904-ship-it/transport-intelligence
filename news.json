@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "207551c85dfe6aae9eca1e2e",
+      "title": "Heavy lorry traffic towards Turkey, Svishtov–Zimnicea ferry suspended - BurgasMedia",
+      "summary": "Heavy lorry traffic towards Turkey, Svishtov–Zimnicea ferry suspended BurgasMedia",
+      "country": "Bulgária",
+      "category": "Egyéb",
+      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU0ZodzM5bHp6NDhEWVJPa3ZMVEFwajVnVkZwMGJmdDNhTDI3ZXdaXzc0OEtRWENpZTdCUkpTUm9XMkNuaWdBNVBNWEpzbmJvcDFPbXdjWC1kVEJOWFhnay1xZEFFZmFZTGRyUVV1eXJKS2JuTlpiS3d2eTlHeDNPNFVoc0RvbTQ1MFRwZ3hpVE1sZ2Y4YnlzbldMQUMtNnJaWGtzVjlDbDN6SDZDOFk0a3FR0gG3AUFVX3lxTE1PNjZFMXdKQU5CTFlod09ndWV2c1dnWHVvT1o3alRCMnlCOW0xRjV4NGw4WjR1NlJLZU50bDFDd3lTb181d0ZhOTJ5WFhXLTNCOWpWMjVNZ2ZPazI0cmIwYnEzeWNsYTlVMjVPQWZQVjY2OGtIZDJxOXY3T21yYVJxYnNGZE1IdzNwaEpnemxsaW5BMmI5M2VrczBUdjh6cENVWmlHYWRnakNhQzA2cnVnY3F3cW5pbw?oc=5",
+      "published": "2026-12-06T08:59:26+00:00",
+      "urgent": false
+    },
+    {
       "id": "f42e5e7849db970ea3723fef",
       "title": "IRHA warns Ireland’s 2030 zero-emission truck target looks out of reach - HGV Ireland",
       "summary": "IRHA warns Ireland’s 2030 zero-emission truck target looks out of reach HGV Ireland",
@@ -3710,24 +3721,13 @@
       "published": "2026-11-13T15:32:58+00:00",
       "urgent": false,
       "title_hu": "Dízel: az árak csökkennek, a kínálat nem – IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
-    },
-    {
-      "id": "99ba03920316d801492b9c1f",
-      "title": "Vehicles are not enough: IRU at European Hydrogen Week 2026 | IRU | World Road Transport Organisation - IRU | World Road Transport Organisation",
-      "summary": "Vehicles are not enough: IRU at European Hydrogen Week 2026 | IRU | World Road Transport Organisation IRU | World Road Transport Organisation",
-      "country": "Spanyolország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPejA2RjgtNExyZXF1eWo1ZWVXTlBWQmFTVkRnTTFDWlNjSEJHWG5idkpiZS1fbFA3dlMyX2NBSVJtMTE3RlhCZ0o3YTdfYVQ3U09BeXdRbGZ0ekUyQTdUeUZIM2hwRXdqQVgta3BDWHo0U09feTBUakVkQ3lLNWhEazlOc282eEcwQVJuMkVQTm1uYzFqV1Z6ZFRPMkJEajR2?oc=5",
-      "published": "2026-11-13T13:24:03+00:00",
-      "urgent": false,
-      "title_hu": "A járművek nem elegendőek: az IRU a 2026-os Európai Hidrogénhéten | IRU | Közúti Közlekedés Nemzetközi Szövetsége – IRU | Közúti Közlekedés Nemzetközi Szövetsége",
-      "summary_hu": "A járművek nem elegendőek: az IRU az Európai Hidrogénhéten 2026-ban | IRU | Nemzetközi Közúti Szállítmányozási Egyesület IRU | Nemzetközi Közúti Szállítmányozási Egyesület"
     }
   ],
-  "updated_at": "2026-12-06T10:13:46.671180+00:00",
-  "sources_ok": 34,
+  "updated_at": "2026-12-06T11:12:14.269275+00:00",
+  "sources_ok": 33,
   "sources_total": 34,
-  "sources_failed": [],
+  "sources_failed": [
+    "Google News RSS – Hollandia fuvarozás"
+  ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
