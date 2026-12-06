@@ -310,18 +310,6 @@
       "title_hu": "A franciaországi autósok bírósági eljárást indítanak az autópályadíjak 2,5%-os emelése ellen – connexionfrance"
     },
     {
-      "id": "a0e258154a2d91c78f1a85e7",
-      "title": "Brittany Ferries freight volumes rise 71% on Rosslare–Cherbourg route - HGV Ireland",
-      "summary": "Brittany Ferries freight volumes rise 71% on Rosslare–Cherbourg route HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTQxOTVjTlN6UFpNY3lDQ1FRN2VmRXowZVJFdUdQS1hCc0VYWlA5em1TTDd1T1UtejAzTl9hb3FFb1Q3LUVDbXVfVWRXV0JMcnBFSXVDRm1OUHp0YVZlRmZoeUY5NU5mUEpVc2ZfRURZMUVXRTIwUVJsRXV3RXVLU3VOUHhBLWt1UHF1cHlNU2tXNmQtMGhLU00zYUQ?oc=5",
-      "published": "2026-12-04T06:28:20+00:00",
-      "urgent": false,
-      "title_hu": "A Brittany Ferries teherszállítási forgalma 71%-kal nőtt a Rosslare–Cherbourg útvonalon – HGV Ireland"
-    },
-    {
       "id": "b84b9e7b6b4a52e70a71cf21",
       "title": "Winter tyre rules put axle fitment in focus for Irish hauliers - HGV Ireland",
       "summary": "Winter tyre rules put axle fitment in focus for Irish hauliers HGV Ireland",
@@ -332,6 +320,18 @@
       "published": "2026-12-04T06:28:20+00:00",
       "urgent": false,
       "title_hu": "A téli gumiabroncsokra vonatkozó szabályok az ír fuvarozók számára a tengelyek felszerelését helyezik a középpontba – HGV Ireland"
+    },
+    {
+      "id": "a0e258154a2d91c78f1a85e7",
+      "title": "Brittany Ferries freight volumes rise 71% on Rosslare–Cherbourg route - HGV Ireland",
+      "summary": "Brittany Ferries freight volumes rise 71% on Rosslare–Cherbourg route HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTQxOTVjTlN6UFpNY3lDQ1FRN2VmRXowZVJFdUdQS1hCc0VYWlA5em1TTDd1T1UtejAzTl9hb3FFb1Q3LUVDbXVfVWRXV0JMcnBFSXVDRm1OUHp0YVZlRmZoeUY5NU5mUEpVc2ZfRURZMUVXRTIwUVJsRXV3RXVLU3VOUHhBLWt1UHF1cHlNU2tXNmQtMGhLU00zYUQ?oc=5",
+      "published": "2026-12-04T06:28:20+00:00",
+      "urgent": false,
+      "title_hu": "A Brittany Ferries teherszállítási forgalma 71%-kal nőtt a Rosslare–Cherbourg útvonalon – HGV Ireland"
     },
     {
       "id": "e4724dbc3a3db248a492885c",
@@ -375,7 +375,7 @@
       "summary": "Four Hungarians die after car crashes into lorry on Italian motorway Daily News Hungary",
       "country": "EU",
       "category": "Egyéb",
-      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Magyarország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yLVJWZThXeVBFMTdxcDZsLVpHT0ZmVnVsSFZEWENaMTJjZ0RpaDdjNVJRUGFKazdFQXI0WG9ybjBpZDl6RDBjVzhxOGdzT25YQnlYdzBEZEp3dUUycDRlTUR0SlpfeG9XQklrOUF0RlRVMWZXUk9INEljR3ZMNE0?oc=5",
       "published": "2026-12-04T05:34:00+00:00",
       "urgent": false,
@@ -758,9 +758,9 @@
       "id": "b57a579c4a37132b82fd0e58",
       "title": "Out of order? How to sequence decarbonisation in road transport - IRU | World Road Transport Organisation",
       "summary": "Out of order? How to sequence decarbonisation in road transport IRU | World Road Transport Organisation",
-      "country": "Egyesült Királyság",
+      "country": "Románia",
       "category": "Egyéb",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTTRvR2otZ0tzdGZrQ29tYWxBVHlIZGZLaEh3UXNPVW9CNFJQWkx0Zk1FdE5QYTRtUlV2NnVMLXZJa0V4Rm4xSFlBNkFnS25TR21BaldPYTFPdWdWQU9WekVIaXQzazFCUThadXpEcExVeDNkOTJOMzNCcjdLTldYNnlPUDljRHV3cGVxUmpOUFQybFh1dVRhWlg0c0F2dw?oc=5",
       "published": "2026-12-01T10:13:18+00:00",
       "urgent": false,
@@ -3725,9 +3725,22 @@
       "title_hu": "A 6 legjobb FAW vontatógépjármű-beszállító a 2026-os beszerzési felmérés szerint – The Detroit News"
     }
   ],
-  "updated_at": "2026-12-06T17:08:43.053317+00:00",
-  "sources_ok": 34,
+  "updated_at": "2026-12-06T18:02:16.136381+00:00",
+  "sources_ok": 22,
   "sources_total": 34,
-  "sources_failed": [],
+  "sources_failed": [
+    "Google News RSS – Ausztria fuvarozás",
+    "Google News RSS – Észtország fuvarozás",
+    "Google News RSS – Finnország fuvarozás",
+    "Google News RSS – Franciaország fuvarozás",
+    "Google News RSS – Hollandia fuvarozás",
+    "Google News RSS – Írország fuvarozás",
+    "Google News RSS – Lengyelország fuvarozás",
+    "Google News RSS – Litvánia fuvarozás",
+    "Google News RSS – Luxemburg fuvarozás",
+    "Google News RSS – Málta fuvarozás",
+    "Google News RSS – Olaszország fuvarozás",
+    "Google News RSS – Egyesült Királyság fuvarozás"
+  ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
