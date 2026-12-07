@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "2f243f1782802d7b911031ae",
+      "title": "EU reaches provisional agreement on Roadworthiness Package - HGV Ireland",
+      "summary": "EU reaches provisional agreement on Roadworthiness Package HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeGNUM1Z5N0NQWmxmbUhNTk1YbXNLVU1qaXdkbGxRV1pWd2R0MUxJVFBKdFFvbDZwWEZBVW5LUGoySlc2VVdvVjNKdlJHU1NuVER3QVZqZXQ1VFdJZ25xbEd6QUNDaUdXWmpkZEc5U0ttLXdkbGFvTXNFVlpicHBWc3BrN08xbUQyZ180NEVmWQ?oc=5",
+      "published": "2026-12-07T19:28:58+00:00",
+      "urgent": false,
+      "title_hu": "Az EU ideiglenes megállapodásra jutott a műszaki alkalmassági csomagról – HGV Ireland"
+    },
+    {
+      "id": "1ad34134612af6250e920703",
+      "title": "RSA extends CVR and ADR retest windows over Christmas - HGV Ireland",
+      "summary": "RSA extends CVR and ADR retest windows over Christmas HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQSVcyY2dzX09seUtNZl9idGlOTUs0YU16dTI4TmtlcGN1U3N5bVJKaFdCamxQektVV2R6ZnUya1dURDRPeGFUUk5PaHNkRjdQUkttdFI4dWFveUliS0JFMUFnRWhjQU1yU0o0emxGbUVfSXhfX1ZaTXlPY0xIbURiTDVfOUZoN1Rk?oc=5",
+      "published": "2026-12-07T19:24:02+00:00",
+      "urgent": false,
+      "title_hu": "Az RSA meghosszabbítja a kereskedelmi járművek műszaki vizsgájának és az ADR-újravizsgáknak az időszakát karácsonykor – Nehéz tehergépjárművek, Írország"
+    },
+    {
       "id": "99408ca6e5c5f8400cff4b32",
       "title": "'My business is losing £1,000 a day due to boulder road closure' - BBC",
       "summary": "'My business is losing £1,000 a day due to boulder road closure' BBC",
@@ -84,6 +108,18 @@
       "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mbWRaSHU0V1Iwb1F0Nm4wTVAzWXk3ZHVpOWgyR1FuclN1ZWJUMUZ1ZzRFVW95WXBUc2xPZXBLc2lZQzVHc2hidkFUYy1sazNTcmc?oc=5",
       "published": "2026-12-07T07:56:27+00:00",
+      "urgent": false,
+      "title_hu": "Teherautó-forgalmi korlátozások december 8-án: Ausztria, Olaszország, Liechtenstein és Spanyolország – trafficban.com"
+    },
+    {
+      "id": "f444880a9cb73cf2e14d0dbe",
+      "title": "Truck driving bans on 8 December: Austria, Italy, Liechtenstein and Spain - trafficban.com",
+      "summary": "Truck driving bans on 8 December: Austria, Italy, Liechtenstein and Spain trafficban.com",
+      "country": "EU",
+      "category": "Egyéb",
+      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4ZGhUbGNxcFVQa0lBLThFa1U3SHhPUWpfdVV2V2FzVUlzN1F3VTJXeUlCREYzMXFBeGIteVhMY3JLMGFpcVZya2pqRmZxZw?oc=5",
+      "published": "2026-12-07T07:55:44+00:00",
       "urgent": false,
       "title_hu": "Teherautó-forgalmi korlátozások december 8-án: Ausztria, Olaszország, Liechtenstein és Spanyolország – trafficban.com"
     },
@@ -1536,19 +1572,6 @@
       "title_hu": "A szeptemberi és októberi RTSS-kifizetések várhatóan karácsony előtt érkeznek meg – HGV Írország"
     },
     {
-      "id": "344ef18cc7e50c24f729537d",
-      "title": "Hwy. 401 ramp to Hwy. 410 reopens following all-day closure due to truck rollover - CTV News",
-      "summary": "Hwy. 401 ramp to Hwy. 410 reopens following all-day closure due to truck rollover CTV News",
-      "country": "Lettország",
-      "category": "Útlezárás",
-      "source": "Google News RSS – Lettország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYXRPUUxTeF8zakRmX0UwM1VaUVU4UG9teFVOamRvRmRGRkxtQzhxSm1LUERZX2NTdVBpWW9qT1FpQk9mSFRiWjlNNjY1b2dJS0I3WVlOeUh2cmZiazl4UDh4cUVmQThQN29MMTQtNmMwalFtVlB1V0hTUE9JcGJDVFc4ajZOMVVwbGF1WGItalZERGRwdzJaV2Y3aGcza2ZMTFRGcEoxNGx0aWl3VmU3YnJUTVBQeXhhMGhGZTI4Q0NFTzVLbDFGWVQtSzdHSzJENFp2TE5fcUVZNzVDcmdlWm44OFN2Zw?oc=5",
-      "published": "2026-11-27T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A 401-es autópálya felhajtója a 410-es autópályára újra megnyílik, miután egy teherautó felborulása miatt egész nap zárva volt – CTV News",
-      "summary_hu": "A 401-es autópálya felhajtója a 410-es autópályára újra megnyílik az egész napos lezárást követően, amelyet egy felborult teherautó okozott CTV News"
-    },
-    {
       "id": "3b6b2c29df0404f5ed4525ae",
       "title": "Industry leaders scale full value chain for hydrogen mobility across Europe - Daimler Truck",
       "summary": "Industry leaders scale full value chain for hydrogen mobility across Europe Daimler Truck",
@@ -1559,6 +1582,19 @@
       "published": "2026-11-27T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Az iparág vezetői Európa-szerte kiterjesztik a hidrogénmobilitás teljes értékláncát – Daimler Truck"
+    },
+    {
+      "id": "344ef18cc7e50c24f729537d",
+      "title": "Hwy. 401 ramp to Hwy. 410 reopens following all-day closure due to truck rollover - CTV News",
+      "summary": "Hwy. 401 ramp to Hwy. 410 reopens following all-day closure due to truck rollover CTV News",
+      "country": "Németország",
+      "category": "Útlezárás",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYXRPUUxTeF8zakRmX0UwM1VaUVU4UG9teFVOamRvRmRGRkxtQzhxSm1LUERZX2NTdVBpWW9qT1FpQk9mSFRiWjlNNjY1b2dJS0I3WVlOeUh2cmZiazl4UDh4cUVmQThQN29MMTQtNmMwalFtVlB1V0hTUE9JcGJDVFc4ajZOMVVwbGF1WGItalZERGRwdzJaV2Y3aGcza2ZMTFRGcEoxNGx0aWl3VmU3YnJUTVBQeXhhMGhGZTI4Q0NFTzVLbDFGWVQtSzdHSzJENFp2TE5fcUVZNzVDcmdlWm44OFN2Zw?oc=5",
+      "published": "2026-11-27T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "A 401-es autópálya felhajtója a 410-es autópályára újra megnyílik, miután egy teherautó felborulása miatt egész nap zárva volt – CTV News",
+      "summary_hu": "A 401-es autópálya felhajtója a 410-es autópályára újra megnyílik az egész napos lezárást követően, amelyet egy felborult teherautó okozott CTV News"
     },
     {
       "id": "a98c9a290d731ad7c1d3ecfa",
@@ -3685,46 +3721,9 @@
       "published": "2026-11-15T10:03:28+00:00",
       "urgent": false,
       "title_hu": "Ez az új, minden az egyben hatótávnövelő bármilyen elektromos teherautóba beépíthető – InsideEVs"
-    },
-    {
-      "id": "b249fa380371a93ee1bcb914",
-      "title": "European truck checks begin Monday: Irish hauliers urged to prepare - HGV Ireland",
-      "summary": "European truck checks begin Monday: Irish hauliers urged to prepare HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdjVzel9UMlhzT2dya2hVTDFVaHZ3eG82ZHNXS1A4dmJZbDFnRmZBQ1V2ODdVajFqSFRYS3o1QmdRd3kzU0JfYWhQTjB0ZDJpRVlmcnkwZnZpazludjlNVFhhcU9oRGlkUXo2NGJma3FnWGdZTzFnMTFxTE9lWF9JMmx2dl92WmpVNTFEYXBmSFRxYm9sMFl3cXZn?oc=5",
-      "published": "2026-11-15T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Hétfőn kezdődnek az európai teherautó-ellenőrzések: az ír fuvarozókat felkészülésre szólítják fel – HGV Ireland"
-    },
-    {
-      "id": "e6ae2b33be04c9a36a7a52f1",
-      "title": "Brussels to examine Driver CPC reforms as shortage deepens - HGV Ireland",
-      "summary": "Brussels to examine Driver CPC reforms as shortage deepens HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPNFZuWTV0aGkxdGRXS21zVWJjQk1kRmRadG43TWRpdGxTVU5BdXRDWGNIUjdYVVJ0T0cxcS0wQzVmVER3NGVtNjJrRDcyMF9KeXJ6YWdqQnRjSG9sNWYwNEN6N04yTzZ0MzVJYy1PXzUxVWZGSi1Vc2lSLXNVQ2xaVnFPWEM3a0NEV1ZDM2h0VQ?oc=5",
-      "published": "2026-11-15T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Brüsszel megvizsgálja a gépjárművezetői szakmai alkalmassági bizonyítványra vonatkozó reformokat, mivel a hiány egyre súlyosabb – HGV Ireland"
-    },
-    {
-      "id": "8cc0c86c4f2d044a1970fe0c",
-      "title": "Heavy truck traffic at Kapitan Andreevo border crossing ᐉ News from Fakti.bg - Bulgaria - Fakti.bg",
-      "summary": "Heavy truck traffic at Kapitan Andreevo border crossing ᐉ News from Fakti.bg - Bulgaria Fakti.bg",
-      "country": "Bulgária",
-      "category": "Határ",
-      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOR1NSQWNMd2pNYnk1ZnFXaFVZRTVDUnp0azZPY1J4SVA3UDQzRjZVNmpqVVdvYmtrX3U5RTEwRldYN09xN2FhbktNNU04ME03cDJGWC03eG9lSV9pRXEtVUJYSzFZZ3czUWR1azlQUjZnZjdPaGFnQlpmM05UX1RBdnBMakh1ZFFPS19xcm9sdHBDQjJGZkpV?oc=5",
-      "published": "2026-11-15T06:47:00+00:00",
-      "urgent": false,
-      "title_hu": "Nagy tehergépjármű-forgalom a Kapitan Andreevo határátkelőhelyen ᐉ Hírek a Fakti.bg-ről – Bulgária – Fakti.bg",
-      "summary_hu": "Nagy tehergépjármű-forgalom a kapitan andreevói határátkelőhelyen ᐉ Hírek a Fakti.bg-ről – Bulgária Fakti.bg"
     }
   ],
-  "updated_at": "2026-12-07T17:23:47.494798+00:00",
+  "updated_at": "2026-12-07T19:50:50.309906+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
