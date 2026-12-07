@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "d1386b491fcdd768cf7075b3",
+      "title": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - БНР Новини",
+      "summary": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings БНР Новини",
+      "country": "Románia",
+      "category": "Határ",
+      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWHk1YTJGZ05rSlBPa1dXVkVIUmVkcU1BUEtKcGthYUo4Sy1mcGN3cEttcjZMeng2TjJBRE5MLWNER2hZck85U0txZDRJQjlJZW16U0UzclZWUHdYZUVUamw3R3djV2FZWGM4VGVhQVRxQ2tuUnRuNHczU1I0MTlZTFIwWjE2NWMtQW9YUlNycnRVbGpOOTRmMktmbDNGbVFmaFlv?oc=5",
+      "published": "2026-12-07T08:18:52+00:00",
+      "urgent": false,
+      "title_hu": "Nagy tehergépjármű-forgalom a kapitan andreevói és a leszovói határátkelőhelyeken – БНР Новини"
+    },
+    {
       "id": "ee4f8d017e64fc81c0359862",
       "title": "Truck driving bans on 8 December: Austria, Italy, Liechtenstein and Spain - trafficban.com",
       "summary": "Truck driving bans on 8 December: Austria, Italy, Liechtenstein and Spain trafficban.com",
@@ -9,7 +21,8 @@
       "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1mbWRaSHU0V1Iwb1F0Nm4wTVAzWXk3ZHVpOWgyR1FuclN1ZWJUMUZ1ZzRFVW95WXBUc2xPZXBLc2lZQzVHc2hidkFUYy1sazNTcmc?oc=5",
       "published": "2026-12-07T07:56:27+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Teherautó-forgalmi korlátozások december 8-án: Ausztria, Olaszország, Liechtenstein és Spanyolország – trafficban.com"
     },
     {
       "id": "3e56e985fda47beae74679e8",
@@ -3709,23 +3722,13 @@
       "urgent": false,
       "title_hu": "A Romsey Road lezárása Winchesterben: a buszok útvonala megváltozik, és a kórház megállóit nem szolgálják ki – Hampshire Chronicle",
       "summary_hu": "A Romsey Road lezárása Winchesterben buszterelést eredményez, és a kórház megállóit nem szolgálják ki – Hampshire Chronicle"
-    },
-    {
-      "id": "a0d32ba19936fc83d182c4d1",
-      "title": "Road closure starts Monday on North Alby - AdVantageNews.com",
-      "summary": "Road closure starts Monday on North Alby AdVantageNews.com",
-      "country": "Portugália",
-      "category": "Útlezárás",
-      "source": "Google News RSS – Portugália fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeG1IcnNic0Q3MnExNE5wcXl2cWxOenFnXzliWVhUa3huakduLTVKclR5c2V3Q01PdnFhYm9CWmlNU3Y1dHlfdm9xOXBTMjJIX0Z2ZU15MUoyQ2dIOFllS2UxTFdPMktJQVlhSzVRVko4LTRwcVZqWk9jb2JjQTFoX3RMNzJDbzl1eXQwWEdwa1BwMjRNRHJuTWpxdHhxc3RaeVljWDJGeHBSNmpEeGdjSWh4eW5lanM5UFVWT1hXVzBhMFFFSUI4cWdycw?oc=5",
-      "published": "2026-11-14T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Hétfőtől lezárják az utat az Észak-Alby-n – AdVantageNews.com"
     }
   ],
-  "updated_at": "2026-12-07T08:00:53.760858+00:00",
-  "sources_ok": 34,
+  "updated_at": "2026-12-07T09:45:33.570287+00:00",
+  "sources_ok": 33,
   "sources_total": 34,
-  "sources_failed": [],
+  "sources_failed": [
+    "Google News RSS – Finnország fuvarozás"
+  ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
