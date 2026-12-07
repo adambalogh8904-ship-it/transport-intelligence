@@ -1539,9 +1539,9 @@
       "id": "2ab675acf73ce95c47e32b66",
       "title": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - БНР Новини",
       "summary": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings БНР Новини",
-      "country": "Bulgária",
+      "country": "Szerbia",
       "category": "Határ",
-      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZHNpTnF2a1dBQmZJYlVtdm1mVms0NlI1TW00SllmS0tKY1A2eGZpampxclBWV1NzdGtHVmdtNFpfdmZiMDVRXzNJNGZ4cnVfekVoXzNST0RtSEdFMXlDWEtCd0dYNWo4ZGJGX2xpSS1GeUxwXzluSTFVcGxQWEt1SlNfd21yTEJXMURZclhJQTdiQUZaWnZuRnhtOGJiV0VNQ1lF?oc=5",
       "published": "2026-11-27T07:48:57+00:00",
       "urgent": false,
@@ -3724,11 +3724,9 @@
       "summary_hu": "A Romsey Road lezárása Winchesterben buszterelést eredményez, és a kórház megállóit nem szolgálják ki – Hampshire Chronicle"
     }
   ],
-  "updated_at": "2026-12-07T09:45:33.570287+00:00",
-  "sources_ok": 33,
+  "updated_at": "2026-12-07T11:27:03.308187+00:00",
+  "sources_ok": 34,
   "sources_total": 34,
-  "sources_failed": [
-    "Google News RSS – Finnország fuvarozás"
-  ],
+  "sources_failed": [],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
