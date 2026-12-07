@@ -25,6 +25,18 @@
       "title_hu": "Az RSA meghosszabbítja a kereskedelmi járművek műszaki vizsgájának és az ADR-újravizsgáknak az időszakát karácsonykor – Nehéz tehergépjárművek, Írország"
     },
     {
+      "id": "dbc48dfaf6c08a9c96482633",
+      "title": "Stretch of M3 reopens after man struck by lorry - BBC",
+      "summary": "Stretch of M3 reopens after man struck by lorry BBC",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JcjFPbl9jVWRxalJDamFCMXJxYWhPQ3RMZTEtd0J4cXRqbm5OZVhuQ0F4YzcxcDFIekV0cmJrZmw4aU9JS081MTh2RFZPLXF1aGZKNUY1LXh0REU?oc=5",
+      "published": "2026-12-07T17:27:40+00:00",
+      "urgent": false,
+      "title_hu": "Újra megnyitották az M3-as autópálya egy szakaszát, miután egy férfit elütött egy teherautó – BBC"
+    },
+    {
       "id": "99408ca6e5c5f8400cff4b32",
       "title": "'My business is losing £1,000 a day due to boulder road closure' - BBC",
       "summary": "'My business is losing £1,000 a day due to boulder road closure' BBC",
@@ -434,8 +446,8 @@
     },
     {
       "id": "00c9c8062ca4fbb19d4ee840",
-      "title": "Drivers in France launch court case against 2.5% motorway toll rise - connexionfrance",
-      "summary": "Drivers in France launch court case against 2.5% motorway toll rise connexionfrance",
+      "title": "Drivers in France launch court case against 2.5% motorway toll rise - The Connexion",
+      "summary": "Drivers in France launch court case against 2.5% motorway toll rise The Connexion",
       "country": "Franciaország",
       "category": "Útdíj",
       "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
@@ -1572,6 +1584,19 @@
       "title_hu": "A szeptemberi és októberi RTSS-kifizetések várhatóan karácsony előtt érkeznek meg – HGV Írország"
     },
     {
+      "id": "344ef18cc7e50c24f729537d",
+      "title": "Hwy. 401 ramp to Hwy. 410 reopens following all-day closure due to truck rollover - CTV News",
+      "summary": "Hwy. 401 ramp to Hwy. 410 reopens following all-day closure due to truck rollover CTV News",
+      "country": "Lettország",
+      "category": "Útlezárás",
+      "source": "Google News RSS – Lettország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYXRPUUxTeF8zakRmX0UwM1VaUVU4UG9teFVOamRvRmRGRkxtQzhxSm1LUERZX2NTdVBpWW9qT1FpQk9mSFRiWjlNNjY1b2dJS0I3WVlOeUh2cmZiazl4UDh4cUVmQThQN29MMTQtNmMwalFtVlB1V0hTUE9JcGJDVFc4ajZOMVVwbGF1WGItalZERGRwdzJaV2Y3aGcza2ZMTFRGcEoxNGx0aWl3VmU3YnJUTVBQeXhhMGhGZTI4Q0NFTzVLbDFGWVQtSzdHSzJENFp2TE5fcUVZNzVDcmdlWm44OFN2Zw?oc=5",
+      "published": "2026-11-27T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "A 401-es autópálya felhajtója a 410-es autópályára újra megnyílik, miután egy teherautó felborulása miatt egész nap zárva volt – CTV News",
+      "summary_hu": "A 401-es autópálya felhajtója a 410-es autópályára újra megnyílik az egész napos lezárást követően, amelyet egy felborult teherautó okozott CTV News"
+    },
+    {
       "id": "3b6b2c29df0404f5ed4525ae",
       "title": "Industry leaders scale full value chain for hydrogen mobility across Europe - Daimler Truck",
       "summary": "Industry leaders scale full value chain for hydrogen mobility across Europe Daimler Truck",
@@ -1582,19 +1607,6 @@
       "published": "2026-11-27T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Az iparág vezetői Európa-szerte kiterjesztik a hidrogénmobilitás teljes értékláncát – Daimler Truck"
-    },
-    {
-      "id": "344ef18cc7e50c24f729537d",
-      "title": "Hwy. 401 ramp to Hwy. 410 reopens following all-day closure due to truck rollover - CTV News",
-      "summary": "Hwy. 401 ramp to Hwy. 410 reopens following all-day closure due to truck rollover CTV News",
-      "country": "Németország",
-      "category": "Útlezárás",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYXRPUUxTeF8zakRmX0UwM1VaUVU4UG9teFVOamRvRmRGRkxtQzhxSm1LUERZX2NTdVBpWW9qT1FpQk9mSFRiWjlNNjY1b2dJS0I3WVlOeUh2cmZiazl4UDh4cUVmQThQN29MMTQtNmMwalFtVlB1V0hTUE9JcGJDVFc4ajZOMVVwbGF1WGItalZERGRwdzJaV2Y3aGcza2ZMTFRGcEoxNGx0aWl3VmU3YnJUTVBQeXhhMGhGZTI4Q0NFTzVLbDFGWVQtSzdHSzJENFp2TE5fcUVZNzVDcmdlWm44OFN2Zw?oc=5",
-      "published": "2026-11-27T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A 401-es autópálya felhajtója a 410-es autópályára újra megnyílik, miután egy teherautó felborulása miatt egész nap zárva volt – CTV News",
-      "summary_hu": "A 401-es autópálya felhajtója a 410-es autópályára újra megnyílik az egész napos lezárást követően, amelyet egy felborult teherautó okozott CTV News"
     },
     {
       "id": "a98c9a290d731ad7c1d3ecfa",
@@ -1769,19 +1781,6 @@
       "title_hu": "Az egyiptomi ügyészek bejelentették egy férfi letartóztatását a halálos teherautós baleset miatt – France 24"
     },
     {
-      "id": "9993a45311b319abd68a635a",
-      "title": "One Million Rubles per Truck: Supply Costs to Occupied Crimea Quadruple Amid Ukrainian Drone Attacks - UNITED24 Media",
-      "summary": "One Million Rubles per Truck: Supply Costs to Occupied Crimea Quadruple Amid Ukrainian Drone Attacks UNITED24 Media",
-      "country": "Oroszország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTGdFYXJlUmVSQ2dIR2xfMUZXWDhBVlJnOE1QTy1QVkdaNFJkZnJYZTg0MkJldWJvOHZBX29BWDhaR3lsRUxqb0J5V1IwRi0tWXZiTHVrTzBhRzhMcUNtVDRjQkNKYlFmb09hQzZiYXVXQ1dYUTVVYU96UEl0RFlPQlJpYVBmQ2JfS3lIQ3RCU2xGcGRfZHprZ1dQZkFBaGpVQ25vRFhVOV9ua1dzXzE1QkN0ZGYwaGtRWkt5ME1PNlFVMG10SmE1NFpGZmlDT3Z3My1CR3NhbXpROGU2R2Nz?oc=5",
-      "published": "2026-11-26T09:55:43+00:00",
-      "urgent": false,
-      "title_hu": "Egymillió rubel teherautónként: a megszállt Krímbe irányuló szállítások költségei megnégyszereződtek az ukrán dróntámadások miatt – UNITED24 Media",
-      "summary_hu": "Egy millió rubel teherautónként: A megszállt Krímbe irányuló szállítások költségei megnégyszereződtek az ukrán dróntámadások miatt UNITED24 Media"
-    },
-    {
       "id": "923f95b53a347651cef38425",
       "title": "World Sustainable Transport Day: the road transport agenda for 2035 - IRU | World Road Transport Organisation",
       "summary": "World Sustainable Transport Day: the road transport agenda for 2035 IRU | World Road Transport Organisation",
@@ -1817,6 +1816,19 @@
       "published": "2026-11-26T08:00:00+00:00",
       "urgent": false,
       "title_hu": "A Spirii kezeli a H.Essers elektromos teherautóinak töltését – Wisevoter"
+    },
+    {
+      "id": "9993a45311b319abd68a635a",
+      "title": "One Million Rubles per Truck: Supply Costs to Occupied Crimea Quadruple Amid Ukrainian Drone Attacks - UNITED24 Media",
+      "summary": "One Million Rubles per Truck: Supply Costs to Occupied Crimea Quadruple Amid Ukrainian Drone Attacks UNITED24 Media",
+      "country": "Oroszország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTGdFYXJlUmVSQ2dIR2xfMUZXWDhBVlJnOE1QTy1QVkdaNFJkZnJYZTg0MkJldWJvOHZBX29BWDhaR3lsRUxqb0J5V1IwRi0tWXZiTHVrTzBhRzhMcUNtVDRjQkNKYlFmb09hQzZiYXVXQ1dYUTVVYU96UEl0RFlPQlJpYVBmQ2JfS3lIQ3RCU2xGcGRfZHprZ1dQZkFBaGpVQ25vRFhVOV9ua1dzXzE1QkN0ZGYwaGtRWkt5ME1PNlFVMG10SmE1NFpGZmlDT3Z3My1CR3NhbXpROGU2R2Nz?oc=5",
+      "published": "2026-11-26T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Egymillió rubel teherautónként: a megszállt Krímbe irányuló szállítások költségei megnégyszereződtek az ukrán dróntámadások miatt – UNITED24 Media",
+      "summary_hu": "Egy millió rubel teherautónként: A megszállt Krímbe irányuló szállítások költségei megnégyszereződtek az ukrán dróntámadások miatt UNITED24 Media"
     },
     {
       "id": "0b492f6e4d64628c9be39abb",
@@ -3709,21 +3721,9 @@
       "urgent": false,
       "title_hu": "Az elektromos fagylaltos autó naponta több mint 160 kilométert tesz meg, akár 12 órás műszakokban – The Cool Down",
       "summary_hu": "Az elektromos fagylaltos autó naponta több mint 160 kilométert tesz meg, akár 12 órás műszakokban The Cool Down"
-    },
-    {
-      "id": "7b6c7e582db51543a60c194d",
-      "title": "This New All-In-One Range Extender Is Ready To Go Into Any Electric Truck - InsideEVs",
-      "summary": "This New All-In-One Range Extender Is Ready To Go Into Any Electric Truck InsideEVs",
-      "country": "Németország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Cb01ORjVkUHFCOE4xYjhIOTdINlJRTjBwNG05dVFFQ1cyWFhONTc0RjVUeWh1VTNzY0RnSFlTWnF6TlpiREdZcVRjRXZ6VkNsWHZoUUM5aW9ZSFFJWmREMnNWbmVEdHFKUFRsdzMwZ3NNVE5oZEoxSkVn?oc=5",
-      "published": "2026-11-15T10:03:28+00:00",
-      "urgent": false,
-      "title_hu": "Ez az új, minden az egyben hatótávnövelő bármilyen elektromos teherautóba beépíthető – InsideEVs"
     }
   ],
-  "updated_at": "2026-12-07T21:20:07.529530+00:00",
+  "updated_at": "2026-12-07T23:24:13.926487+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
