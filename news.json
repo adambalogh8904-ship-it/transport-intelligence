@@ -18,7 +18,7 @@
       "summary": "Milence Cuts Electric Truck Charging Prices in Germany and France From January 2027 Fuel Cells Works",
       "country": "EU",
       "category": "Üzemanyag",
-      "source": "Google News RSS – Hollandia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM3BsZnlhNlRqWm1aWno0WlFzV295LTl5UG9mUFZ0WThDS1Vjb0pXelNyNktGOW5XbTBnUWhNM3NwUk85RXU0OVNubXRLT0NJSkdVdlF0Nk1DNUYtLU1Na3hMeWFLbVI4cTZkUHVIaV9Xa2VGbDU0d0pKLWQtZ1ZTZngtNU9aS1U3bTF4bDRXUjlFS3FGVFBSOG4wb0lEMlhiWkI5TlhxdFFwX01xY2E3bktvYVgycnlQYVNFQk1Qa3VuaGUzcmFha0N3?oc=5",
       "published": "2026-12-08T16:09:00+00:00",
       "urgent": false,
@@ -175,9 +175,9 @@
       "id": "81390c2c715c015a1dd0b938",
       "title": "Police hunt cyclist who “charged” at road closure and injured officer, as force says he “decided his bike ride was more important” - Road.cc",
       "summary": "Police hunt cyclist who “charged” at road closure and injured officer, as force says he “decided his bike ride was more important” Road.cc",
-      "country": "Írország",
+      "country": "Franciaország",
       "category": "Útlezárás",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbnZwQkVzYkpoRnVSYTdxWXowaTV0UXotV184NmExeTZBa05WYUVRd2VfNXhKcGR6OUhrSWE4dUVZUWY3MTY5UGhFVWpSN0NKVjM1VVNUczdFRTVoNHZpT0NLZkZqM2c3clljY3REYUtMMnJiT1BUdG9ZcXRLV0NDcVY1RW9od0wtT0RSLXVNemdqQQ?oc=5",
       "published": "2026-12-07T16:59:24+00:00",
       "urgent": false,
@@ -423,7 +423,7 @@
       "summary": "The Truck Queue at Kapitan Andreevo Is 5–6 Kilometres Long ᐉ News from Fakti.bg - Bulgaria Fakti.bg",
       "country": "Bulgária",
       "category": "Egyéb",
-      "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYkotdlZCbXhINW04SzhtdE5zMVE5bGVlLUVkWklNNFRPR3M5eklXVTVSU1VIZUxKU1RreDdqZU85Nl9FSmhZUV8tVjZkaTYxT0NsRzJ0RkpuVld1b1lUbFVjMjJETTQ3QjRzcUxuUjM2ZmU1cHlIWERnU0V0bDBUMGhTWVVrQVNTa0xISnc0MGJVY0tyWlptRWQyOVZ5Vm8?oc=5",
       "published": "2026-12-05T11:47:00+00:00",
       "urgent": false,
@@ -3722,13 +3722,11 @@
       "title_hu": "Közúti árufuvarozás: 2026. II. negyedév – Κυβερνητική Πύλη – Gov.cy"
     }
   ],
-  "updated_at": "2026-12-08T19:26:25.070841+00:00",
-  "sources_ok": 31,
+  "updated_at": "2026-12-08T21:11:58.164278+00:00",
+  "sources_ok": 33,
   "sources_total": 34,
   "sources_failed": [
-    "Google News RSS – Németország fuvarozás",
-    "Google News RSS – Szlovákia fuvarozás",
-    "Google News RSS – Szlovénia fuvarozás"
+    "Google News RSS – Ciprus fuvarozás"
   ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
