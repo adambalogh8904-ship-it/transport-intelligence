@@ -917,9 +917,9 @@
       "id": "b57a579c4a37132b82fd0e58",
       "title": "Out of order? How to sequence decarbonisation in road transport - IRU | World Road Transport Organisation",
       "summary": "Out of order? How to sequence decarbonisation in road transport IRU | World Road Transport Organisation",
-      "country": "Románia",
+      "country": "Egyesült Királyság",
       "category": "Egyéb",
-      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTTRvR2otZ0tzdGZrQ29tYWxBVHlIZGZLaEh3UXNPVW9CNFJQWkx0Zk1FdE5QYTRtUlV2NnVMLXZJa0V4Rm4xSFlBNkFnS25TR21BaldPYTFPdWdWQU9WekVIaXQzazFCUThadXpEcExVeDNkOTJOMzNCcjdLTldYNnlPUDljRHV3cGVxUmpOUFQybFh1dVRhWlg0c0F2dw?oc=5",
       "published": "2026-12-01T10:13:18+00:00",
       "urgent": false,
@@ -1660,9 +1660,9 @@
     },
     {
       "id": "2ab675acf73ce95c47e32b66",
-      "title": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - Radio Bulgaria in English - БНР Новини",
-      "summary": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - Radio Bulgaria in English БНР Новини",
-      "country": "Bulgária",
+      "title": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - БНР Новини",
+      "summary": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings БНР Новини",
+      "country": "Szerbia",
       "category": "Határ",
       "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZHNpTnF2a1dBQmZJYlVtdm1mVms0NlI1TW00SllmS0tKY1A2eGZpampxclBWV1NzdGtHVmdtNFpfdmZiMDVRXzNJNGZ4cnVfekVoXzNST0RtSEdFMXlDWEtCd0dYNWo4ZGJGX2xpSS1GeUxwXzluSTFVcGxQWEt1SlNfd21yTEJXMURZclhJQTdiQUZaWnZuRnhtOGJiV0VNQ1lF?oc=5",
@@ -3723,11 +3723,9 @@
       "summary_hu": "A Fujitsu befejezte a hidrogénüzemű teherautó digitális ikerszimulációját Belgiumban – Hírek és statisztikák IndexBox"
     }
   ],
-  "updated_at": "2026-12-08T07:45:26.785668+00:00",
-  "sources_ok": 33,
+  "updated_at": "2026-12-08T09:35:01.257222+00:00",
+  "sources_ok": 34,
   "sources_total": 34,
-  "sources_failed": [
-    "Google News RSS – Egyesült Királyság fuvarozás"
-  ],
+  "sources_failed": [],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
