@@ -1907,19 +1907,6 @@
       "summary_hu": "Egyiptom: Legalább 31 ember vesztette életét, miután egy üzemanyagszállító teherautó felborult a Kairó közelében található gízai autópályán DW.com"
     },
     {
-      "id": "0f476677e4ae2950c0cabfdd",
-      "title": "Egypt: At least 31 people died after fuel truck overturns on Giza highway near Cairo - DW.com",
-      "summary": "Egypt: At least 31 people died after fuel truck overturns on Giza highway near Cairo DW.com",
-      "country": "Olaszország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTzQta0htOVBwQy01aUdEVTZ6N3N4dTRlQU1xUEFmYVgzeEdDbFJBNHFDX0RtVUgyTTBBNmY2RnNRS190dllaWHlIMmhCa0ZHV25UeHVSbFdkdUJrMjJBS2RNYzV5TkJBLVA1THk3ekJSOUdTVnJ5RURCQ1RFMHFyWWt0M0lyazVpYTdwczVYVnhjZkdnSTBRZNIBmAFBVV95cUxQOUVZU2p2RGxzblpMSENLTU5YSFY4cnF4NThDU1piUWtFeEo0NWxXUFFkMnJZaXkwWHBteWVKOG5FQTNXZlYwc0ZhbXhlVGhVVTdMU2REbUxQOWtHeE5EdEtUcVhxTzRpazNWNHAyWm53UnNtdno2RFJ6N3I4Wm5VVHd3Y0N0dG5WRERFV0xLQjA1SGFmOG13Qg?oc=5",
-      "published": "2026-11-26T00:40:47+00:00",
-      "urgent": false,
-      "title_hu": "Egyiptom: Legalább 31 ember vesztette életét, miután egy üzemanyagszállító teherautó felborult a Kairó közelében található gízai autópályán – DW.com",
-      "summary_hu": "Egyiptom: Legalább 31 ember vesztette életét, miután egy üzemanyagszállító teherautó felborult a Kairó közelében található gízai autópályán DW.com"
-    },
-    {
       "id": "f3273639eeb88c3d5df9a323",
       "title": "The New York Times. . At least 31 people died in a blaze on Wednesday after a truck carrying petroleum products crashed and ignited on a major roadway near Cairo, the Egyptian authorities said. - Facebook",
       "summary": "The New York Times. . At least 31 people died in a blaze on Wednesday after a truck carrying petroleum products crashed and ignited on a major roadway near Cairo, the Egyptian authorities said. Facebook",
@@ -2094,6 +2081,19 @@
       "published": "2026-11-25T08:00:00+00:00",
       "urgent": false,
       "title_hu": "A Stena Line december 1-jétől emeli az Ír-tengeren történő árufuvarozás pótdíjait – HGV Ireland"
+    },
+    {
+      "id": "0f476677e4ae2950c0cabfdd",
+      "title": "Egypt: At least 31 people died after fuel truck overturns on Giza highway near Cairo - DW.com",
+      "summary": "Egypt: At least 31 people died after fuel truck overturns on Giza highway near Cairo DW.com",
+      "country": "Olaszország",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTzQta0htOVBwQy01aUdEVTZ6N3N4dTRlQU1xUEFmYVgzeEdDbFJBNHFDX0RtVUgyTTBBNmY2RnNRS190dllaWHlIMmhCa0ZHV25UeHVSbFdkdUJrMjJBS2RNYzV5TkJBLVA1THk3ekJSOUdTVnJ5RURCQ1RFMHFyWWt0M0lyazVpYTdwczVYVnhjZkdnSTBRZNIBmAFBVV95cUxQOUVZU2p2RGxzblpMSENLTU5YSFY4cnF4NThDU1piUWtFeEo0NWxXUFFkMnJZaXkwWHBteWVKOG5FQTNXZlYwc0ZhbXhlVGhVVTdMU2REbUxQOWtHeE5EdEtUcVhxTzRpazNWNHAyWm53UnNtdno2RFJ6N3I4Wm5VVHd3Y0N0dG5WRERFV0xLQjA1SGFmOG13Qg?oc=5",
+      "published": "2026-11-25T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Egyiptom: Legalább 31 ember vesztette életét, miután egy üzemanyagszállító teherautó felborult a Kairó közelében található gízai autópályán – DW.com",
+      "summary_hu": "Egyiptom: Legalább 31 ember vesztette életét, miután egy üzemanyagszállító teherautó felborult a Kairó közelében található gízai autópályán DW.com"
     },
     {
       "id": "56c596d187859fa2967f8e36",
@@ -3723,9 +3723,12 @@
       "summary_hu": "Az elektromos fagylaltos autó naponta több mint 160 kilométert tesz meg, akár 12 órás műszakokban The Cool Down"
     }
   ],
-  "updated_at": "2026-12-08T03:22:46.242484+00:00",
-  "sources_ok": 34,
+  "updated_at": "2026-12-08T05:26:21.852814+00:00",
+  "sources_ok": 32,
   "sources_total": 34,
-  "sources_failed": [],
+  "sources_failed": [
+    "Google News RSS – Észtország fuvarozás",
+    "Google News RSS – Luxemburg fuvarozás"
+  ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
