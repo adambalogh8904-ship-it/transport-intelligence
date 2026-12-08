@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "id": "864c9306c3f82b67f3a9b744",
+      "title": "Mercedes-Benz GenH2 Truck Achieves Success in Hydrogen Trials - Fuel Cells Works",
+      "summary": "Mercedes-Benz GenH2 Truck Achieves Success in Hydrogen Trials Fuel Cells Works",
+      "country": "Németország",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSm5KcmZ0cWd2UXM2cHFFTElXU3dxTFJYQmY1WnhNZWh4aVBScGZqaWRrWWVMOHpxTTNNTXRDdlNuRXJuYUFTM0M4SXRISm96clZhSGRIVENZTERFNU1TNFNtS3oxMXFZZ3dCZ1FQYVkwVHk3eUtOUTVzZzFLSExBTEVucUdGVjFBWWdjRTJXajV1NDBOMFNkOHhEdVNLS3lLQlo0STdtYlNQLWx2SkQxWjdfbW9yM1ZDOHR4b0psQ1M4MktZaGhsNzdhX3FwNEt5cEVhd2NjR3ZTTHg0dXphVExOVmE4YXFVTmc?oc=5",
+      "published": "2026-12-08T13:53:00+00:00",
+      "urgent": false,
+      "title_hu": "A Mercedes-Benz GenH2 teherautó sikeresen teljesítette a hidrogénes teszteket – Fuel Cells Works"
+    },
+    {
+      "id": "66dc942eb013500dfeeda249",
+      "title": "An open mindset: CEVA Logistics’ decarbonisation playbook - IRU | World Road Transport Organisation",
+      "summary": "An open mindset: CEVA Logistics’ decarbonisation playbook IRU | World Road Transport Organisation",
+      "country": "Bosznia-Hercegovina",
+      "category": "Egyéb",
+      "source": "Google News RSS – Bosznia-Hercegovina fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemlGRi1JRDgzaVBseXlIOGpZV0VHdlZtV29CaURzQVNQWktQU1Z0dnI2NzRsQk1DUkJFM3picWUzT002M19TWU81bTlqX08zaU92YWJzTEtNSTdRNGFKOTA3NXZ6NXhHWVVhcmUzYjVHUkRyRlJLZFJtckRrZFlya2h1RWtTejFGTlZjZ2VTZ3RjeGhJWWQtaktHVFI?oc=5",
+      "published": "2026-12-08T13:08:36+00:00",
+      "urgent": false,
+      "title_hu": "Nyitott gondolkodásmód: a CEVA Logistics dekarbonizációs kézikönyve – IRU | Nemzetközi Közúti Szállítmányozási Szövetség",
+      "summary_hu": "Nyitott gondolkodásmód: A CEVA Logistics dekarbonizációs kézikönyve IRU | Nemzetközi Közúti Szállítmányozási Szövetség"
+    },
+    {
       "id": "68ed99a3eb3bb25bbb43ed19",
       "title": "Egypt road freight association seeks 3-month grace period for truck load limits - Urban & Transport - Egypt - Ahram Online",
       "summary": "Egypt road freight association seeks 3-month grace period for truck load limits - Urban & Transport - Egypt Ahram Online",
@@ -1626,7 +1651,7 @@
       "summary": "New dual-fuel BELAZ dump truck on its way to Russia’s premier coal-mining region for field trials СБ. Беларусь сегодня",
       "country": "Oroszország",
       "category": "Üzemanyag",
-      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeXFzenFsOHdDTWhCeUNlRDZuVmJ5cXpYMFNVZmpuSGE4WGVyRDBCSkFDSEM1aGl5eGZCYmtYdnFDVXhhWnFHSm5TcElLOG05XzNXSWYydGw1SUJQckVkZzJ6RDRPaTNySC03YWdvek82NWhYUVViQUlzLTNuMkZBcU1JUktyUkNYbnM3VFZxSmlHY2tZcnNvMUx2QjVMbmdDWk1wVGtrR1FqcW5PQklqTWxfSGpaNzBXY0xYaDF6UVI?oc=5",
       "published": "2026-11-27T09:38:00+00:00",
       "urgent": false,
@@ -1908,9 +1933,9 @@
       "id": "9f652cf9cb7269c701d31000",
       "title": "Spirii to Manage H.Essers Electric Truck Charging - Wisevoter",
       "summary": "Spirii to Manage H.Essers Electric Truck Charging Wisevoter",
-      "country": "Belgium",
+      "country": "Dánia",
       "category": "Egyéb",
-      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Dánia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV2hBZmktdklpejV4UEFHTkVUaC1Ic0RtcHZuVldrcTh2U0tFQklkT1BjWnJJcFhWQmdmZFgxc25wQU9xR2tXemE3Q3RYX3g1LTNhMEFFd0dZX3FkLUlVR0x4MmtUSFBxV1lTa1RZLVUzYjJnenBzSk5RUWxVUEJRQmMtWDF2NmxzRENyRQ?oc=5",
       "published": "2026-11-26T08:00:00+00:00",
       "urgent": false,
@@ -3695,37 +3720,13 @@
       "published": "2026-11-16T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Észtország keleti határának lezárása meg fogja szüntetni a busz- és tehergépkocsi-forgalmat Oroszország felé – ERR"
-    },
-    {
-      "id": "fb16b01cc530ccb65f08172c",
-      "title": "HGV drivers get frost and ice driving advice - HGV Ireland",
-      "summary": "HGV drivers get frost and ice driving advice HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LTk5YbDN0N21SWVVFTXBrdVpRV0NaNWJwX0ZKTEFtaTRaa00ydmN4RWVrNTRwSDZCTndxWWlZUVYxVmRaR0Y1Nk5rNWdjTlRFbUNxb2lDVm41QTFGVXJTVEJtNzZlc2xCN3dMUHFCN05ncDJEdVEtM2NINEg?oc=5",
-      "published": "2026-11-16T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Tehergépjármű-vezetőknek szóló tanácsok a fagyban és jégen való vezetéshez – HGV Ireland"
-    },
-    {
-      "id": "8da8c093d2fed5540bbe9186",
-      "title": "Germany: truck driving ban exemptions until 20 December - trafficban.com",
-      "summary": "Germany: truck driving ban exemptions until 20 December trafficban.com",
-      "country": "Németország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5LanNSQUx4VXVnMVNKSHExY1J4cWFCZVQ4YWdCRno1SE1fUmJwWW1IZ1BnYTZObTNoTDdoWGJ2YjlHSFk3MmVhQk5Na2xPQQ?oc=5",
-      "published": "2026-11-16T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Németország: A tehergépjárművek közlekedési tilalma alóli mentességek december 20-ig – trafficban.com"
     }
   ],
-  "updated_at": "2026-12-08T13:42:00.910207+00:00",
+  "updated_at": "2026-12-08T15:25:21.025986+00:00",
   "sources_ok": 33,
   "sources_total": 34,
   "sources_failed": [
-    "Google News RSS – Dánia fuvarozás"
+    "Google News RSS – Lengyelország fuvarozás"
   ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
