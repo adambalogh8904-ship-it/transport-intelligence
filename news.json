@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "19715a91e4010848414d302d",
+      "title": "Heavy truck traffic heading from Bulgaria into Turkey - БНР Новини",
+      "summary": "Heavy truck traffic heading from Bulgaria into Turkey БНР Новини",
+      "country": "Bulgária",
+      "category": "Egyéb",
+      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDJra3A4UWd4c3F0aFhpNF93Q2VZZ1E5UkIxTVAxZzV4RC0xUVhnWWZLVmxjUEVpeDEtRFZfRzJIblJDY1BTRFlWZTlmb2hvSjZERF9qYndMZEJWa2NNamRjR2xKTnczRk9Ob19Xdm5Da1JtcHNXc3h6NU5UajBaTzlITWZkY1BUSlJfYVM2Z1Q?oc=5",
+      "published": "2026-12-08T07:39:35+00:00",
+      "urgent": false,
+      "title_hu": "Nagy tehergépjármű-forgalom Bulgáriából Törökország felé – БНР Новини"
+    },
+    {
       "id": "1ad34134612af6250e920703",
       "title": "RSA extends CVR and ADR retest windows over Christmas - HGV Ireland",
       "summary": "RSA extends CVR and ADR retest windows over Christmas HGV Ireland",
@@ -905,9 +917,9 @@
       "id": "b57a579c4a37132b82fd0e58",
       "title": "Out of order? How to sequence decarbonisation in road transport - IRU | World Road Transport Organisation",
       "summary": "Out of order? How to sequence decarbonisation in road transport IRU | World Road Transport Organisation",
-      "country": "Egyesült Királyság",
+      "country": "Románia",
       "category": "Egyéb",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTTRvR2otZ0tzdGZrQ29tYWxBVHlIZGZLaEh3UXNPVW9CNFJQWkx0Zk1FdE5QYTRtUlV2NnVMLXZJa0V4Rm4xSFlBNkFnS25TR21BaldPYTFPdWdWQU9WekVIaXQzazFCUThadXpEcExVeDNkOTJOMzNCcjdLTldYNnlPUDljRHV3cGVxUmpOUFQybFh1dVRhWlg0c0F2dw?oc=5",
       "published": "2026-12-01T10:13:18+00:00",
       "urgent": false,
@@ -1648,15 +1660,16 @@
     },
     {
       "id": "2ab675acf73ce95c47e32b66",
-      "title": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - БНР Новини",
-      "summary": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings БНР Новини",
-      "country": "Szerbia",
+      "title": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - Radio Bulgaria in English - БНР Новини",
+      "summary": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - Radio Bulgaria in English БНР Новини",
+      "country": "Bulgária",
       "category": "Határ",
       "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZHNpTnF2a1dBQmZJYlVtdm1mVms0NlI1TW00SllmS0tKY1A2eGZpampxclBWV1NzdGtHVmdtNFpfdmZiMDVRXzNJNGZ4cnVfekVoXzNST0RtSEdFMXlDWEtCd0dYNWo4ZGJGX2xpSS1GeUxwXzluSTFVcGxQWEt1SlNfd21yTEJXMURZclhJQTdiQUZaWnZuRnhtOGJiV0VNQ1lF?oc=5",
       "published": "2026-11-27T07:48:57+00:00",
       "urgent": false,
-      "title_hu": "Nagy tehergépjármű-forgalom a kapitan andreevói és a leszovói határátkelőhelyeken – БНР Новини"
+      "title_hu": "Nagy tehergépjármű-forgalom a kapitan andreevói és a leszovói határátkelőhelyeken – БНР Новини",
+      "summary_hu": "Nagy tehergépjármű-forgalom a kapitan andreevói és a leszovói határátkelőhelyeken – Radio Bulgaria angolul БНР Новини"
     },
     {
       "id": "e7bf5b448fac04d33fa8efab",
@@ -3708,27 +3721,13 @@
       "urgent": false,
       "title_hu": "A Fujitsu befejezte a hidrogénüzemű teherautó digitális ikerszimulációját Belgiumban – Hírek és statisztikák – IndexBox",
       "summary_hu": "A Fujitsu befejezte a hidrogénüzemű teherautó digitális ikerszimulációját Belgiumban – Hírek és statisztikák IndexBox"
-    },
-    {
-      "id": "f6f220f527d31e2e13fa2d81",
-      "title": "Electric ice cream truck covers 100-plus miles a day, with shifts lasting up to 12 hours - The Cool Down",
-      "summary": "Electric ice cream truck covers 100-plus miles a day, with shifts lasting up to 12 hours The Cool Down",
-      "country": "Egyesült Királyság",
-      "category": "Egyéb",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBFZUlRTEFBTlZRSlkzRmdXemtJeEpQZ0o2RUpVWjkyV3hNcW9RaGxfOXo3clpndERoYV9HRFB1d0t0MzBNeXI4X0FWXzlGS0UxaU1TeUQwMTNuekt0RlZfU0FvWTkxbXJlS3pIN2YxNFJjVmxTU29zRXpqZG90QQ?oc=5",
-      "published": "2026-11-15T13:40:00+00:00",
-      "urgent": false,
-      "title_hu": "Az elektromos fagylaltos autó naponta több mint 160 kilométert tesz meg, akár 12 órás műszakokban – The Cool Down",
-      "summary_hu": "Az elektromos fagylaltos autó naponta több mint 160 kilométert tesz meg, akár 12 órás műszakokban The Cool Down"
     }
   ],
-  "updated_at": "2026-12-08T05:26:21.852814+00:00",
-  "sources_ok": 32,
+  "updated_at": "2026-12-08T07:45:26.785668+00:00",
+  "sources_ok": 33,
   "sources_total": 34,
   "sources_failed": [
-    "Google News RSS – Észtország fuvarozás",
-    "Google News RSS – Luxemburg fuvarozás"
+    "Google News RSS – Egyesült Királyság fuvarozás"
   ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
