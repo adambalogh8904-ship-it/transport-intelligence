@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "f95247f79305402d6153aa94",
+      "title": "Europe road freight market hits 448.9 billion euro - Trans.INFO",
+      "summary": "Europe road freight market hits 448.9 billion euro Trans.INFO",
+      "country": "Olaszország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSbGpnRkxNVi14LUdiNHJ2TjMxVVIxYklCbEdhYldFTlc3d3hYMEtiT3BFQ1JCWjRrVFpfWVNUblp4RThFX3pUZkpwV0xacTFZd2RDTE5sSFJ3YUxBQk1YSk5NMExjczFwYmdmUkhzSXEwLXdHaDhKSkttR2E?oc=5",
+      "published": "2026-12-08T10:10:23+00:00",
+      "urgent": false,
+      "title_hu": "Az európai közúti árufuvarozási piac elérte a 448,9 milliárd eurót – Trans.INFO"
+    },
+    {
+      "id": "c674fe795fec42d992c7df34",
+      "title": "🚨 A road closure is in place following the incident - Facebook",
+      "summary": "🚨 A road closure is in place following the incident Facebook",
+      "country": "Egyesült Királyság",
+      "category": "Útlezárás",
+      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOUUyYVBpc2s5dXhqQ0hld3YyTzZ1S0V0Q1BDREN2X0pqMnB0S2djd1NNVWt0dWFEbEoyaWZWTENxTDNnV0hsMmd3cXN1eDZOVDZicWQ2dUt3U3N6bjdJVHRLVm1NZFo0X3JGVzlSVjhIVG1BSFRXZWlxT2thYXh6cW52ekVqRmRfeWVSblJXTEdETmdROV93NS16VHhTamQyMTVSTUpBamdSdGlaaUNuVl8yMTdOZw?oc=5",
+      "published": "2026-12-08T09:30:52+00:00",
+      "urgent": false,
+      "title_hu": "🚨 Az incidens miatt lezárták az utat – Facebook"
+    },
+    {
       "id": "19715a91e4010848414d302d",
       "title": "Heavy truck traffic heading from Bulgaria into Turkey - БНР Новини",
       "summary": "Heavy truck traffic heading from Bulgaria into Turkey БНР Новини",
@@ -47,6 +71,19 @@
       "published": "2026-12-07T17:27:40+00:00",
       "urgent": false,
       "title_hu": "Újra megnyitották az M3-as autópálya egy szakaszát, miután egy férfit elütött egy teherautó – BBC"
+    },
+    {
+      "id": "81390c2c715c015a1dd0b938",
+      "title": "Police hunt cyclist who “charged” at road closure and injured officer, as force says he “decided his bike ride was more important” - Road.cc",
+      "summary": "Police hunt cyclist who “charged” at road closure and injured officer, as force says he “decided his bike ride was more important” Road.cc",
+      "country": "Franciaország",
+      "category": "Útlezárás",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbnZwQkVzYkpoRnVSYTdxWXowaTV0UXotV184NmExeTZBa05WYUVRd2VfNXhKcGR6OUhrSWE4dUVZUWY3MTY5UGhFVWpSN0NKVjM1VVNUczdFRTVoNHZpT0NLZkZqM2c3clljY3REYUtMMnJiT1BUdG9ZcXRLV0NDcVY1RW9od0wtT0RSLXVNemdqQQ?oc=5",
+      "published": "2026-12-07T16:59:24+00:00",
+      "urgent": false,
+      "title_hu": "A rendőrség egy olyan kerékpárost keres, aki „ráhajtott” egy útlezárásra, és megsebesített egy rendőrt, mivel a rendőrség szerint „úgy döntött, hogy a kerékpározása fontosabb” – Road.cc",
+      "summary_hu": "A rendőrség egy olyan kerékpárost keres, aki „ráhajtott” egy útlezárásra és megsebesített egy rendőrt, mivel a rendőrség szerint „úgy döntött, hogy a kerékpározása fontosabb”. Road.cc"
     },
     {
       "id": "99408ca6e5c5f8400cff4b32",
@@ -610,7 +647,7 @@
       "summary": "French tugboat strike puts Irish hauliers on alert for ferry delays HGV Ireland",
       "country": "EU",
       "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ2xIYjdfMElyajBkekd6eExWR2x1aVdSNFdkMk5fekZSOWtpc1NDMWR3VG5uUjJ4SnVjSEJ5c21oWXNWWEh6YnFtM0d6X2Y3RldDemYwemZEZVEyUk80alA4VU1JT3B4cDRWcFREUkhXNzhNdm4yMVZhbmdjQUo0eDBBOUtYam9oNWJnR2xNS1BJQldqMGFUMlVFbw?oc=5",
       "published": "2026-12-03T12:30:27+00:00",
       "urgent": false,
@@ -1565,7 +1602,7 @@
       "summary": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers HGV Ireland",
       "country": "Írország",
       "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW1xR0NhTno4a2hvWjB0bmJNdE1nLTk4Y0xZMVpoa05JNDZoNzlZZHNZMDNCNkNnS3BXUkFKMno5MmFkejdxRnctd1B0YWxDcVloeXRuYUNoSjBCZ2RCb3hTSGRWVDBSMzk5Ui1Hc19fLUlfa0tiRjNLTUxXOXR2cXkwZHUwXzg2TXk2bG95QVRRSFF4OUlQYll3TVU2dUNQUE5BSg?oc=5",
       "published": "2026-11-27T09:24:40+00:00",
       "urgent": false,
@@ -1660,9 +1697,9 @@
     },
     {
       "id": "2ab675acf73ce95c47e32b66",
-      "title": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - БНР Новини",
-      "summary": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings БНР Новини",
-      "country": "Szerbia",
+      "title": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - Radio Bulgaria in English - БНР Новини",
+      "summary": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - Radio Bulgaria in English БНР Новини",
+      "country": "Bulgária",
       "category": "Határ",
       "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZHNpTnF2a1dBQmZJYlVtdm1mVms0NlI1TW00SllmS0tKY1A2eGZpampxclBWV1NzdGtHVmdtNFpfdmZiMDVRXzNJNGZ4cnVfekVoXzNST0RtSEdFMXlDWEtCd0dYNWo4ZGJGX2xpSS1GeUxwXzluSTFVcGxQWEt1SlNfd21yTEJXMURZclhJQTdiQUZaWnZuRnhtOGJiV0VNQ1lF?oc=5",
@@ -1822,9 +1859,9 @@
       "id": "9f652cf9cb7269c701d31000",
       "title": "Spirii to Manage H.Essers Electric Truck Charging - Wisevoter",
       "summary": "Spirii to Manage H.Essers Electric Truck Charging Wisevoter",
-      "country": "Dánia",
+      "country": "Belgium",
       "category": "Egyéb",
-      "source": "Google News RSS – Dánia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV2hBZmktdklpejV4UEFHTkVUaC1Ic0RtcHZuVldrcTh2U0tFQklkT1BjWnJJcFhWQmdmZFgxc25wQU9xR2tXemE3Q3RYX3g1LTNhMEFFd0dZX3FkLUlVR0x4MmtUSFBxV1lTa1RZLVUzYjJnenBzSk5RUWxVUEJRQmMtWDF2NmxzRENyRQ?oc=5",
       "published": "2026-11-26T08:00:00+00:00",
       "urgent": false,
@@ -2084,18 +2121,6 @@
       "summary_hu": "Kína és Európa: Mi fogja előmozdítani a zöld átállást? IRU | Nemzetközi Közúti Szállítmányozási Egyesület"
     },
     {
-      "id": "49ed8882cfd758a6a014fd36",
-      "title": "Stena Line raises Irish Sea freight surcharges from 1 December - HGV Ireland",
-      "summary": "Stena Line raises Irish Sea freight surcharges from 1 December HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNmE0MmhEdGtKT0RWQW5wYXdvbE80NjMybEhZUC01cXVXdEdQQUJiX2VoNHRSVXhQaWJacmVtMW5SLTNJMXZHZHM2d2EwWEMzWGtLa1RuWUVSQWJEb3FaZVJsYS1NdkE2RS1NaTh2OWRSdWxVOHB0aTNLSnQybFpocWhlbU1GZ0M4N3VGVUZybzZ3UENq?oc=5",
-      "published": "2026-11-25T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A Stena Line december 1-jétől emeli az Ír-tengeren történő árufuvarozás pótdíjait – HGV Ireland"
-    },
-    {
       "id": "0f476677e4ae2950c0cabfdd",
       "title": "Egypt: At least 31 people died after fuel truck overturns on Giza highway near Cairo - DW.com",
       "summary": "Egypt: At least 31 people died after fuel truck overturns on Giza highway near Cairo DW.com",
@@ -2107,6 +2132,18 @@
       "urgent": false,
       "title_hu": "Egyiptom: Legalább 31 ember vesztette életét, miután egy üzemanyagszállító teherautó felborult a Kairó közelében található gízai autópályán – DW.com",
       "summary_hu": "Egyiptom: Legalább 31 ember vesztette életét, miután egy üzemanyagszállító teherautó felborult a Kairó közelében található gízai autópályán DW.com"
+    },
+    {
+      "id": "49ed8882cfd758a6a014fd36",
+      "title": "Stena Line raises Irish Sea freight surcharges from 1 December - HGV Ireland",
+      "summary": "Stena Line raises Irish Sea freight surcharges from 1 December HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNmE0MmhEdGtKT0RWQW5wYXdvbE80NjMybEhZUC01cXVXdEdQQUJiX2VoNHRSVXhQaWJacmVtMW5SLTNJMXZHZHM2d2EwWEMzWGtLa1RuWUVSQWJEb3FaZVJsYS1NdkE2RS1NaTh2OWRSdWxVOHB0aTNLSnQybFpocWhlbU1GZ0M4N3VGVUZybzZ3UENq?oc=5",
+      "published": "2026-11-25T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "A Stena Line december 1-jétől emeli az Ír-tengeren történő árufuvarozás pótdíjait – HGV Ireland"
     },
     {
       "id": "56c596d187859fa2967f8e36",
@@ -3683,49 +3720,13 @@
       "urgent": false,
       "title_hu": "Friss információk az Essexben található főút lezárásáról, mivel a járművezetőknek 40 perces kerülővel kell számolniuk – Witham and Braintree Times",
       "summary_hu": "Friss információk az Essexben található főút lezárásáról, mivel a sofőröknek 40 perces kerülővel kell számolniuk – Witham and Braintree Times"
-    },
-    {
-      "id": "39c663fef255c1613fc52acf",
-      "title": "Update on major Essex road closure as drivers face 40-minute diversion - Maldon & Burnham Standard",
-      "summary": "Update on major Essex road closure as drivers face 40-minute diversion Maldon & Burnham Standard",
-      "country": "Ciprus",
-      "category": "Útlezárás",
-      "source": "Google News RSS – Ciprus fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaElZblppN19Nb3duNFAtZEkzOVVueFpFem0xSGwxUFl6OVZqc21BNWZaUVQ4VFd6UXdsODZUX3hUNTRSWHQ1MDFGWmtlYnpONG9sTnEyRWNsUENiUmt4MVZhTWQ1UTRsYnk2MGExZXFjWDA1d2JQdFNHbWFuazk1SHJpM0ZNcFQ3a1FyRDZWN2p3aDNUV2lDMWd5UF9hVllWNHc?oc=5",
-      "published": "2026-11-15T17:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Friss információk az Essexben található főút lezárásáról, mivel a sofőröknek 40 perces kerülővel kell számolniuk – Maldon & Burnham Standard",
-      "summary_hu": "Friss információk az Essexben található főút lezárásáról, mivel a járművezetőknek 40 perces kerülővel kell számolniuk Maldon & Burnham Standard"
-    },
-    {
-      "id": "bb717c95806bf1462fd224c7",
-      "title": "Update on major Essex road closure as drivers face 40-minute diversion - Thurrock Gazette",
-      "summary": "Update on major Essex road closure as drivers face 40-minute diversion Thurrock Gazette",
-      "country": "Ciprus",
-      "category": "Útlezárás",
-      "source": "Google News RSS – Ciprus fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRE92NE1kSG4xX3l1ZFZIV0ZIejRZUVJreWZGZk9nU0lpUjdDOGFOSVprbVNDZUkxN1NiS1oyUXBEMGdrR3RKN0syY3V0NW81RHQ5bXByNlpZZG9QWThKZ2x4eFRDYUxlUE11NFRjWS10amdvYzJGZlAxMGV0TUd5bnJnNE1HV05tem1xR2tNNXVLYUdWTXc?oc=5",
-      "published": "2026-11-15T17:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Friss információk az Essexben található főút lezárásáról, mivel a járművezetőknek 40 perces kerülővel kell számolniuk – Thurrock Gazette"
-    },
-    {
-      "id": "57c9a8b4619136c0e1427edb",
-      "title": "Fujitsu Completes Hydrogen Truck Digital Twin Simulation in Belgium - News and Statistics - IndexBox",
-      "summary": "Fujitsu Completes Hydrogen Truck Digital Twin Simulation in Belgium - News and Statistics IndexBox",
-      "country": "Belgium",
-      "category": "Egyéb",
-      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYWdqU0MweWZfdXM0WnV3bnNNbkVKbjk3NWpqTXNTX01iMnNLcHhGUkFraGpMRUVJWW9IQm4yOWc2MDh0WVJmaDJ1UkZ1STlVYTRHd2FiM2hZMmlmeWhWN2dqWHhkWFlUTEhLVjJxZGtlRC1tb1BwZmtCOWRKa2xsX1dxZDNSdjN2STFPUjF2UlN6elZjaUJXZVhELUU3d3pkTFdEbDVmbXdOSVl6S0hmS0E0SVJxd3JSQVc4cElhMkZES2s?oc=5",
-      "published": "2026-11-15T14:21:13+00:00",
-      "urgent": false,
-      "title_hu": "A Fujitsu befejezte a hidrogénüzemű teherautó digitális ikerszimulációját Belgiumban – Hírek és statisztikák – IndexBox",
-      "summary_hu": "A Fujitsu befejezte a hidrogénüzemű teherautó digitális ikerszimulációját Belgiumban – Hírek és statisztikák IndexBox"
     }
   ],
-  "updated_at": "2026-12-08T09:35:01.257222+00:00",
-  "sources_ok": 34,
+  "updated_at": "2026-12-08T11:20:25.562551+00:00",
+  "sources_ok": 33,
   "sources_total": 34,
-  "sources_failed": [],
+  "sources_failed": [
+    "Google News RSS – Írország fuvarozás"
+  ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
