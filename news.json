@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "56cc2aa38de8f892f2dfb6f2",
+      "title": "Eurowag opens first electric truck charging hub - Mobility Plaza",
+      "summary": "Eurowag opens first electric truck charging hub Mobility Plaza",
+      "country": "Németország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZHdNOHhDb3hsTzU5QTFYVEZ5bjlIdmNET3JJcUJPTUh1dFA4TEpQQ3p5YjlkdDVMRjZPYTV4RTVHRlZ6S3ZnNlM5bUxRd2xsYzN0TC16TnNRWVU5SzIwTTAtQUVHQ1MzR2MyY3VPdUhRaVNFQkkzMGRBN3liemRFRFBIVXRHZGJIUGc?oc=5",
+      "published": "2026-12-09T10:27:37+00:00",
+      "urgent": false,
+      "title_hu": "Az Eurowag megnyitja első elektromos teherautó-töltőállomását – Mobility Plaza"
+    },
+    {
       "id": "66dc942eb013500dfeeda249",
       "title": "An open mindset: CEVA Logistics’ decarbonisation playbook - IRU | World Road Transport Organisation",
       "summary": "An open mindset: CEVA Logistics’ decarbonisation playbook IRU | World Road Transport Organisation",
@@ -36,6 +48,18 @@
       "published": "2026-12-09T06:24:45+00:00",
       "urgent": false,
       "title_hu": "Segíthetnek a korábbi nehéz tehergépjármű-vezetők Írország munkaerő-felvételi válságának megoldásában? – HGV Ireland"
+    },
+    {
+      "id": "b4f89d76d279c4761191a444",
+      "title": "How electric-trucking-as-a-service is gaining ground - Fleet Europe",
+      "summary": "How electric-trucking-as-a-service is gaining ground Fleet Europe",
+      "country": "Spanyolország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUkY5TUpvbXkzbTdpLWJNNFliYlo0dkNXOUpYU3FWVU9ta1MyeWVLeWtUcnAtN0N0Wkhhb3FvM0JBUHBfTlA2Z2F4QjIwZDVyR0hJT3JGYWxyM29wUUxGTUgtU1FxTmxHNzAtQkxWa2tUY00zNFlSeHRiWk9UaU0yLU15ZW5fZElGN3RSUndabVVjUWFGNEhzcFFWMUw1N0M4R1FsWFdRNA?oc=5",
+      "published": "2026-12-08T19:48:58+00:00",
+      "urgent": false,
+      "title_hu": "Hogyan terjed a szolgáltatásként kínált elektromos teherautó-szállítás – Fleet Europe"
     },
     {
       "id": "56290a27376590f319b24673",
@@ -391,6 +415,18 @@
       "published": "2026-12-06T13:28:00+00:00",
       "urgent": false,
       "title_hu": "Főutat zártak le, miután egy teherautó hatalmas gyümölcskenyér-káoszt hagyott maga után az autósoknak – Bristol Live"
+    },
+    {
+      "id": "5d9be664ad362fa837d96ba4",
+      "title": "Mince pie mayhem as lorry spills festive treats across major road - Irish Mirror",
+      "summary": "Mince pie mayhem as lorry spills festive treats across major road Irish Mirror",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbjhCVDZkNTdOdGxyeGpvemhSRF9MMlZ4NGJ0SjU3WGloMUQ2VmhnS2pWaWdLd2QwemVTNTRFR25ycXhyRnRpeXhnbEhRMWdiMmlVMTFOd1ZHcXJMblp6R2JQV3BhNEdDeDMtZVc3cjh1THlwYXY0dGFmOTEtaVd1UGpwR2x0VlBQ0gGOAUFVX3lxTE1FYmJtT3czVnhBRlVvUng1ZDNfWF8wMHd0eWRKWHJrOW5CRUVlNHdDalZ6djZYYnBvWE9qcjc2cjE1MDlOSlo2WFJRV3dDaE5uRDVMZGZkU3VPeFRLaUhJU2ZwMFBfdWY3TFloSkpEM0xLdjhfMV9TV0F3eFFPLTZUWlRKc3MzeGVyT00wbmc?oc=5",
+      "published": "2026-12-06T12:56:17+00:00",
+      "urgent": false,
+      "title_hu": "Gyümölcstortás káosz: egy teherautó szétborította az ünnepi finomságokat egy főúton – Irish Mirror"
     },
     {
       "id": "c6fdecec46aafc03dfba0ecb",
@@ -1174,9 +1210,9 @@
       "id": "b57a579c4a37132b82fd0e58",
       "title": "Out of order? How to sequence decarbonisation in road transport - IRU | World Road Transport Organisation",
       "summary": "Out of order? How to sequence decarbonisation in road transport IRU | World Road Transport Organisation",
-      "country": "Románia",
+      "country": "Egyesült Királyság",
       "category": "Egyéb",
-      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTTRvR2otZ0tzdGZrQ29tYWxBVHlIZGZLaEh3UXNPVW9CNFJQWkx0Zk1FdE5QYTRtUlV2NnVMLXZJa0V4Rm4xSFlBNkFnS25TR21BaldPYTFPdWdWQU9WekVIaXQzazFCUThadXpEcExVeDNkOTJOMzNCcjdLTldYNnlPUDljRHV3cGVxUmpOUFQybFh1dVRhWlg0c0F2dw?oc=5",
       "published": "2026-12-01T10:13:18+00:00",
       "urgent": false,
@@ -3681,52 +3717,11 @@
       "published": "2026-11-17T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Miért maradnak magasak a gázolajárak a nyersolajárak csökkenése ellenére? – HGV Ireland"
-    },
-    {
-      "id": "b6e3701677ab7130b6c25477",
-      "title": "Truck Swerves to Avoid Cyclist Near Zhabinka: Two People Killed - REFORM.news",
-      "summary": "Truck Swerves to Avoid Cyclist Near Zhabinka: Two People Killed REFORM.news",
-      "country": "Fehéroroszország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNOWk2Vk5HbE1iTTduZ0ZkdUVidVhhekpiQTJJYThCOVlMQl9IdHRiSVRPLWNUQUhlSVdoVDZ1WVdxQmx4cHpnYjRTcDlNYnNyNWdKTzZ2OERXRnFZb1ZXbDlJOGFham9zdEVjVHRvWTB6LTd1WEE3cFE1VjRYeEtBaEUzaE40dmZuZ1lySjZqTdIBlAFBVV95cUxNTEt5T1NsTXh0ZjhLWDUzN2pLbGk4bVZrZklBMHRsVHBFX2RDU3dWV1JqZDMxaVhocGhRMXVzc0RtbWJHc1JyQVZ0dThkZTlWRExVWkZwOVV1aG11eWFwQTlJeWhwR3dOMVR4NjFnYU9sV1g0NU1oS1M1VWF0TFRMUEN3LTVHMXJBR2k0bjljclB3Q0hH?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Egy teherautó kitért egy kerékpáros elől Zsabinka közelében: két ember meghalt – REFORM.news"
-    },
-    {
-      "id": "b792105c37ab62ee6601605f",
-      "title": "Border guards seize 81 kg of cocaine from truck carrying romaine lettuce at B.C. crossing - CTV News",
-      "summary": "Border guards seize 81 kg of cocaine from truck carrying romaine lettuce at B.C. crossing CTV News",
-      "country": "Fehéroroszország",
-      "category": "Határ",
-      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOV1NwZzZJNWZmSjBEcTA0MTNxeUhqV3B5WTlxZ1pyZ0F2akh0S3VabHlKY19KUUEtNDdoMmJxcnlQbjVIamZ1ZjhGd3JaVVlUOVdKOHp6SF8zb01JaGtPa2Z0U3lDUFhRVFJxNDN2d2IwMm1oODJPTUlKU05XanBJSlhWOTVYNUgwM08yZndDZm00STZLNVE5Z2VxZEJXNlFUT0xuVHdSbWFydTRtNnFsclNZOWpwRGI3aFM0UW81MkswTjIzcjFDTw?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A határőrök 81 kg kokaint foglaltak le egy római salátát szállító teherautóból a Brit-Kolumbia határán – CTV News",
-      "summary_hu": "A határőrök 81 kg kokaint foglaltak le egy római salátát szállító teherautóból a Brit-Kolumbia határán – CTV News"
-    },
-    {
-      "id": "4ba31b503a4b48afa09cdec5",
-      "title": "Italy considers new truck traffic bans near Bologna - trafficban.com",
-      "summary": "Italy considers new truck traffic bans near Bologna trafficban.com",
-      "country": "Olaszország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9jYnVHbW9WTTlXMVVEX3ZkR3ludU1yOXFSVlJGcVU4NFBRZWx4MFJLV0p2Ui1DeS02ZE9NcTNONHVaUnFSM0s5OVBQN2Npdw?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Olaszország új tehergépjármű-forgalmi korlátozásokat mérlegel Bologna közelében – trafficban.com"
     }
   ],
-  "updated_at": "2026-12-09T08:19:17.182179+00:00",
-  "sources_ok": 31,
+  "updated_at": "2026-12-09T11:05:05.244395+00:00",
+  "sources_ok": 34,
   "sources_total": 34,
-  "sources_failed": [
-    "Google News RSS – Luxemburg fuvarozás",
-    "Google News RSS – Portugália fuvarozás",
-    "Google News RSS – Egyesült Királyság fuvarozás"
-  ],
+  "sources_failed": [],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
