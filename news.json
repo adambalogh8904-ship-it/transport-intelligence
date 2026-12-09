@@ -1792,6 +1792,18 @@
       "title_hu": "A szeptemberi és októberi RTSS-kifizetések várhatóan karácsony előtt érkeznek meg – HGV Írország"
     },
     {
+      "id": "3b6b2c29df0404f5ed4525ae",
+      "title": "Industry leaders scale full value chain for hydrogen mobility across Europe - Daimler Truck",
+      "summary": "Industry leaders scale full value chain for hydrogen mobility across Europe Daimler Truck",
+      "country": "Németország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd3FlRVFnaGR5Z3NRWlFzbVJmc2ZmcGNwWWdnd3pxYTUzazRXczdXanB0ZmhLZXg2LWV2a2MyRkdiMElaYXVBZEFObDVLZVdXSWliSklZOWZaUG55NHBjQ3kzZEpFSWhxeGRSQ0JBQmdPbllyTnVDWVh3Ym5GWUVkR291SXpONWV0YVI2QmVHWnhmX1pkb3g3ZWx0UEMzTGhaNFZDcnhHNmNXSlMwRmRNVktQRUEyUUNNQTFOWU82bHg3eGw0VFUyaDE0TG43LUNYTlhWTQ?oc=5",
+      "published": "2026-11-27T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Az iparág vezetői Európa-szerte kiterjesztik a hidrogénmobilitás teljes értékláncát – Daimler Truck"
+    },
+    {
       "id": "344ef18cc7e50c24f729537d",
       "title": "Hwy. 401 ramp to Hwy. 410 reopens following all-day closure due to truck rollover - CTV News",
       "summary": "Hwy. 401 ramp to Hwy. 410 reopens following all-day closure due to truck rollover CTV News",
@@ -1803,18 +1815,6 @@
       "urgent": false,
       "title_hu": "A 401-es autópálya felhajtója a 410-es autópályára újra megnyílik, miután egy teherautó felborulása miatt egész nap zárva volt – CTV News",
       "summary_hu": "A 401-es autópálya felhajtója a 410-es autópályára újra megnyílik az egész napos lezárást követően, amelyet egy felborult teherautó okozott CTV News"
-    },
-    {
-      "id": "3b6b2c29df0404f5ed4525ae",
-      "title": "Industry leaders scale full value chain for hydrogen mobility across Europe - Daimler Truck",
-      "summary": "Industry leaders scale full value chain for hydrogen mobility across Europe Daimler Truck",
-      "country": "Németország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOd3FlRVFnaGR5Z3NRWlFzbVJmc2ZmcGNwWWdnd3pxYTUzazRXczdXanB0ZmhLZXg2LWV2a2MyRkdiMElaYXVBZEFObDVLZVdXSWliSklZOWZaUG55NHBjQ3kzZEpFSWhxeGRSQ0JBQmdPbllyTnVDWVh3Ym5GWUVkR291SXpONWV0YVI2QmVHWnhmX1pkb3g3ZWx0UEMzTGhaNFZDcnhHNmNXSlMwRmRNVktQRUEyUUNNQTFOWU82bHg3eGw0VFUyaDE0TG43LUNYTlhWTQ?oc=5",
-      "published": "2026-11-27T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Az iparág vezetői Európa-szerte kiterjesztik a hidrogénmobilitás teljes értékláncát – Daimler Truck"
     },
     {
       "id": "a98c9a290d731ad7c1d3ecfa",
@@ -3721,7 +3721,7 @@
       "title_hu": "Az Európai Bizottság jóváhagyta a 38 millió eurós szlovén állami támogatást a közúti közlekedés számára – SeeNews"
     }
   ],
-  "updated_at": "2026-12-08T23:24:11.716611+00:00",
+  "updated_at": "2026-12-09T01:44:27.915500+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
