@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "id": "a7f93e84df6306e3aad9ecdb",
+      "title": "Sweden may tighten penalties for cabotage violations and transport clients’ liability - trafficban.com",
+      "summary": "Sweden may tighten penalties for cabotage violations and transport clients’ liability trafficban.com",
+      "country": "Svédország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE03cEEwUE5vY1dneU96aWxOY2V4RXcyUFZNbl9wWTAtcWg5Qnpka3dSUWZOdmdVOGduMmNZZnItR1VVS2w4d0tyZU1IQjhMbjVsbGc?oc=5",
+      "published": "2026-12-09T17:21:50+00:00",
+      "urgent": false,
+      "title_hu": "Svédország szigoríthatja a kabotázsszabályok megsértése miatti büntetéseket és a fuvarozási ügyfelek felelősségét – trafficban.com",
+      "summary_hu": "Svédország szigoríthatja a kabotázsszabályok megsértése esetén alkalmazandó szankciókat és a fuvarozási ügyfelek felelősségét trafficban.com"
+    },
+    {
       "id": "f73bfc3e8347ac5a11b03a29",
       "title": "Lithuania intercepts truck carrying 120 migrants as secondary migration surges - IntelliNews",
       "summary": "Lithuania intercepts truck carrying 120 migrants as secondary migration surges IntelliNews",
@@ -34,7 +47,7 @@
       "category": "Egyéb",
       "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdl9GYUxpOG5kZS1kNFI4WVlHT0NuYnZ4QlNKU254MnpROC1oc0pxVU1tWHk2ZHYtTWdLSU9JdlJCcnJkY0NOQmJrM2lUVFA3WFFtUUNZdDBpX1dxamt6OU80clY5Y0lTNVFfRVQ4eXhpOHRkX090NldyQWZGQjFXeHBqTk45WlBSZ2h1NkxhNWtqaHVrQVNvdWxPYnZwc3dHbjN0Nkd4Um1KWTF6eTN0YlpLb3JjaDNJTm9aWVl0UHFlZkRGTkZxOQ?oc=5",
-      "published": "2026-12-09T13:31:15+00:00",
+      "published": "2026-12-09T13:34:21+00:00",
       "urgent": false,
       "title_hu": "Lettországból 120 migránst szállító teherautót állítottak meg Litvániában / Cikk – Lett Közmédia",
       "summary_hu": "Lettországból 120 migránst szállító teherautót állítottak meg Litvániában / Cikk a lett közszolgálati médiában"
@@ -3705,21 +3718,9 @@
       "urgent": false,
       "title_hu": "Moldova Nemzeti Közúti Közlekedési Ügynöksége figyelmezteti a fuvarozókat Észtország december 1-jétől bezár három határátkelőhelyet Oroszországgal – Moldpres",
       "summary_hu": "Moldova Nemzeti Közúti Közlekedési Ügynöksége figyelmezteti a fuvarozókat Észtország december 1-jétől bezár három határátkelőhelyet Oroszországgal Moldpres"
-    },
-    {
-      "id": "650fd7b94bd5cfdaf0e72c06",
-      "title": "Sasol expands 10ppm diesel availability in Western Cape - Freight News",
-      "summary": "Sasol expands 10ppm diesel availability in Western Cape Freight News",
-      "country": "Lengyelország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcGl4NXd5WHJrR1VGb2RyWDh4WUxlbFdRd1MzbHNRcmx2RXZkRkVVQWRfQkt4YjB3Ylo1MmVXMXBlVFg3THllV3FfbkYxVENsaGIyMkRaeUwxaVZwTHZ4WllnT09xWkJDM0FVRERXZG91d21IWEktTGd3V2xNdEV5c3Z2ZzA4T1llRWlraUUwQlFMOVk?oc=5",
-      "published": "2026-11-17T12:58:00+00:00",
-      "urgent": false,
-      "title_hu": "A Sasol bővíti a 10 ppm-es dízel elérhetőségét a Nyugat-Fokföldön – Szállítási hírek"
     }
   ],
-  "updated_at": "2026-12-09T16:59:19.585238+00:00",
+  "updated_at": "2026-12-09T18:33:23.529800+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
