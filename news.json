@@ -1,6 +1,43 @@
 {
   "items": [
     {
+      "id": "0664ca8086bcbd5a4a34638d",
+      "title": "Lithuanian authorities stop 120 migrants packed into truck from Latvia - LRT",
+      "summary": "Lithuanian authorities stop 120 migrants packed into truck from Latvia LRT",
+      "country": "EU",
+      "category": "Egyéb",
+      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTFVvZ1NqUmx0bS13WFZXejVub3Q3UUpuLWlzb0FYd1N3ZmN5X1RWemZUdFA5RG15TzRSZUs1V2tEY1VxQjVjaUp2OE5raDBBUkNwMXZ3M3lEb1ZmNW82M0p5WmI4STVnZjJBR1lRZFpKUG5iLWxsby1wanJJdm1IbTdFR1VNNWRaRml2eURyUFYzWmx6SDdxQ2RJQ2NPcUVjRGVuUHBhTzZPdHpkXzkwVk1zUUh6WnYxalk4?oc=5",
+      "published": "2026-12-09T12:34:00+00:00",
+      "urgent": false,
+      "title_hu": "A litván hatóságok megállítottak egy teherautót, amelyben 120 migránst zsúfoltak össze Lettországból – LRT"
+    },
+    {
+      "id": "8f05883ce35b460a046c7875",
+      "title": "Lithuanian police intercept lorry carrying 120 migrants from Latvia - Baltic News Network",
+      "summary": "Lithuanian police intercept lorry carrying 120 migrants from Latvia Baltic News Network",
+      "country": "EU",
+      "category": "Egyéb",
+      "source": "Google News RSS – Lettország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbGFzRnhGMmQ4aVViMTdSZTFGUVdNR2xOdG5JMnNzanFJRl92UzJsRnlvUTZmUnQyWFc0bTNpaUMyWXFXUjNkTE9pVVhQUHpHM0dUMUVVT29TTlRiSmU5bHBudW9kUHN0eEJ0X3ZyeFVoZ1hmczhjWFZISDFVWlJqNVhCS3VyZ2lQQTctRWpOX3ZuVFh1TE84UUhHOThlQmo3ZmhQcQ?oc=5",
+      "published": "2026-12-09T12:25:26+00:00",
+      "urgent": false,
+      "title_hu": "A litván rendőrség feltartóztatott egy 120 migránst szállító teherautót Lettországból – Baltic News Network"
+    },
+    {
+      "id": "de6ed3721642fa879313fd40",
+      "title": "Liquid Manure Tanker Truck Market To 2035: Regulation and Biogas Demand Support Forward Growth - News and Statistics - IndexBox",
+      "summary": "Liquid Manure Tanker Truck Market To 2035: Regulation and Biogas Demand Support Forward Growth - News and Statistics IndexBox",
+      "country": "Egyesült Királyság",
+      "category": "Jogszabály",
+      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNT21abHpWVkJkZjdmZUZnUVp6WWdjVDA2a1JLYzk4eUJhV0Z3dXhDem9NTGZTV1lueEVPZWxDUm44eXBDUTZTVklqSHd4NzlEMFV0NU5FNjg1NGFmc0R4SVQ0Q2RqajAzUDVpd1JHeUZILUxCY0xuOHp2eHFuZUR0WEppbkxPWDdtbmpFemp1SXFya1NwNXpBMlpzTERqWThZOTBtb0RsOTkzQWdFLXc5RGhNQTFxVGF4M04wVk40R0t1MVN4SXlySFBVOE1DNGtWcVBiWWhtSTZhQnNT?oc=5",
+      "published": "2026-12-09T10:51:15+00:00",
+      "urgent": false,
+      "title_hu": "A hígtrágyaszállító tartálykocsik piaca 2035-ig: A szabályozás és a biogáz iránti kereslet támogatja a jövőbeli növekedést – Hírek és statisztikák – IndexBox",
+      "summary_hu": "A hígtrágyaszállító tartálykocsik piaca 2035-ig: A szabályozás és a biogáz iránti kereslet támogatja a jövőbeli növekedést – Hírek és statisztikák – IndexBox"
+    },
+    {
       "id": "56cc2aa38de8f892f2dfb6f2",
       "title": "Eurowag opens first electric truck charging hub - Mobility Plaza",
       "summary": "Eurowag opens first electric truck charging hub Mobility Plaza",
@@ -11,6 +48,30 @@
       "published": "2026-12-09T10:27:37+00:00",
       "urgent": false,
       "title_hu": "Az Eurowag megnyitja első elektromos teherautó-töltőállomását – Mobility Plaza"
+    },
+    {
+      "id": "3e6913f6b539602e4227b962",
+      "title": "Azerbaijan Approves Road Transport Agreement with China - Operativ Media",
+      "summary": "Azerbaijan Approves Road Transport Agreement with China Operativ Media",
+      "country": "Albánia",
+      "category": "Egyéb",
+      "source": "Google News RSS – Albánia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdDhmMUc4N296amhHRlBBT2MwTk5TdVNQWU1sTnB6RjFpNEloMWcxTjVWd3ZZdHR0eHpXQUF3OHpHWWtCUjhnd1ZScHVPTnR4MDZ4WTE5UzFIcFpXMVZzMGM5M0lYaGI5OUVTUWw2ZDdZMnpsSGVPblh3eExhSG5abWNoS3p1LWdoc0ZzNnhucmhsd0VOdnhsQ082Yw?oc=5",
+      "published": "2026-12-09T08:29:00+00:00",
+      "urgent": false,
+      "title_hu": "Azerbajdzsán jóváhagyta a Kínával kötött közúti közlekedési megállapodást – Operativ Media"
+    },
+    {
+      "id": "60b8ef795e330463de576cb0",
+      "title": "CV Workshops focus on diagnostics as deadline looms - HGV Ireland",
+      "summary": "CV Workshops focus on diagnostics as deadline looms HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeWVvOS1iU3RrM1RmT0J5Z01LZ2JDaUFKbXFEc1hHQ0J3SnJPSXhLbzFpZXBwZlZ0NDY1dXgxXzNNenpEUHpPWFpWV0cwMDZGdHZBSEpTYjZDSFZYZGlBSTdKUVcwbzF3M0dVYkFqUVV2eVVQTTNVR1l3VTVmYUZLTXZHdjQzUQ?oc=5",
+      "published": "2026-12-09T08:14:56+00:00",
+      "urgent": false,
+      "title_hu": "A haszongépjármű-műhelyek a diagnosztikára összpontosítanak, ahogy közeleg a határidő – Írország, nehéz tehergépjárművek"
     },
     {
       "id": "66dc942eb013500dfeeda249",
@@ -24,18 +85,6 @@
       "urgent": false,
       "title_hu": "Nyitott gondolkodásmód: a CEVA Logistics dekarbonizációs kézikönyve – IRU | Nemzetközi Közúti Szállítmányozási Szövetség",
       "summary_hu": "Nyitott gondolkodásmód: A CEVA Logistics dekarbonizációs kézikönyve IRU | Nemzetközi Közúti Szállítmányozási Szövetség"
-    },
-    {
-      "id": "60b8ef795e330463de576cb0",
-      "title": "CV Workshops focus on diagnostics as deadline looms - HGV Ireland",
-      "summary": "CV Workshops focus on diagnostics as deadline looms HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPeWVvOS1iU3RrM1RmT0J5Z01LZ2JDaUFKbXFEc1hHQ0J3SnJPSXhLbzFpZXBwZlZ0NDY1dXgxXzNNenpEUHpPWFpWV0cwMDZGdHZBSEpTYjZDSFZYZGlBSTdKUVcwbzF3M0dVYkFqUVV2eVVQTTNVR1l3VTVmYUZLTXZHdjQzUQ?oc=5",
-      "published": "2026-12-09T07:34:57+00:00",
-      "urgent": false,
-      "title_hu": "A haszongépjármű-műhelyek a diagnosztikára összpontosítanak, ahogy közeleg a határidő – Írország, nehéz tehergépjárművek"
     },
     {
       "id": "d75c165d4fdc80fe6f764ca2",
@@ -172,25 +221,25 @@
       "title_hu": "A gépjárművezetői szakmai alkalmassági bizonyítvány reformja felkerül a Bizottság politikai napirendjére – HGV Ireland"
     },
     {
-      "id": "8403367d92135b53f8df4a03",
+      "id": "f95247f79305402d6153aa94",
       "title": "Europe road freight market hits 448.9 billion euro - Trans.INFO",
       "summary": "Europe road freight market hits 448.9 billion euro Trans.INFO",
       "country": "Spanyolország",
       "category": "Egyéb",
       "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4ySDlJaEtGY3dvXzdpWXY0bUZhM3d4ZDl0SlRCUElSREJKUkIzSzFkcGNCUU9mYUZyVGVyN0lSSG5SMEhyMzBCbGhRMzgzckVzR2JBZ3RzYXg0a3ZyMzlnVXROWGNlN29DY1pHSmcxM1AtYUhQYlRONg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSbGpnRkxNVi14LUdiNHJ2TjMxVVIxYklCbEdhYldFTlc3d3hYMEtiT3BFQ1JCWjRrVFpfWVNUblp4RThFX3pUZkpwV0xacTFZd2RDTE5sSFJ3YUxBQk1YSk5NMExjczFwYmdmUkhzSXEwLXdHaDhKSkttR2E?oc=5",
       "published": "2026-12-08T10:09:33+00:00",
       "urgent": false,
       "title_hu": "Az európai közúti árufuvarozási piac elérte a 448,9 milliárd eurót – Trans.INFO"
     },
     {
-      "id": "f95247f79305402d6153aa94",
+      "id": "8403367d92135b53f8df4a03",
       "title": "Europe road freight market hits 448.9 billion euro - Trans.INFO",
       "summary": "Europe road freight market hits 448.9 billion euro Trans.INFO",
-      "country": "Olaszország",
+      "country": "Franciaország",
       "category": "Egyéb",
-      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSbGpnRkxNVi14LUdiNHJ2TjMxVVIxYklCbEdhYldFTlc3d3hYMEtiT3BFQ1JCWjRrVFpfWVNUblp4RThFX3pUZkpwV0xacTFZd2RDTE5sSFJ3YUxBQk1YSk5NMExjczFwYmdmUkhzSXEwLXdHaDhKSkttR2E?oc=5",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4ySDlJaEtGY3dvXzdpWXY0bUZhM3d4ZDl0SlRCUElSREJKUkIzSzFkcGNCUU9mYUZyVGVyN0lSSG5SMEhyMzBCbGhRMzgzckVzR2JBZ3RzYXg0a3ZyMzlnVXROWGNlN29DY1pHSmcxM1AtYUhQYlRONg?oc=5",
       "published": "2026-12-08T10:09:33+00:00",
       "urgent": false,
       "title_hu": "Az európai közúti árufuvarozási piac elérte a 448,9 milliárd eurót – Trans.INFO"
@@ -3668,58 +3717,9 @@
       "urgent": false,
       "title_hu": "Az éjszakai tehergépkocsiforgalomra vonatkozó tilalmak Ausztriában és az A12-es autópályán eltérő időszakokra vonatkoznak, és eltérő kivételek érvényesek rájuk – trafficban.com",
       "summary_hu": "Az éjszakai tehergépkocsiforgalmi korlátozások Ausztriában és az A12-es autópályán eltérő időpontokban vannak érvényben, és eltérő mentességek vonatkoznak rájuk trafficban.com"
-    },
-    {
-      "id": "95c8fac9dedc8d18f6a904db",
-      "title": "Road freight transported to and from Cyprus rises 17.7% in the second quarter - Cyprus Business News",
-      "summary": "Road freight transported to and from Cyprus rises 17.7% in the second quarter Cyprus Business News",
-      "country": "Ciprus",
-      "category": "Egyéb",
-      "source": "Google News RSS – Ciprus fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQnMzWS15c2tYcmc3dG02QnFQMjRZcTVOMHNOZmE2LURWX0xhWUlxNTNBS25xZW16Q2Q0UkU0bVZnQlVlSnh5RldsakNvX2xpbVNIelNnZnFOOWNjWEJZNEtaQjE0RUQ2TEQwVmljcXlkMzk2cTkzNGtQbWxxTXo4ZkxaVGk5WWlvUlRuTjVucW8wUEdDM2ZTMlJOZ05SLTZOS3dmN1V3X1FGV0kwT00ycFVQZ2k?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A Ciprusra irányuló és onnan induló közúti áruforgalom 17,7%-kal nőtt a második negyedévben – CBN.com.cy",
-      "summary_hu": "17,7%-kal nőtt a Ciprusra irányuló és onnan induló közúti árufuvarozás a második negyedévben Cyprus Business News"
-    },
-    {
-      "id": "e007152d7ae4f020c0bad6ae",
-      "title": "IRHA issues winter driving advice to haulage operators - HGV Ireland",
-      "summary": "IRHA issues winter driving advice to haulage operators HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdHRrWFdnb2ZqUmhBSG41TnRVSTdyRkhhVF9UbUxZdHhQQVlUUFZLaDhoTUV4cUVTN21EVHlRSjR1bVZjR3JaV2ZWU29GN2FLVVJiQ3hoRnl6ZjdMMVluZXE0dUYyWm5GNkdjeEJyOFZqZXhzSGFkRTFTSENrUm54c0p2Nl9BX1VqX1E?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Az IRHA téli vezetési tanácsokat ad a fuvarozóknak – HGV Ireland"
-    },
-    {
-      "id": "b4a8aa70598dd994216068ae",
-      "title": "EU truck-weight talks postponed as payload issues remain unresolved - HGV Ireland",
-      "summary": "EU truck-weight talks postponed as payload issues remain unresolved HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNY3Y4LUxUZE16bDBZWWlKOV9YN1BZbTdhNmEyRDF5R0hRU3BCb2NzNVlaaWxpRFIxOUdxVlVUbk4zZzZRazRDYjdkSUdDc01aYzVqb1lISDJOMDE2c3VIOFZwLURsZzdpVjRmVExaYUU3dThfX2dvUWI4OU9WelJYYTM0OGRUNGpmN3dvbUhNaG50NUhwZHZUQ1kxZw?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Elhalasztották az EU teherautó-tömegről szóló tárgyalásait, mivel a hasznos teherrel kapcsolatos kérdések továbbra sem rendeződtek – HGV Ireland"
-    },
-    {
-      "id": "3e95e5059e53ed5fae2f2da9",
-      "title": "Why diesel prices remain high despite falling crude prices - HGV Ireland",
-      "summary": "Why diesel prices remain high despite falling crude prices HGV Ireland",
-      "country": "Írország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRFFPV0Z1RFdEcHdWaHFTaDctYzQ2X2pjUGVoMjg1YVd1R1F2UTJGTkdMVnRQejlSdmFFX3o4VnpqcTRrSHpfQVNwa2xBOE94SnpuTzBjNWVuQTFXOWVBaVkxYTg0bVhnbzVZcnBKblcteGg2ZVRVMzlZcU9wVFR3cEllTVFyVElJYUtsVUpmbw?oc=5",
-      "published": "2026-11-17T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Miért maradnak magasak a gázolajárak a nyersolajárak csökkenése ellenére? – HGV Ireland"
     }
   ],
-  "updated_at": "2026-12-09T11:05:05.244395+00:00",
+  "updated_at": "2026-12-09T12:53:02.313381+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
