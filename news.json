@@ -127,18 +127,6 @@
       "title_hu": "Az Eurowag megnyitja első elektromos teherautó-töltőállomását – Mobility Plaza"
     },
     {
-      "id": "2928c6dfb87487053526d700",
-      "title": "Lithuania Detains Truck Carrying 120 Migrants - REFORM.news",
-      "summary": "Lithuania Detains Truck Carrying 120 Migrants REFORM.news",
-      "country": "Litvánia",
-      "category": "Egyéb",
-      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hMHhiLThLMVUxcGhIc0IyX0hoRXlGb296YnBfQ2NIeFctVVhIMldOYjlNc3gyZG5OMk02Y1FqR0JlUWFrOG96WjNzYlE3bVZ6S0ZfMzhpVEo5TW5yZHhid3djcXBGVTJOUS1wcmRPYldtR3hPcUZSMtIBfkFVX3lxTE00ejFHS05qd0dSb3NEZ20zX2J4RHJ0WU9ZYVZ2OGJiTHozMkNSNDgyRmNNVG1jRDdlNFp4Z3F4emtBLTJVcWlWaktEWDlLem1fX2o5Rzg4d3hsOEpwQ1k0WHhHbU04eDNZQnBhcWs0WHkwRUlqUVljQlMzai00Zw?oc=5",
-      "published": "2026-12-09T13:04:32+00:00",
-      "urgent": false,
-      "title_hu": "Litvánia feltartóztatott egy 120 migránst szállító teherautót – REFORM.news"
-    },
-    {
       "id": "a4d9e3ad235d64b6b54797a1",
       "title": "Kazakhstan, Belgium agree to increase road transport permit quota 2.5-fold - Trend News Agency",
       "summary": "Kazakhstan, Belgium agree to increase road transport permit quota 2.5-fold Trend News Agency",
@@ -174,6 +162,18 @@
       "published": "2026-12-09T12:25:26+00:00",
       "urgent": false,
       "title_hu": "A litván rendőrség feltartóztatott egy 120 migránst szállító teherautót Lettországból – Baltic News Network"
+    },
+    {
+      "id": "2928c6dfb87487053526d700",
+      "title": "Lithuania Detains Truck Carrying 120 Migrants - REFORM.news",
+      "summary": "Lithuania Detains Truck Carrying 120 Migrants REFORM.news",
+      "country": "Litvánia",
+      "category": "Egyéb",
+      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hMHhiLThLMVUxcGhIc0IyX0hoRXlGb296YnBfQ2NIeFctVVhIMldOYjlNc3gyZG5OMk02Y1FqR0JlUWFrOG96WjNzYlE3bVZ6S0ZfMzhpVEo5TW5yZHhid3djcXBGVTJOUS1wcmRPYldtR3hPcUZSMtIBfkFVX3lxTE00ejFHS05qd0dSb3NEZ20zX2J4RHJ0WU9ZYVZ2OGJiTHozMkNSNDgyRmNNVG1jRDdlNFp4Z3F4emtBLTJVcWlWaktEWDlLem1fX2o5Rzg4d3hsOEpwQ1k0WHhHbU04eDNZQnBhcWs0WHkwRUlqUVljQlMzai00Zw?oc=5",
+      "published": "2026-12-09T11:30:39+00:00",
+      "urgent": false,
+      "title_hu": "Litvánia feltartóztatott egy 120 migránst szállító teherautót – REFORM.news"
     },
     {
       "id": "de6ed3721642fa879313fd40",
@@ -2118,9 +2118,9 @@
       "id": "344ef18cc7e50c24f729537d",
       "title": "Hwy. 401 ramp to Hwy. 410 reopens following all-day closure due to truck rollover - CTV News",
       "summary": "Hwy. 401 ramp to Hwy. 410 reopens following all-day closure due to truck rollover CTV News",
-      "country": "Spanyolország",
+      "country": "Lengyelország",
       "category": "Útlezárás",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOYXRPUUxTeF8zakRmX0UwM1VaUVU4UG9teFVOamRvRmRGRkxtQzhxSm1LUERZX2NTdVBpWW9qT1FpQk9mSFRiWjlNNjY1b2dJS0I3WVlOeUh2cmZiazl4UDh4cUVmQThQN29MMTQtNmMwalFtVlB1V0hTUE9JcGJDVFc4ajZOMVVwbGF1WGItalZERGRwdzJaV2Y3aGcza2ZMTFRGcEoxNGx0aWl3VmU3YnJUTVBQeXhhMGhGZTI4Q0NFTzVLbDFGWVQtSzdHSzJENFp2TE5fcUVZNzVDcmdlWm44OFN2Zw?oc=5",
       "published": "2026-11-27T08:00:00+00:00",
       "urgent": false,
@@ -3721,7 +3721,7 @@
       "title_hu": "A Sallaum bővíti a szárazföldi járműtárolási és vámkezelési kapacitását – Szállítmányozási hírek"
     }
   ],
-  "updated_at": "2026-12-09T22:30:10.930075+00:00",
+  "updated_at": "2026-12-10T00:27:10.838996+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
