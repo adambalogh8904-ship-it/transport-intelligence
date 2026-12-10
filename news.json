@@ -81,7 +81,7 @@
       "summary": "Lithuania intercepts truck carrying 120 migrants from Latvia further into Europe Yahoo News UK",
       "country": "EU",
       "category": "Egyéb",
-      "source": "Google News RSS – Litvánia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Lettország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWDN0Rkg4Y2NuQkVELTN2ZTN2VjNSZXFEUXhlb3JWZHFWSVhGdkdsZmEwcTdvVDREUUZCNkZVcG9zRGdsQ01jOXI3WkN3eGM3Z1gtVkl4QVBSR2t3TFctclJiNXJ2bWRVZ0FuTzhkUUc5S2VJOWNZQXM2TlE1LWxTdTh6XzU4eDg?oc=5",
       "published": "2026-12-09T18:44:21+00:00",
       "urgent": false,
@@ -301,6 +301,18 @@
       "title_hu": "Hogyan terjed a szolgáltatásként kínált elektromos teherautó-szállítás – Fleet Europe"
     },
     {
+      "id": "7b9d7aca2876ba6640b00c53",
+      "title": "Driver dead after wrong-way collision with transport truck on Hwy. 401 - CTV News",
+      "summary": "Driver dead after wrong-way collision with transport truck on Hwy. 401 CTV News",
+      "country": "Románia",
+      "category": "Egyéb",
+      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObEs0M3FfSG80dXVaQ1IwOXJMUGpkdENIUG9DblhpTGNRYmlxcXNEd01xUEk5ZmhNeERZY0ZidnJhTlJvR2dLYm5OaE5ReUNXeGtFNGFNWi1hd1FYOVlVQ0FYQnlldTgxdlFMTnhkM0NVSGdnMWJKcmRoMk0zN3RUcXpXMzdINndmektIeTNTaGJINlRtdEdvRFdIZTY2ek94TDRPQTJ2OERsbzNvSDNUOFFNMFUweFltdU9CQjJkS2trZ2lwQ1NxSGtwNnl3QQ?oc=5",
+      "published": "2026-12-08T19:23:32+00:00",
+      "urgent": false,
+      "title_hu": "Meghalt egy sofőr, miután rossz irányban haladva összeütközött egy teherautóval a 401-es autópályán – CTV News"
+    },
+    {
       "id": "56290a27376590f319b24673",
       "title": "Trucking leaders save 11.8 hours weekly with AI, Motive survey finds - FreightWaves",
       "summary": "Trucking leaders save 11.8 hours weekly with AI, Motive survey finds FreightWaves",
@@ -373,18 +385,6 @@
       "urgent": false,
       "title_hu": "Az Egyiptomi Közúti Fuvarozási Szövetség három hónapos türelmi időt kér a teherautókra vonatkozó raksúlykorlátozások tekintetében – Város és közlekedés – Egyiptom – Ahram Online",
       "summary_hu": "Az Egyiptomi Közúti Fuvarozási Szövetség 3 hónapos türelmi időt kér a teherautókra vonatkozó terhelési korlátok tekintetében – Város és közlekedés – Egypt Ahram Online"
-    },
-    {
-      "id": "7b9d7aca2876ba6640b00c53",
-      "title": "Driver dead after wrong-way collision with transport truck on Hwy. 401 - CTV News",
-      "summary": "Driver dead after wrong-way collision with transport truck on Hwy. 401 CTV News",
-      "country": "Spanyolország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObEs0M3FfSG80dXVaQ1IwOXJMUGpkdENIUG9DblhpTGNRYmlxcXNEd01xUEk5ZmhNeERZY0ZidnJhTlJvR2dLYm5OaE5ReUNXeGtFNGFNWi1hd1FYOVlVQ0FYQnlldTgxdlFMTnhkM0NVSGdnMWJKcmRoMk0zN3RUcXpXMzdINndmektIeTNTaGJINlRtdEdvRFdIZTY2ek94TDRPQTJ2OERsbzNvSDNUOFFNMFUweFltdU9CQjJkS2trZ2lwQ1NxSGtwNnl3QQ?oc=5",
-      "published": "2026-12-08T11:22:38+00:00",
-      "urgent": false,
-      "title_hu": "Meghalt egy sofőr, miután rossz irányban haladva összeütközött egy teherautóval a 401-es autópályán – CTV News"
     },
     {
       "id": "3b181969c96d165a2aca8663",
@@ -1000,18 +1000,6 @@
       "title_hu": "A franciaországi autósok bírósági eljárást indítanak az autópályadíjak 2,5%-os emelése ellen – connexionfrance"
     },
     {
-      "id": "e4724dbc3a3db248a492885c",
-      "title": "EU weighs changes to training for lorry and bus drivers - HGV Ireland",
-      "summary": "EU weighs changes to training for lorry and bus drivers HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2Z2MFphUEVPdWFBbjZDc0VjQ1loY085UVJuLVhfajYwd3JRVFppUE96MTlwbkx2TzA3cmtXZ3gwZDY0X0xGV3pKU2JCUGtmeFg5dTZBR2xQam9ZaTRFdnhaaGlBSjFINUFielcwc3R2NWpaSy1xdTVQd2ptazRuT3BhUTRhYmRoakM4?oc=5",
-      "published": "2026-12-04T06:28:20+00:00",
-      "urgent": false,
-      "title_hu": "Az EU mérlegeli a tehergépkocsi- és buszvezetők képzésének módosítását – HGV Ireland"
-    },
-    {
       "id": "a0e258154a2d91c78f1a85e7",
       "title": "Brittany Ferries freight volumes rise 71% on Rosslare–Cherbourg route - HGV Ireland",
       "summary": "Brittany Ferries freight volumes rise 71% on Rosslare–Cherbourg route HGV Ireland",
@@ -1022,6 +1010,18 @@
       "published": "2026-12-04T06:28:20+00:00",
       "urgent": false,
       "title_hu": "A Brittany Ferries teherszállítási forgalma 71%-kal nőtt a Rosslare–Cherbourg útvonalon – HGV Ireland"
+    },
+    {
+      "id": "e4724dbc3a3db248a492885c",
+      "title": "EU weighs changes to training for lorry and bus drivers - HGV Ireland",
+      "summary": "EU weighs changes to training for lorry and bus drivers HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV2Z2MFphUEVPdWFBbjZDc0VjQ1loY085UVJuLVhfajYwd3JRVFppUE96MTlwbkx2TzA3cmtXZ3gwZDY0X0xGV3pKU2JCUGtmeFg5dTZBR2xQam9ZaTRFdnhaaGlBSjFINUFielcwc3R2NWpaSy1xdTVQd2ptazRuT3BhUTRhYmRoakM4?oc=5",
+      "published": "2026-12-04T06:28:20+00:00",
+      "urgent": false,
+      "title_hu": "Az EU mérlegeli a tehergépkocsi- és buszvezetők képzésének módosítását – HGV Ireland"
     },
     {
       "id": "b84b9e7b6b4a52e70a71cf21",
@@ -2104,6 +2104,18 @@
       "title_hu": "A Solin–Klis út lezárása: éjszakai munkálatok és kerülőút – KarloBag.eu"
     },
     {
+      "id": "0dbc0c232150c3d7dddd9550",
+      "title": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers - HGV Ireland",
+      "summary": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW1xR0NhTno4a2hvWjB0bmJNdE1nLTk4Y0xZMVpoa05JNDZoNzlZZHNZMDNCNkNnS3BXUkFKMno5MmFkejdxRnctd1B0YWxDcVloeXRuYUNoSjBCZ2RCb3hTSGRWVDBSMzk5Ui1Hc19fLUlfa0tiRjNLTUxXOXR2cXkwZHUwXzg2TXk2bG95QVRRSFF4OUlQYll3TVU2dUNQUE5BSg?oc=5",
+      "published": "2026-11-27T09:24:40+00:00",
+      "urgent": false,
+      "title_hu": "Az Hibernia Line megszünteti a Cork–Boulogne kompjáratot, ami súlyos csapás a munsteri fuvarozóknak – HGV Ireland"
+    },
+    {
       "id": "95fc378f29b3759eaf3c1e12",
       "title": "CLdN joins Stena in raising Irish Sea freight surcharges from 1 December - HGV Ireland",
       "summary": "CLdN joins Stena in raising Irish Sea freight surcharges from 1 December HGV Ireland",
@@ -2126,18 +2138,6 @@
       "published": "2026-11-27T09:24:40+00:00",
       "urgent": false,
       "title_hu": "A szeptemberi és októberi RTSS-kifizetések várhatóan karácsony előtt érkeznek meg – HGV Írország"
-    },
-    {
-      "id": "0dbc0c232150c3d7dddd9550",
-      "title": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers - HGV Ireland",
-      "summary": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW1xR0NhTno4a2hvWjB0bmJNdE1nLTk4Y0xZMVpoa05JNDZoNzlZZHNZMDNCNkNnS3BXUkFKMno5MmFkejdxRnctd1B0YWxDcVloeXRuYUNoSjBCZ2RCb3hTSGRWVDBSMzk5Ui1Hc19fLUlfa0tiRjNLTUxXOXR2cXkwZHUwXzg2TXk2bG95QVRRSFF4OUlQYll3TVU2dUNQUE5BSg?oc=5",
-      "published": "2026-11-27T09:24:40+00:00",
-      "urgent": false,
-      "title_hu": "Az Hibernia Line megszünteti a Cork–Boulogne kompjáratot, ami súlyos csapás a munsteri fuvarozóknak – HGV Ireland"
     },
     {
       "id": "344ef18cc7e50c24f729537d",
@@ -3722,11 +3722,12 @@
       "title_hu": "GasNet: A csehországi teherszállítás nem működhet LNG és bio-LNG nélkül – oEnergetice.cz"
     }
   ],
-  "updated_at": "2026-12-10T03:08:00.070325+00:00",
-  "sources_ok": 33,
+  "updated_at": "2026-12-10T05:07:30.048077+00:00",
+  "sources_ok": 32,
   "sources_total": 34,
   "sources_failed": [
-    "Google News RSS – Franciaország fuvarozás"
+    "Google News RSS – Görögország fuvarozás",
+    "Google News RSS – Litvánia fuvarozás"
   ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
