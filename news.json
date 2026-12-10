@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "id": "9e1e16b5470762e01655a9cb",
+      "title": "Atlas Arteria (ASX:ALX): ASX 200 Toll Road Group Works to Close a Performance Gap - Kalkine Media",
+      "summary": "Atlas Arteria (ASX:ALX): ASX 200 Toll Road Group Works to Close a Performance Gap Kalkine Media",
+      "country": "Franciaország",
+      "category": "Útdíj",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYmZ1bjE1MGhYNWZscFdWam01eUFaX3dQamZoQWdKY0o2ejlhWUx4aWRmRU9VeDZsb0dEWHJXRG9yOGl3eUxLbjlKN0tyS1hVeUlDY3Mxbks2Q3ZYekRLVDFtclRSS0ZBZWxZRTFtNlFsV0FpcWlwTWVpOTM5clN2VGg2bjdQYVgzSU4wTlBMSDJJWnhJQTBwMHFxQWc2Wi1xV1pWUGkyMjRqa3A4Ynp4OW1vTmNMdWJGTEJ4TFdWTmU3UmZiSDM1M0NXdWhOT0xDRjlzMUdkd1JFbDQ?oc=5",
+      "published": "2026-12-10T06:11:00+00:00",
+      "urgent": false,
+      "title_hu": "Atlas Arteria (ASX:ALX): Az ASX 200-as útdíjasközúti csoport a teljesítménybeli hiányosságok megszüntetésén dolgozik – Kalkine Media",
+      "summary_hu": "Atlas Arteria (ASX:ALX): Az ASX 200-as útdíjasközúthálózat-csoport a teljesítménybeli hiányosságok megszüntetésén dolgozik Kalkine Media"
+    },
+    {
       "id": "510e169a585ca9256788fa90",
       "title": "The Battery Technology Unlocking an Era of Electric Trucking - Bloomberg.com",
       "summary": "The Battery Technology Unlocking an Era of Electric Trucking Bloomberg.com",
@@ -24,19 +37,6 @@
       "urgent": false,
       "title_hu": "A Sadler Road lezárása december 14-én kezdődik, mivel folytatódik a felújítási projekt – NewsBreak: Helyi hírek és értesítések",
       "summary_hu": "December 14-én kezdődik a Sadler Road lezárása, mivel folytatódik a felújítási projekt NewsBreak: Helyi hírek és értesítések"
-    },
-    {
-      "id": "f73bfc3e8347ac5a11b03a29",
-      "title": "Lithuania intercepts truck carrying 120 migrants as secondary migration surges - IntelliNews",
-      "summary": "Lithuania intercepts truck carrying 120 migrants as secondary migration surges IntelliNews",
-      "country": "Litvánia",
-      "category": "Egyéb",
-      "source": "Google News RSS – Litvánia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS0JuVDloQjFSMTNkeEpPNm9TQmF4RVRoZ3NFcWhBNG1qOXBHME51X0EyOVhEZmgyem54eDF5cTlwMi1HYUp1QWlQVkw5ZnZaUHBiNU1wQ19HWWp0a2szajNDdGprNFdHZDVPOEdfMTFWaUQwdDQ5LUI0NFZBcXhNY21yRnoxTC0taVplcFpnYndsdDQ5VmUxX1NObW1oNDJ1WEUtMGVOdTdKaXM?oc=5",
-      "published": "2026-12-09T21:25:46+00:00",
-      "urgent": false,
-      "title_hu": "Litvánia feltartóztatott egy 120 migránst szállító teherautót, miközben a másodlagos migráció erőre kap – IntelliNews",
-      "summary_hu": "Litvánia feltartóztatott egy 120 migránst szállító teherautót, miközben a másodlagos migráció erőre kap IntelliNews"
     },
     {
       "id": "b2d497407e4cac343b8d85aa",
@@ -81,12 +81,24 @@
       "summary": "Lithuania intercepts truck carrying 120 migrants from Latvia further into Europe Yahoo News UK",
       "country": "EU",
       "category": "Egyéb",
-      "source": "Google News RSS – Lettország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Litvánia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWDN0Rkg4Y2NuQkVELTN2ZTN2VjNSZXFEUXhlb3JWZHFWSVhGdkdsZmEwcTdvVDREUUZCNkZVcG9zRGdsQ01jOXI3WkN3eGM3Z1gtVkl4QVBSR2t3TFctclJiNXJ2bWRVZ0FuTzhkUUc5S2VJOWNZQXM2TlE1LWxTdTh6XzU4eDg?oc=5",
       "published": "2026-12-09T18:44:21+00:00",
       "urgent": false,
       "title_hu": "Litvánia feltartóztatott egy 120 migránst szállító teherautót, amely Lettországból tartott Európa belseje felé – Yahoo News UK",
       "summary_hu": "Litvánia feltartóztatott egy 120 migránst szállító teherautót, amely Lettországból tartott Európa belseje felé – Yahoo News UK"
+    },
+    {
+      "id": "16709a4933afff4a2db53dad",
+      "title": "Foreign freight carriers pay nearly 14bn tenge to use Kazakhstan’s toll roads - jiji press",
+      "summary": "Foreign freight carriers pay nearly 14bn tenge to use Kazakhstan’s toll roads jiji press",
+      "country": "Németország",
+      "category": "Útdíj",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vNi1IVm1HdWhPSkE3bW1IX1dRRHd1eEJVTDFKOE1VQjhaZktUSUxJOGxaU1FlZ0lvUm5hODJiS1dRWUxRWFoteWdrRmh3cWZ0Qjk1UjZMTWJhX0hrS3Y4ZkVhR0k0UkhRVFhYdmoxeHFSd0RzSkIxSXVNeVhKQQ?oc=5",
+      "published": "2026-12-09T18:34:41+00:00",
+      "urgent": false,
+      "title_hu": "A külföldi árufuvarozók közel 14 milliárd tengét fizetnek a kazahsztáni útdíjas utak használatáért – Jiji Press"
     },
     {
       "id": "40acaa6814de467a0a45aaf9",
@@ -112,6 +124,19 @@
       "urgent": false,
       "title_hu": "Svédország szigoríthatja a kabotázsszabályok megsértése miatti büntetéseket és a fuvarozási ügyfelek felelősségét – trafficban.com",
       "summary_hu": "Svédország szigoríthatja a kabotázsszabályok megsértése esetén alkalmazandó szankciókat és a fuvarozási ügyfelek felelősségét trafficban.com"
+    },
+    {
+      "id": "f73bfc3e8347ac5a11b03a29",
+      "title": "Lithuania intercepts truck carrying 120 migrants as secondary migration surges - IntelliNews",
+      "summary": "Lithuania intercepts truck carrying 120 migrants as secondary migration surges IntelliNews",
+      "country": "Litvánia",
+      "category": "Egyéb",
+      "source": "Google News RSS – Litvánia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS0JuVDloQjFSMTNkeEpPNm9TQmF4RVRoZ3NFcWhBNG1qOXBHME51X0EyOVhEZmgyem54eDF5cTlwMi1HYUp1QWlQVkw5ZnZaUHBiNU1wQ19HWWp0a2szajNDdGprNFdHZDVPOEdfMTFWaUQwdDQ5LUI0NFZBcXhNY21yRnoxTC0taVplcFpnYndsdDQ5VmUxX1NObW1oNDJ1WEUtMGVOdTdKaXM?oc=5",
+      "published": "2026-12-09T15:38:57+00:00",
+      "urgent": false,
+      "title_hu": "Litvánia feltartóztatott egy 120 migránst szállító teherautót, miközben a másodlagos migráció erőre kap – IntelliNews",
+      "summary_hu": "Litvánia feltartóztatott egy 120 migránst szállító teherautót, miközben a másodlagos migráció erőre kap IntelliNews"
     },
     {
       "id": "2e627bead0164e18e323517c",
@@ -2375,6 +2400,18 @@
       "title_hu": "Az Európai Közúti Biztonsági Charta kiemeli a tehergépjárművek biztonságosabbá tételének módjait – HGV Ireland"
     },
     {
+      "id": "0ad84baa688c32d18e8d4737",
+      "title": "Screwfix launches 30-minute Sprint delivery in Ireland with Gophr - HGV Ireland",
+      "summary": "Screwfix launches 30-minute Sprint delivery in Ireland with Gophr HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSEVoM01DdnRiN3VNR0pkU3FERm81M2IybG9QSkczcDE0X3BpOXBQWEEzdWlSR0pVZE91ZDV1NHVIeU5tOXpuMV9xajNJTk9helR2ZlRJWUlNOVRCNnVqTkpGTXZ6U1lrN0dnNW5YQ3EzNFllNm1xVkR0ZXhzam5tUHJrRF9uLWt6bUNWS3h0ZzMtajQxS1FVdQ?oc=5",
+      "published": "2026-11-26T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "A Screwfix elindítja a 30 perces Sprint kiszállítást Írországban a Gophrrel – HGV Ireland"
+    },
+    {
       "id": "9993a45311b319abd68a635a",
       "title": "One Million Rubles per Truck: Supply Costs to Occupied Crimea Quadruple Amid Ukrainian Drone Attacks - UNITED24 Media",
       "summary": "One Million Rubles per Truck: Supply Costs to Occupied Crimea Quadruple Amid Ukrainian Drone Attacks UNITED24 Media",
@@ -3683,51 +3720,11 @@
       "published": "2026-11-18T15:56:48+00:00",
       "urgent": false,
       "title_hu": "Moldova 500 teherfuvarozási engedélyt biztosít Grúziának 2027-re – logos-pres.md"
-    },
-    {
-      "id": "0d2251b3226718209d25ccc2",
-      "title": "Belgian vignette: Luxembourg rejects road charge as 'unacceptable' - RTL Today",
-      "summary": "Belgian vignette: Luxembourg rejects road charge as 'unacceptable' RTL Today",
-      "country": "EU",
-      "category": "Útdíj",
-      "source": "Google News RSS – Luxemburg fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZkhNQThMNFpxTy1oV01Nd0VTQVJ1VlNpc041djBLQkRpeUszLTZJSGVxeEtuT3ZjRXFVODVSWGJiWDBrcldMWE1GQXpWelJPaG5kLU5FaEpMWDhwZHRubWhrdmFDZlItX3Y1V0FWTGtQYnRId3ZqVDZTQ1ZiTzNMYXN1VldBcWkzQUJzTkMxZFFDV3g1RS1hYU53?oc=5",
-      "published": "2026-11-18T13:48:30+00:00",
-      "urgent": false,
-      "title_hu": "Belga matricarendszer: Luxemburg „elfogadhatatlannak” minősíti az úthasználati díjat – RTL Today"
-    },
-    {
-      "id": "361113905ed80ae32c29ae60",
-      "title": "What could France’s draft budget change for APRR toll road returns at Atlas Arteria (ASX:ALX)? - Kalkine",
-      "summary": "What could France’s draft budget change for APRR toll road returns at Atlas Arteria (ASX:ALX)? Kalkine",
-      "country": "Franciaország",
-      "category": "Útdíj",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNE8ybHNCMGdISmRfd0NGRU5SdXc5RHZKXzJsQU1Da3Q3VXlsUGh0czZKNEY2dEJfbWdaaHFXaTVTU3lDNmx4NHNwVDJuNkJZNDNNOGctd2JFNF9NNVg0QWNvWXBaMkxveU1qeGc4MDhFMWczVGNtZlhXZjNzQUNTTkx4SENhTkhXcDFubkgwM2RnbTQtZjlJUkIyZXJzM3VZcTZGU2dlWU5OVDF5UUxvMTNzdW1VMVB5MTYzNU1ZRnFJRjJJTHlyOA?oc=5",
-      "published": "2026-11-18T13:20:00+00:00",
-      "urgent": false,
-      "title_hu": "Hogyan változtathatja meg Franciaország költségvetési tervezete az APRR fizetős útjainak hozamát az Atlas Arteria (ASX:ALX) esetében? – Kalkine",
-      "summary_hu": "Hogyan változtathatja meg Franciaország költségvetési tervezete az APRR fizetős útjainak hozamát az Atlas Arteria (ASX:ALX) esetében? Kalkine"
-    },
-    {
-      "id": "babd59d3091e58845e1b1dc1",
-      "title": "GasNet: freight transport in Czechia cannot do without LNG and bioLNG - oEnergetice.cz",
-      "summary": "GasNet: freight transport in Czechia cannot do without LNG and bioLNG oEnergetice.cz",
-      "country": "Csehország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Csehország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxON0ZWeUVVclVkb2ZYSDBVdmh6ZFNTZUxoWmhSbm9VVVhJWjlwLTBtcG9uNF9kZXk1WmRHaXBSNDR6dzlZdUE4MnJCRS1IR3ZhOVRaSzNmRHAtbUFoYkc2OXlFSHBYZEZ4RC1ITU5MN3ZuV3lHT2VVSTlxX1JaOWppWWR3b3REcDRCXy1MOWw0LWJWNnhTTXBWTFdPMmtMQkxscnU3ZnRPcDNZZw?oc=5",
-      "published": "2026-11-18T12:31:00+00:00",
-      "urgent": false,
-      "title_hu": "GasNet: A csehországi teherszállítás nem működhet LNG és bio-LNG nélkül – oEnergetice.cz"
     }
   ],
-  "updated_at": "2026-12-10T05:07:30.048077+00:00",
-  "sources_ok": 32,
+  "updated_at": "2026-12-10T07:04:47.642084+00:00",
+  "sources_ok": 34,
   "sources_total": 34,
-  "sources_failed": [
-    "Google News RSS – Görögország fuvarozás",
-    "Google News RSS – Litvánia fuvarozás"
-  ],
+  "sources_failed": [],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
