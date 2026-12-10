@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "id": "510e169a585ca9256788fa90",
+      "title": "The Battery Technology Unlocking an Era of Electric Trucking - Bloomberg.com",
+      "summary": "The Battery Technology Unlocking an Era of Electric Trucking Bloomberg.com",
+      "country": "Németország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPU1Vra2xnZEtNTHF4b3BkeVlWel8tVGtrNVk3WFY3NGpneDh4eDJZd3FBelFIZ3ZLRGNqQU5QdnZ2bV8zYlRjVXpVX3VqSEZhZ2VMV3MyM2pwUmtWSHFUbmRhRTZlMEw2bzRXaDFZUEpkYW5KWWJLU05Ib2wxMFh0bldtaHEzM0lUUDNfSjJZUjEzSE03RWNaZC1CVzl2anNpVzh3VnlfbWR0eFlQbHJPODFJdmZ0OXZHdXdLd1drdm4?oc=5",
+      "published": "2026-12-09T23:00:28+00:00",
+      "urgent": false,
+      "title_hu": "Az akkumulátortechnológia megnyitja az elektromos teherautók korszakát – Bloomberg.com"
+    },
+    {
+      "id": "6d7a8c8bdd9c7e6221ffb5ca",
+      "title": "Sadler Road closure to begin Dec. 14 as improvement project continues - NewsBreak: Local News & Alerts",
+      "summary": "Sadler Road closure to begin Dec. 14 as improvement project continues NewsBreak: Local News & Alerts",
+      "country": "Írország",
+      "category": "Útlezárás",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU2N0QktldXhpbF9TQTRTMGgxZTRwYmszVU1acC1vcDN5RHpYYlJfQ1lFVm9yZlY1eWVEVFB0OXhPQW84YVRoZEdrR1pnWmZVcWpWRWhFOWprYjY2WmlUenNUSHEtU2hYZDUxQW4yUG9kb3FSZWJ4WjFfV2xXdnRQOXJLMzAxWVRTbGlUbFdpM09zWDFaanMwbG5xOWlhMWJQNzBYYTczMmthVHZHVWhuV1Vab25oZ1N6UEg4QXd6cEstSnVoZDgxRVFWZw?oc=5",
+      "published": "2026-12-09T21:26:35+00:00",
+      "urgent": false,
+      "title_hu": "A Sadler Road lezárása december 14-én kezdődik, mivel folytatódik a felújítási projekt – NewsBreak: Helyi hírek és értesítések",
+      "summary_hu": "December 14-én kezdődik a Sadler Road lezárása, mivel folytatódik a felújítási projekt NewsBreak: Helyi hírek és értesítések"
+    },
+    {
       "id": "f73bfc3e8347ac5a11b03a29",
       "title": "Lithuania intercepts truck carrying 120 migrants as secondary migration surges - IntelliNews",
       "summary": "Lithuania intercepts truck carrying 120 migrants as secondary migration surges IntelliNews",
@@ -14,19 +39,6 @@
       "summary_hu": "Litvánia feltartóztatott egy 120 migránst szállító teherautót, miközben a másodlagos migráció erőre kap IntelliNews"
     },
     {
-      "id": "6d7a8c8bdd9c7e6221ffb5ca",
-      "title": "Sadler Road closure to begin Dec. 14 as improvement project continues - NewsBreak: Local News & Alerts",
-      "summary": "Sadler Road closure to begin Dec. 14 as improvement project continues NewsBreak: Local News & Alerts",
-      "country": "Írország",
-      "category": "Útlezárás",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOU2N0QktldXhpbF9TQTRTMGgxZTRwYmszVU1acC1vcDN5RHpYYlJfQ1lFVm9yZlY1eWVEVFB0OXhPQW84YVRoZEdrR1pnWmZVcWpWRWhFOWprYjY2WmlUenNUSHEtU2hYZDUxQW4yUG9kb3FSZWJ4WjFfV2xXdnRQOXJLMzAxWVRTbGlUbFdpM09zWDFaanMwbG5xOWlhMWJQNzBYYTczMmthVHZHVWhuV1Vab25oZ1N6UEg4QXd6cEstSnVoZDgxRVFWZw?oc=5",
-      "published": "2026-12-09T20:56:56+00:00",
-      "urgent": false,
-      "title_hu": "A Sadler Road lezárása december 14-én kezdődik, mivel folytatódik a felújítási projekt – NewsBreak: Helyi hírek és értesítések",
-      "summary_hu": "December 14-én kezdődik a Sadler Road lezárása, mivel folytatódik a felújítási projekt NewsBreak: Helyi hírek és értesítések"
-    },
-    {
       "id": "b2d497407e4cac343b8d85aa",
       "title": "Stena confirms Christmas freight terminal closures on Irish Sea and North Sea routes - HGV Ireland",
       "summary": "Stena confirms Christmas freight terminal closures on Irish Sea and North Sea routes HGV Ireland",
@@ -34,7 +46,7 @@
       "category": "Egyéb",
       "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdDBteDZRUUx3WW8wZktlb1Jtb3RWNDdWTXU1SzZFdVlXT19KaTdCWjR0THlBM0VldjlDY1k3T2FxcjJ0VjM4X0R3OVFOaXNjZWd3dllfOEtvNXFEUFZGaGh4WUpHMWVSXzdoMUpYekZvUWN3VDB0YldPdUdsQ2M4MHRiWDRzU3ZlXy1KeTQ4Z3JmbTNMbDNPQUhkWmZ2NjdXeGQxblFLbkxyeWNNU0p2b2Vn?oc=5",
-      "published": "2026-12-09T20:15:37+00:00",
+      "published": "2026-12-09T20:15:10+00:00",
       "urgent": false,
       "title_hu": "A Stena megerősíti a teherterminálok karácsonyi lezárását az Ír-tengeri és az Északi-tengeri útvonalakon – HGV Ireland",
       "summary_hu": "A Stena megerősíti a karácsonyi teherszállítási terminálok bezárását az Ír-tengeri és az Északi-tengeri útvonalakon HGV Ireland"
@@ -47,7 +59,7 @@
       "category": "Egyéb",
       "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUjhZcHZrUVZ3c0VzUHFPQ080SXJ0SlpFZ2RTSE5RSlNubXZqY3FUeUowU0xFdFJqTmxvUGhpczMzMHJQWmI3eElOUW9McVo5ZDNfc245T2V3aTgwTTNaYzhnUTNJUnA5eUtmMXlrVko1bjhXdnRsb01fa0EzRDBVdmc0b0JubWlZUUFvUmlQcU9rSkZy?oc=5",
-      "published": "2026-12-09T20:10:26+00:00",
+      "published": "2026-12-09T20:10:09+00:00",
       "urgent": false,
       "title_hu": "50 millió euró összegű RTSS-kifizetések várhatók a december 14-én kezdődő héttől – Írország, nehéz tehergépjárművek"
     },
@@ -62,6 +74,19 @@
       "published": "2026-12-09T19:20:57+00:00",
       "urgent": false,
       "title_hu": "Litvánia őrizetbe vett 120 migránst, akiket egy Lettországból érkező teherautóban találtak – Mezha.net"
+    },
+    {
+      "id": "440e98f5a8c927db9c50f1e5",
+      "title": "Lithuania intercepts truck carrying 120 migrants from Latvia further into Europe - Yahoo News UK",
+      "summary": "Lithuania intercepts truck carrying 120 migrants from Latvia further into Europe Yahoo News UK",
+      "country": "EU",
+      "category": "Egyéb",
+      "source": "Google News RSS – Litvánia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWDN0Rkg4Y2NuQkVELTN2ZTN2VjNSZXFEUXhlb3JWZHFWSVhGdkdsZmEwcTdvVDREUUZCNkZVcG9zRGdsQ01jOXI3WkN3eGM3Z1gtVkl4QVBSR2t3TFctclJiNXJ2bWRVZ0FuTzhkUUc5S2VJOWNZQXM2TlE1LWxTdTh6XzU4eDg?oc=5",
+      "published": "2026-12-09T18:44:21+00:00",
+      "urgent": false,
+      "title_hu": "Litvánia feltartóztatott egy 120 migránst szállító teherautót, amely Lettországból tartott Európa belseje felé – Yahoo News UK",
+      "summary_hu": "Litvánia feltartóztatott egy 120 migránst szállító teherautót, amely Lettországból tartott Európa belseje felé – Yahoo News UK"
     },
     {
       "id": "40acaa6814de467a0a45aaf9",
@@ -975,18 +1000,6 @@
       "title_hu": "A franciaországi autósok bírósági eljárást indítanak az autópályadíjak 2,5%-os emelése ellen – connexionfrance"
     },
     {
-      "id": "a0e258154a2d91c78f1a85e7",
-      "title": "Brittany Ferries freight volumes rise 71% on Rosslare–Cherbourg route - HGV Ireland",
-      "summary": "Brittany Ferries freight volumes rise 71% on Rosslare–Cherbourg route HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTQxOTVjTlN6UFpNY3lDQ1FRN2VmRXowZVJFdUdQS1hCc0VYWlA5em1TTDd1T1UtejAzTl9hb3FFb1Q3LUVDbXVfVWRXV0JMcnBFSXVDRm1OUHp0YVZlRmZoeUY5NU5mUEpVc2ZfRURZMUVXRTIwUVJsRXV3RXVLU3VOUHhBLWt1UHF1cHlNU2tXNmQtMGhLU00zYUQ?oc=5",
-      "published": "2026-12-04T06:28:20+00:00",
-      "urgent": false,
-      "title_hu": "A Brittany Ferries teherszállítási forgalma 71%-kal nőtt a Rosslare–Cherbourg útvonalon – HGV Ireland"
-    },
-    {
       "id": "e4724dbc3a3db248a492885c",
       "title": "EU weighs changes to training for lorry and bus drivers - HGV Ireland",
       "summary": "EU weighs changes to training for lorry and bus drivers HGV Ireland",
@@ -997,6 +1010,18 @@
       "published": "2026-12-04T06:28:20+00:00",
       "urgent": false,
       "title_hu": "Az EU mérlegeli a tehergépkocsi- és buszvezetők képzésének módosítását – HGV Ireland"
+    },
+    {
+      "id": "a0e258154a2d91c78f1a85e7",
+      "title": "Brittany Ferries freight volumes rise 71% on Rosslare–Cherbourg route - HGV Ireland",
+      "summary": "Brittany Ferries freight volumes rise 71% on Rosslare–Cherbourg route HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTQxOTVjTlN6UFpNY3lDQ1FRN2VmRXowZVJFdUdQS1hCc0VYWlA5em1TTDd1T1UtejAzTl9hb3FFb1Q3LUVDbXVfVWRXV0JMcnBFSXVDRm1OUHp0YVZlRmZoeUY5NU5mUEpVc2ZfRURZMUVXRTIwUVJsRXV3RXVLU3VOUHhBLWt1UHF1cHlNU2tXNmQtMGhLU00zYUQ?oc=5",
+      "published": "2026-12-04T06:28:20+00:00",
+      "urgent": false,
+      "title_hu": "A Brittany Ferries teherszállítási forgalma 71%-kal nőtt a Rosslare–Cherbourg útvonalon – HGV Ireland"
     },
     {
       "id": "b84b9e7b6b4a52e70a71cf21",
@@ -2079,18 +2104,6 @@
       "title_hu": "A Solin–Klis út lezárása: éjszakai munkálatok és kerülőút – KarloBag.eu"
     },
     {
-      "id": "0dbc0c232150c3d7dddd9550",
-      "title": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers - HGV Ireland",
-      "summary": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW1xR0NhTno4a2hvWjB0bmJNdE1nLTk4Y0xZMVpoa05JNDZoNzlZZHNZMDNCNkNnS3BXUkFKMno5MmFkejdxRnctd1B0YWxDcVloeXRuYUNoSjBCZ2RCb3hTSGRWVDBSMzk5Ui1Hc19fLUlfa0tiRjNLTUxXOXR2cXkwZHUwXzg2TXk2bG95QVRRSFF4OUlQYll3TVU2dUNQUE5BSg?oc=5",
-      "published": "2026-11-27T09:24:40+00:00",
-      "urgent": false,
-      "title_hu": "Az Hibernia Line megszünteti a Cork–Boulogne kompjáratot, ami súlyos csapás a munsteri fuvarozóknak – HGV Ireland"
-    },
-    {
       "id": "95fc378f29b3759eaf3c1e12",
       "title": "CLdN joins Stena in raising Irish Sea freight surcharges from 1 December - HGV Ireland",
       "summary": "CLdN joins Stena in raising Irish Sea freight surcharges from 1 December HGV Ireland",
@@ -2113,6 +2126,18 @@
       "published": "2026-11-27T09:24:40+00:00",
       "urgent": false,
       "title_hu": "A szeptemberi és októberi RTSS-kifizetések várhatóan karácsony előtt érkeznek meg – HGV Írország"
+    },
+    {
+      "id": "0dbc0c232150c3d7dddd9550",
+      "title": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers - HGV Ireland",
+      "summary": "Hibernia Line ends Cork–Boulogne ferry service in blow to Munster hauliers HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcW1xR0NhTno4a2hvWjB0bmJNdE1nLTk4Y0xZMVpoa05JNDZoNzlZZHNZMDNCNkNnS3BXUkFKMno5MmFkejdxRnctd1B0YWxDcVloeXRuYUNoSjBCZ2RCb3hTSGRWVDBSMzk5Ui1Hc19fLUlfa0tiRjNLTUxXOXR2cXkwZHUwXzg2TXk2bG95QVRRSFF4OUlQYll3TVU2dUNQUE5BSg?oc=5",
+      "published": "2026-11-27T09:24:40+00:00",
+      "urgent": false,
+      "title_hu": "Az Hibernia Line megszünteti a Cork–Boulogne kompjáratot, ami súlyos csapás a munsteri fuvarozóknak – HGV Ireland"
     },
     {
       "id": "344ef18cc7e50c24f729537d",
@@ -2350,18 +2375,6 @@
       "title_hu": "Az Európai Közúti Biztonsági Charta kiemeli a tehergépjárművek biztonságosabbá tételének módjait – HGV Ireland"
     },
     {
-      "id": "9f652cf9cb7269c701d31000",
-      "title": "Spirii to Manage H.Essers Electric Truck Charging - Wisevoter",
-      "summary": "Spirii to Manage H.Essers Electric Truck Charging Wisevoter",
-      "country": "Belgium",
-      "category": "Egyéb",
-      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV2hBZmktdklpejV4UEFHTkVUaC1Ic0RtcHZuVldrcTh2U0tFQklkT1BjWnJJcFhWQmdmZFgxc25wQU9xR2tXemE3Q3RYX3g1LTNhMEFFd0dZX3FkLUlVR0x4MmtUSFBxV1lTa1RZLVUzYjJnenBzSk5RUWxVUEJRQmMtWDF2NmxzRENyRQ?oc=5",
-      "published": "2026-11-26T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A Spirii kezeli a H.Essers elektromos teherautóinak töltését – Wisevoter"
-    },
-    {
       "id": "9993a45311b319abd68a635a",
       "title": "One Million Rubles per Truck: Supply Costs to Occupied Crimea Quadruple Amid Ukrainian Drone Attacks - UNITED24 Media",
       "summary": "One Million Rubles per Truck: Supply Costs to Occupied Crimea Quadruple Amid Ukrainian Drone Attacks UNITED24 Media",
@@ -2373,6 +2386,18 @@
       "urgent": false,
       "title_hu": "Egymillió rubel teherautónként: a megszállt Krímbe irányuló szállítások költségei megnégyszereződtek az ukrán dróntámadások miatt – UNITED24 Media",
       "summary_hu": "Egy millió rubel teherautónként: A megszállt Krímbe irányuló szállítások költségei megnégyszereződtek az ukrán dróntámadások miatt UNITED24 Media"
+    },
+    {
+      "id": "9f652cf9cb7269c701d31000",
+      "title": "Spirii to Manage H.Essers Electric Truck Charging - Wisevoter",
+      "summary": "Spirii to Manage H.Essers Electric Truck Charging Wisevoter",
+      "country": "Belgium",
+      "category": "Egyéb",
+      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV2hBZmktdklpejV4UEFHTkVUaC1Ic0RtcHZuVldrcTh2U0tFQklkT1BjWnJJcFhWQmdmZFgxc25wQU9xR2tXemE3Q3RYX3g1LTNhMEFFd0dZX3FkLUlVR0x4MmtUSFBxV1lTa1RZLVUzYjJnenBzSk5RUWxVUEJRQmMtWDF2NmxzRENyRQ?oc=5",
+      "published": "2026-11-26T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "A Spirii kezeli a H.Essers elektromos teherautóinak töltését – Wisevoter"
     },
     {
       "id": "0b492f6e4d64628c9be39abb",
@@ -3695,35 +3720,13 @@
       "published": "2026-11-18T12:31:00+00:00",
       "urgent": false,
       "title_hu": "GasNet: A csehországi teherszállítás nem működhet LNG és bio-LNG nélkül – oEnergetice.cz"
-    },
-    {
-      "id": "0e1728b939fe0f1f4454b6af",
-      "title": "Atlas Arteria (ASX:ALX): Toll Road Concessions and 2026 Operating Priorities - Kalkine",
-      "summary": "Atlas Arteria (ASX:ALX): Toll Road Concessions and 2026 Operating Priorities Kalkine",
-      "country": "Egyesült Királyság",
-      "category": "Útdíj",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN0pjcG1Ua0ZhS1Vjb0hDXzFxcnVhQlJNaF84a0tyUUJqS2Q4SGxBSFl3N0xVb0VuMzM0bTVjVHpLbTFSWUF0NkpmTTVYUnJ1dUhIdDk0cGJxeF9yV25EZWRyWXVNVHlHc2RheVBhYlItMXp6VjZET3hCUlVMQWRqVzJlTGE1LTV6VDJlbEUxMzNXZURqeGZTUlZ3OU5FVXRxQTVELXlTU24taTV3SDlpZ0lB?oc=5",
-      "published": "2026-11-18T11:04:00+00:00",
-      "urgent": false,
-      "title_hu": "Atlas Arteria (ASX:ALX): Útdíjas útszakaszokra vonatkozó koncessziók és 2026-os működési prioritások – Kalkine"
-    },
-    {
-      "id": "17822065ad87cd1d95b4ffd0",
-      "title": "Sallaum adds inland vehicle storage and customs capacity - Freight News",
-      "summary": "Sallaum adds inland vehicle storage and customs capacity Freight News",
-      "country": "Belgium",
-      "category": "Határ",
-      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcnpuMXJ1bEJIdjloWks5dF9zT0hiRmQ4clJ1N1psTzlyc2lLX0tyVmxCbG5mMVU5N1I4ODk5cGpkMHNtYzMtalFFSjRNYVkxUmViZmZ0TzhaQjNnd2JZSlEtYUdBX1daSGZ1b3ZzYm9YN3dSdENFY1hXQTNfLXF1TnNLNDRsbmpBTlBSNHlyWUVYaTl2?oc=5",
-      "published": "2026-11-18T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A Sallaum bővíti a szárazföldi járműtárolási és vámkezelési kapacitását – Szállítmányozási hírek"
     }
   ],
-  "updated_at": "2026-12-10T00:27:10.838996+00:00",
-  "sources_ok": 34,
+  "updated_at": "2026-12-10T03:08:00.070325+00:00",
+  "sources_ok": 33,
   "sources_total": 34,
-  "sources_failed": [],
+  "sources_failed": [
+    "Google News RSS – Franciaország fuvarozás"
+  ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
