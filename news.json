@@ -1,6 +1,31 @@
 {
   "items": [
     {
+      "id": "cf9722fbf0cd1a13b33a1f39",
+      "title": "N-121-A Pamplona to France Road Closed at Almandoz Tunnel Cracks - deeparrival.com",
+      "summary": "N-121-A Pamplona to France Road Closed at Almandoz Tunnel Cracks deeparrival.com",
+      "country": "Franciaország",
+      "category": "Útlezárás",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQzF0dEpxOURnUmZ5ZkNmNTlLSlVDN1pVTk9PRkE3WHBleE1NWVhjMHpCenFHUjRDSDYtSmh4UmNDa1A5aFlLM1pQWTJvbG5yWHlIMkN6Ukg5cU5PMTI0WkxMSWZORkltVzdacEhDVmktbEozVlNHVnRFTGhXeTRSZmtTN0o0ajhGNXpuYTFlSTIyRVhLYWpXT2I2ZTY?oc=5",
+      "published": "2026-12-11T20:44:01+00:00",
+      "urgent": false,
+      "title_hu": "N-121-A Pamplona–Franciaország út lezárva az Almandoz-alagútnál Repedések – deeparrival.com"
+    },
+    {
+      "id": "1048b109df96e3970fa8d20c",
+      "title": "Sweden embedded coils under a 1.65-km stretch of public road; a 40-ton truck received up to 100 kW at spe - The Times of India",
+      "summary": "Sweden embedded coils under a 1.65-km stretch of public road; a 40-ton truck received up to 100 kW at spe The Times of India",
+      "country": "Svédország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNVnpMSkJoUURrem9hSzFoamh6UnRBblliZGtCN3I3TElWeDktRngtdVFJRG5SVnlrbC11VTNoY3hISVhhQ0x1OXkxVmRWMURBTDBuRlhxNG0zbWRaVzFVSi1sY1NMZ1Q4M1IwYTNDdGRMVEs0WlgzUzJnWlk4YzhkNVQ3cE8yemExZkZ6eTB6YXp4RW9ldFZ5dGV1MHBtYko2cWcwLUhDZTlVbHFfc2lsVzdqam1YRFp1aTg1R0ZYQnhTWnl1QTcyTmpZV0lKMUt0azJJeEs0LW9zWDVoZXM5N2tCQTBudDFqYVlESHVDNzlZeHREV3hQOXQwbF9wZXFkeTJVb0VsbWNoQ2I0N3BheERhMVBEb3I3RGs4aEVocGFhZDRscFdvS1YwS1V2Q1BWdUNSd21IU1XSAb4CQVVfeXFMTUxqSnVlRERtT1NOZExmSlJOSFJMSUFycG8zc0kyaTJTVTRTRVEwZ25WbjZZMUlhdGQ0Uk5IZzExTDQ0MFBwZWhBZmFhQWRIY0VYcHBsYUFnNFg2cGQ5anUtRUU3cU54ZDItdWZNN0hySFF2bHNHYndjY1VFcVlEUTBrN1VPdjFWLW5ncEdRamxhR29ib1hGZFNXUzl0XzBQN1JNeEhEN3k1OHZxaVdqRWJ0YjJQaWtnRkVBdUZ0U1JJTnNEWnVjMHNsWXNqejVVWEN3dENUVS1DeWNXa3VsNi00V0RLdzdiLWs0ODJueVBKdFpTbmVHTVlVNy1pYWlVSGlNR3ZoNWV1VmFEVG9aSUtxZUJ0b19HcnMzREtNb0RpMlE2clFwX1lKYkZYakEwYndxUkZFV2VMYlUtaGp3?oc=5",
+      "published": "2026-12-11T19:50:00+00:00",
+      "urgent": false,
+      "title_hu": "Svédország tekercseket épített be egy 1,65 km hosszú közútszakasz alá; egy 40 tonnás teherautó akár 100 kW-ot is kapott – The Times of India",
+      "summary_hu": "Svédország tekercseket épített be egy 1,65 km hosszú közútszakasz alá; egy 40 tonnás teherautó akár 100 kW-ot is kapott a The Times of India szerint."
+    },
+    {
       "id": "03a459b2ae3b6000671c777b",
       "title": "European road freight rates hit record highs as diesel costs rise 27% - FreshPlaza",
       "summary": "European road freight rates hit record highs as diesel costs rise 27% FreshPlaza",
@@ -65,9 +90,9 @@
       "id": "2b78a99bfb3c64ed0b0a3734",
       "title": "Hamburg port tests truck braking technology to generate electricity - Breakbulk.News",
       "summary": "Hamburg port tests truck braking technology to generate electricity Breakbulk.News",
-      "country": "Ausztria",
+      "country": "Németország",
       "category": "Egyéb",
-      "source": "Google News RSS – Ausztria fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc1dJaDVsblVUaDl3MUhvWjhlMDdlY2Jib2xaU1VBUUswdm1ZUEUtbXJXS2U1SXFXc3NrTU9ybnZqcGI2aFRhNjJmQ19QdWxHd21yQXM4S1gzRlVxUEVKVGpaVDY5Q1ZJemgzZTU2VXZ1NzhkOHNfNDhOZ3pGdXZWc1p6ZVQ5dEVpMjRRRGpjdzQ2NUx1N2c?oc=5",
       "published": "2026-12-11T09:16:58+00:00",
       "urgent": false,
@@ -3693,34 +3718,9 @@
       "published": "2026-11-19T16:22:59+00:00",
       "urgent": false,
       "title_hu": "Franciaország: A közúti szállítási árak a gázolaj árának emelkedése ellenére csökkentek – Upply"
-    },
-    {
-      "id": "bfc5cdc291bbae33fc0073b0",
-      "title": "Electric Truck Completes 2,800-Kilometer Spain-to-Sweden Run - Wisevoter",
-      "summary": "Electric Truck Completes 2,800-Kilometer Spain-to-Sweden Run Wisevoter",
-      "country": "EU",
-      "category": "Egyéb",
-      "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOVpoRXVRajc4V3dnY1l3U05CV3h5ME9VR05aUlcyV0FjZGNsSTVtUW1uZ3E0N2g2bmkyODdCMTJxellGZzJzWkdRM2hlOWhxMXNQcUNjVnM0ZzNFczVjM1VJUzg5ZktqdWhiMDJCaGZZM0lRVTdmTWEwY1VTYUQybFRhQ1NBZnhETks3bzJoUQ?oc=5",
-      "published": "2026-11-19T13:58:19+00:00",
-      "urgent": false,
-      "title_hu": "Egy elektromos teherautó megtett 2800 kilométert Spanyolországból Svédországba – Wisevoter"
-    },
-    {
-      "id": "2524dc7bf56daa20e6a0f8ac",
-      "title": "For the first time, a fully electric truck transports fruit and vegetables from Spain to Sweden - FloralDaily",
-      "summary": "For the first time, a fully electric truck transports fruit and vegetables from Spain to Sweden FloralDaily",
-      "country": "EU",
-      "category": "Egyéb",
-      "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNUm9CbDJ2dWs4N3k1TUVBUnBxcjNQbW4teUsxTk11OUNjd0Fqai1YREZTY1NKUGlVMkNtWVNqZlNFUndYd0MzdGZQb0ZOcjkwRWdDOVNGVFhIeldFVHVRYmtDcWlWTVA5Q3lJMHNpd2hzOE41aVRFb2pnckJnaFNySExRYjQ5NzRsbTVKempSVW9kalYtNlVVTXlGS04wOUJ4aXUwRmpnWVBuNlc0N0dHazdzMkFPWkF3eTlkT1UxTWh5UkpVSXdmNjNaSHRjbFVidXJjOVZR?oc=5",
-      "published": "2026-11-19T13:40:43+00:00",
-      "urgent": false,
-      "title_hu": "Első alkalommal szállít teljesen elektromos teherautó gyümölcsöt és zöldséget Spanyolországból Svédországba – FloralDaily",
-      "summary_hu": "Első alkalommal szállít teljesen elektromos teherautó gyümölcsöt és zöldséget Spanyolországból Svédországba FloralDaily"
     }
   ],
-  "updated_at": "2026-12-11T19:48:45.482283+00:00",
+  "updated_at": "2026-12-11T21:28:51.365855+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
