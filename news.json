@@ -1545,19 +1545,6 @@
       "title_hu": "Az ONLOGIST kiterjeszti a tehergépjármű-szállítást Spanyolországra – RUSSPAIN.com"
     },
     {
-      "id": "510be96b8691d2cb5a866f2a",
-      "title": "Türkiye, Bulgaria agree to open new freight border crossing to ease congestion - Anadolu Ajansı",
-      "summary": "Türkiye, Bulgaria agree to open new freight border crossing to ease congestion Anadolu Ajansı",
-      "country": "Bulgária",
-      "category": "Határ",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVXN0VWdfUFpVWFA4SWtEajE0dFhxRFZuT2ZLV09XMlhpanNycFYtREZQQ2NuUkt1U2czU0lTLWQ4TDZSSlRqaTVSUEJSeEdjM1c1S3I1cVkwdTNYelp3Y0dLeDQxOGJ6c0UyeWdVejhaRndFMHhfQzBudkhJYnV3Wmgzc1Q1X3lnb1hpelBBTVhLbkJyX0VnS2dYOTFkR2JlaTF2QW1RTnRYd0pXeHJVeGFXQ1dkT0k4X0E?oc=5",
-      "published": "2026-12-01T16:05:20+00:00",
-      "urgent": false,
-      "title_hu": "Törökország és Bulgária megállapodott egy új határátkelőhely megnyitásában a torlódások enyhítése érdekében – Anadolu Ajansı",
-      "summary_hu": "Törökország és Bulgária megállapodott egy új határátkelőhely megnyitásában a torlódások enyhítése érdekében Anadolu Ajansı"
-    },
-    {
       "id": "aa14db96c3dfd9a3851315d8",
       "title": "HGV drivers asked to share views on working conditions in five-language survey - HGV Ireland",
       "summary": "HGV drivers asked to share views on working conditions in five-language survey HGV Ireland",
@@ -1611,14 +1598,27 @@
       "id": "b57a579c4a37132b82fd0e58",
       "title": "Out of order? How to sequence decarbonisation in road transport - IRU | World Road Transport Organisation",
       "summary": "Out of order? How to sequence decarbonisation in road transport IRU | World Road Transport Organisation",
-      "country": "Franciaország",
+      "country": "Egyesült Királyság",
       "category": "Egyéb",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTTRvR2otZ0tzdGZrQ29tYWxBVHlIZGZLaEh3UXNPVW9CNFJQWkx0Zk1FdE5QYTRtUlV2NnVMLXZJa0V4Rm4xSFlBNkFnS25TR21BaldPYTFPdWdWQU9WekVIaXQzazFCUThadXpEcExVeDNkOTJOMzNCcjdLTldYNnlPUDljRHV3cGVxUmpOUFQybFh1dVRhWlg0c0F2dw?oc=5",
       "published": "2026-12-01T10:13:18+00:00",
       "urgent": false,
       "title_hu": "Rossz sorrendben? Hogyan kell sorrendbe állítani a közúti közlekedés dekarbonizációját? – IRU | Nemzetközi Közúti Szállítmányozási Szervezet",
       "summary_hu": "Rossz sorrend? Hogyan kell sorrendbe állítani a közúti közlekedés dekarbonizációját? IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
+    },
+    {
+      "id": "510be96b8691d2cb5a866f2a",
+      "title": "Türkiye, Bulgaria agree to open new freight border crossing to ease congestion - Anadolu Ajansı",
+      "summary": "Türkiye, Bulgaria agree to open new freight border crossing to ease congestion Anadolu Ajansı",
+      "country": "Bulgária",
+      "category": "Határ",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVXN0VWdfUFpVWFA4SWtEajE0dFhxRFZuT2ZLV09XMlhpanNycFYtREZQQ2NuUkt1U2czU0lTLWQ4TDZSSlRqaTVSUEJSeEdjM1c1S3I1cVkwdTNYelp3Y0dLeDQxOGJ6c0UyeWdVejhaRndFMHhfQzBudkhJYnV3Wmgzc1Q1X3lnb1hpelBBTVhLbkJyX0VnS2dYOTFkR2JlaTF2QW1RTnRYd0pXeHJVeGFXQ1dkT0k4X0E?oc=5",
+      "published": "2026-12-01T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Törökország és Bulgária megállapodott egy új határátkelőhely megnyitásában a torlódások enyhítése érdekében – Anadolu Ajansı",
+      "summary_hu": "Törökország és Bulgária megállapodott egy új határátkelőhely megnyitásában a torlódások enyhítése érdekében Anadolu Ajansı"
     },
     {
       "id": "344f6a3991bdc0e62fcdd303",
@@ -3723,7 +3723,7 @@
       "summary_hu": "A Bizottság jóváhagyja a 38 millió eurós szlovén állami támogatási programot a megnövekedett üzemanyagárakkal küzdő közúti fuvarozási vállalatok számára EU Reporter"
     }
   ],
-  "updated_at": "2026-12-11T02:04:38.838178+00:00",
+  "updated_at": "2026-12-11T03:58:10.460495+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
