@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "03a459b2ae3b6000671c777b",
+      "title": "European road freight rates hit record highs as diesel costs rise 27% - FreshPlaza",
+      "summary": "European road freight rates hit record highs as diesel costs rise 27% FreshPlaza",
+      "country": "Spanyolország",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYUUxWmpuVmZXOVgzeDd0U0szWEwyTlA2aE43YzlWY1B0SFd0NTU4VGNLdEdvNzJhOVZCbXBMWGdmOFdBQmhIRTA4M1BreEYyVVdJV1lXRDJkSEgzVHFyYzNEaHU0M1BjSEhrNzF3VTFLSm96cEN3cnV3YURBUmFEVzhLem9NV3JSTU8zcFhyX3ZvZTZzMkhVWHZfUmtkcHBMdGJSOHRJbWVaZFhRQUV0QktKVXdTdHZ2WXEw?oc=5",
+      "published": "2026-12-11T16:38:09+00:00",
+      "urgent": false,
+      "title_hu": "A dízelolaj árának 27%-os emelkedése rekordmagasságba emelte az európai közúti fuvarozási díjakat – FreshPlaza"
+    },
+    {
       "id": "826db213848a004059bb94c9",
       "title": "Road closure as Peak District route to be rebuilt - BBC",
       "summary": "Road closure as Peak District route to be rebuilt BBC",
@@ -9,7 +21,8 @@
       "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyY1BGZ0Y4SVFuVHFtTTdGQkFWMjJCdWhXTngxZk5QQnJJM0hTUS1ac2lHU2xDaTBJNWdhZklZMXNReUxHU1dFSnk5aUYtQk1kUHpBRm9HVjdsZkk?oc=5",
       "published": "2026-12-11T13:15:37+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Útzár a Peak Districtben, mert az utat átépítik – BBC"
     },
     {
       "id": "c5bdf32388ad56a876078561",
@@ -3705,22 +3718,9 @@
       "urgent": false,
       "title_hu": "Első alkalommal szállít teljesen elektromos teherautó gyümölcsöt és zöldséget Spanyolországból Svédországba – FloralDaily",
       "summary_hu": "Első alkalommal szállít teljesen elektromos teherautó gyümölcsöt és zöldséget Spanyolországból Svédországba FloralDaily"
-    },
-    {
-      "id": "c26c57f37f2c7437a81be251",
-      "title": "As Diesel Prices Spike, Free Public Transport And Bike Hire Can Be Beneficial For Commuters' Health And Their Finances - Menafn",
-      "summary": "As Diesel Prices Spike, Free Public Transport And Bike Hire Can Be Beneficial For Commuters' Health And Their Finances Menafn",
-      "country": "Franciaország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQWnNmYWJHektXUFRvbWh5TXVVQXZMWG9TUGVzdnBmaENXYVJtbHNVWjhkZWVQZjVkRGwtLUI2akNRV0MzU0VtS0tnMm9uUUpVRzlLODZpOFc5aTB1Z1FvMnZ0UWcwRFJxLXZLWmdpV3JobWJhTUFHbU54eEdRQm9LVkJiODRZRXdqaU8wZ0w4amUzSE9aV1AwMFpiSWRMM3RkZ3RiWTdLRk04ZXhjd29jNnFBYkRPV2lSUlFsUjllaWtJdlNMdGUtM3M5X3d4al9GRXpfby1DU1FJTEhYalJF?oc=5",
-      "published": "2026-11-19T12:06:20+00:00",
-      "urgent": false,
-      "title_hu": "A gázolaj árának emelkedésével az ingyenes tömegközlekedés és a kerékpárkölcsönzés előnyös lehet az ingázók egészségére és pénzügyeire nézve – Menafn",
-      "summary_hu": "A gázolaj árának emelkedésével az ingyenes tömegközlekedés és a kerékpárkölcsönzés előnyös lehet az ingázók egészsége és pénzügyei szempontjából Menafn"
     }
   ],
-  "updated_at": "2026-12-11T17:53:06.527456+00:00",
+  "updated_at": "2026-12-11T19:48:45.482283+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
