@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "id": "c5bdf32388ad56a876078561",
+      "title": "MAN Truck & Bus UK Takes Over Two Harwoods Sites in £10 Million Dealership Expansion - Wisevoter",
+      "summary": "MAN Truck & Bus UK Takes Over Two Harwoods Sites in £10 Million Dealership Expansion Wisevoter",
+      "country": "Egyesült Királyság",
+      "category": "Egyéb",
+      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPX0lsTVZKX0ZpdUdPbzdoVFN6QWVJRXFEaklHYWN2YUtsQkE0c2liY1RRMnp5ZWV0aEFoMnlYTV9LMkY0aGJndDlVemhLb3FaYVAyZS1YbWd6Ty1Cd2Y4d3lKVlVlNTl4c25pVHAyNFkwRkhwUVc3cjBRTUZlSnJqLXFVcGloNVNORWtEWTcyQ3hQdk1ROVBfTTh3V20?oc=5",
+      "published": "2026-12-11T12:05:00+00:00",
+      "urgent": false,
+      "title_hu": "Az MAN Truck & Bus UK két Harwoods telephelyet vesz át egy 10 millió fontos kereskedői hálózatbővítés keretében – Wisevoter",
+      "summary_hu": "Az MAN Truck & Bus UK két Harwoods-telephelyet vesz át egy 10 millió fontos kereskedési hálózatbővítési ügylet keretében Wisevoter"
+    },
+    {
       "id": "3cc29e97f3d97674a06ed638",
       "title": "Holyhead Port set to return to two birth ferry operations - HGV Ireland",
       "summary": "Holyhead Port set to return to two birth ferry operations HGV Ireland",
@@ -673,9 +686,9 @@
       "id": "6a88cf8815cca130a2c59ee5",
       "title": "Building Iraq’s future as a regional trade hub - IRU | World Road Transport Organisation",
       "summary": "Building Iraq’s future as a regional trade hub IRU | World Road Transport Organisation",
-      "country": "Lengyelország",
+      "country": "Magyarország",
       "category": "Egyéb",
-      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Magyarország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRjctN0U1Z1c5ZWc0bHN6VjdNTDcyZm9XeWtKQ2p5QzdwN2dHcUpSRlB1LUxQd3VGMWpLZEtWX29BWm1HTUhqcTl4OG5pZW5BNmVadGE1aE5ISGE1ajRPaUJoUHJtX1l5bjc2dmNHZUppLUVLXzYxckVDZ2VmcVVPZWdnaXFLVmtSdUZlRA?oc=5",
       "published": "2026-12-08T08:08:37+00:00",
       "urgent": false,
@@ -3707,32 +3720,11 @@
       "urgent": false,
       "title_hu": "Az Irish Ferries törli az összes Rosslare–Pembroke járatot, mivel a rossz időjárás a Cherbourg-i útvonalat is érinti – HGV Ireland",
       "summary_hu": "Az Irish Ferries törli az összes Rosslare–Pembroke járatot, mivel a rossz időjárás a Cherbourg–Írország tehergépjármű-járatot is érinti"
-    },
-    {
-      "id": "1e86fcb64b903315283a735d",
-      "title": "Nairobi–Thika Road: How much more will commuters pay under new toll plan? - People Daily",
-      "summary": "Nairobi–Thika Road: How much more will commuters pay under new toll plan? People Daily",
-      "country": "Hollandia",
-      "category": "Útdíj",
-      "source": "Google News RSS – Hollandia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQOThtUnRhRWVjN0hJdU1iekpUMXBmb3JFNkN5NjRHbHlqckczcUFpc1dmcDc2amhXXzduOXY0bjRQWEFWSWdzbkhKY1gzV2xQWXFfVHRGQTdQN01UNFY2azdXYXd6S0lXQzVQVnVKZkNlTGlpZnpVekVyLWRVNFdZOFZxN2p5NmZaUmxjeHh3YUpYOThMNnFueUFENWJXaFFSS2ZQX1lSSFU3c2JW?oc=5",
-      "published": "2026-11-19T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Nairobi–Thika út: Mennyivel többet fognak fizetni az ingázók az új útdíjrendszer szerint? – People Daily"
     }
   ],
-  "updated_at": "2026-12-11T14:02:35.918491+00:00",
-  "sources_ok": 26,
+  "updated_at": "2026-12-11T15:54:05.835324+00:00",
+  "sources_ok": 34,
   "sources_total": 34,
-  "sources_failed": [
-    "Google News RSS – Ciprus fuvarozás",
-    "Google News RSS – Dánia fuvarozás",
-    "Google News RSS – Észtország fuvarozás",
-    "Google News RSS – Luxemburg fuvarozás",
-    "Google News RSS – Magyarország fuvarozás",
-    "Google News RSS – Olaszország fuvarozás",
-    "Google News RSS – Portugália fuvarozás",
-    "Google News RSS – Bosznia-Hercegovina fuvarozás"
-  ],
+  "sources_failed": [],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
