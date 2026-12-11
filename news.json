@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "826db213848a004059bb94c9",
+      "title": "Road closure as Peak District route to be rebuilt - BBC",
+      "summary": "Road closure as Peak District route to be rebuilt BBC",
+      "country": "Írország",
+      "category": "Útlezárás",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyY1BGZ0Y4SVFuVHFtTTdGQkFWMjJCdWhXTngxZk5QQnJJM0hTUS1ac2lHU2xDaTBJNWdhZklZMXNReUxHU1dFSnk5aUYtQk1kUHpBRm9HVjdsZkk?oc=5",
+      "published": "2026-12-11T13:15:37+00:00",
+      "urgent": false
+    },
+    {
       "id": "c5bdf32388ad56a876078561",
       "title": "MAN Truck & Bus UK Takes Over Two Harwoods Sites in £10 Million Dealership Expansion - Wisevoter",
       "summary": "MAN Truck & Bus UK Takes Over Two Harwoods Sites in £10 Million Dealership Expansion Wisevoter",
@@ -21,7 +32,7 @@
       "category": "Egyéb",
       "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPd1lMUmlvX2drb09reVFNc1NqdEtPdEZYdEFiVnBWZEI0ejRwdFJVUmloNi1FTXpPeGhfMkt3azQ3eXBMVjE0Z2dJTHR3MFFDQTRQMWFwUHRxdGE4aHZUTHo4NTJFZDRQcnV3Z3NxRmhpdFRMU2o5T1FrOUxxNWx2S0oya3RvUzdzWGttaVN3?oc=5",
-      "published": "2026-12-11T11:15:37+00:00",
+      "published": "2026-12-11T11:40:22+00:00",
       "urgent": false,
       "title_hu": "Holyhead kikötője visszatér a két kikötőhelyes kompközlekedéshez – HGV Ireland"
     },
@@ -3707,22 +3718,9 @@
       "urgent": false,
       "title_hu": "A gázolaj árának emelkedésével az ingyenes tömegközlekedés és a kerékpárkölcsönzés előnyös lehet az ingázók egészségére és pénzügyeire nézve – Menafn",
       "summary_hu": "A gázolaj árának emelkedésével az ingyenes tömegközlekedés és a kerékpárkölcsönzés előnyös lehet az ingázók egészsége és pénzügyei szempontjából Menafn"
-    },
-    {
-      "id": "4ce552c3a2cc9a95d1fc5e72",
-      "title": "Irish Ferries cancels all Rosslare–Pembroke sailings as bad weather also hits Cherbourg route - HGV Ireland",
-      "summary": "Irish Ferries cancels all Rosslare–Pembroke sailings as bad weather also hits Cherbourg route HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcVIwbm0tS1pWd2FNT3lzVnlfdUFLYVJwUHBnbjRJZUdMb2ZHQkVzdUI2QVp1dUkzS3ZvMTliaGJJdWgyMlluTlNtNzFLYUg2MTNqWlozeFJUME5Sby1sZnplaGNKOEdvMXVRZ2thOUc3bVUwR3hfOVZyS0JOVVR6OEMxM0N1MC1EZjg5eWZqR0swaXVMUHVKQ1dpSndUblFPWWthV0N3Z0RfUFRxSl9EbzV5eW9admlaOGFsODVR?oc=5",
-      "published": "2026-11-19T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Az Irish Ferries törli az összes Rosslare–Pembroke járatot, mivel a rossz időjárás a Cherbourg-i útvonalat is érinti – HGV Ireland",
-      "summary_hu": "Az Irish Ferries törli az összes Rosslare–Pembroke járatot, mivel a rossz időjárás a Cherbourg–Írország tehergépjármű-járatot is érinti"
     }
   ],
-  "updated_at": "2026-12-11T15:54:05.835324+00:00",
+  "updated_at": "2026-12-11T17:53:06.527456+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
