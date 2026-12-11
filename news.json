@@ -1,6 +1,44 @@
 {
   "items": [
     {
+      "id": "d29a465529fa78b2b3ca8107",
+      "title": "Irish hauliers operating over Christmas face HGV travel restrictions in Europe - HGV Ireland",
+      "summary": "Irish hauliers operating over Christmas face HGV travel restrictions in Europe HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZE0zZ1NUMmZhc0xhZHpaQkEyRVNudFp3djRyMm1vR1BZTjFsNnVaZUUxN2RDYkpULW1DV1V4U1FYNTBqMkYtOE41Ny16VEhFSlhVdEFmRzRIdV94bkxvd0UxbjRUeWVhNXFKbFVaVUFhQUtRcUlrR2pZQWdnazBOci1FelRnWUdZdlNLR25tc3NLVmI3N2JDMm8xcFdLcEw3SVVpbkVWSlJzZw?oc=5",
+      "published": "2026-12-11T07:50:09+00:00",
+      "urgent": false,
+      "title_hu": "Az ünnepek alatt működő ír fuvarozókra nehéztehergépjármű-forgalmi korlátozások vonatkoznak Európában – HGV Ireland",
+      "summary_hu": "Azok az ír fuvarozók, akik karácsonykor is dolgoznak, nehéz tehergépjárművekre vonatkozó közlekedési korlátozásokkal szembesülnek Európában Nehéz tehergépjárművek Írország"
+    },
+    {
+      "id": "470948425d3327695c27989e",
+      "title": "When a customer refuses a delivery: A practical guide for Irish hauliers - HGV Ireland",
+      "summary": "When a customer refuses a delivery: A practical guide for Irish hauliers HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSFFHQWtubGxZVldyOHpSVUQya2k3dkRwVklMSF9WaXc5ejNYLU4tQnpSYXE5X1hDQThsNXlVVjJxVUNTRnozaHVUWVpvdUdVUDNxaVN4b1NiazYtQ1YxbUVpeHozaDBMSFBYR1NITFozc0F1WGJ0UWNRRWEwa1puVTV5Szh5UE9FcDQ0TUY1eWpVY1NjTHRKOHh0NXlzR0pH?oc=5",
+      "published": "2026-12-11T07:50:07+00:00",
+      "urgent": false,
+      "title_hu": "Amikor egy ügyfél elutasít egy szállítmányt: Gyakorlati útmutató ír fuvarozók számára – HGV Ireland"
+    },
+    {
+      "id": "4f193c63da19b58e2e496db3",
+      "title": "Diesel is Here to Stay: How Volkswagen and DHL are Managing the Truck Transition – and dynaCERT is Targeting Existing Fleets - Stockhouse",
+      "summary": "Diesel is Here to Stay: How Volkswagen and DHL are Managing the Truck Transition – and dynaCERT is Targeting Existing Fleets Stockhouse",
+      "country": "Németország",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY2h3STMwRXlnUDA1OXdVaHMwMlcySTJnRktQbGFDdlluaU5tX1RvZDJzcWh1Rm9XU21EWnRreWtQN200WUN3ak5nZHRTSTFQZFBsYXFyX3R2SDhOOEVYaXpWQjFqQW50YWRrOUlfbTB3THI2SGx0djVSUnBuM3RzV19hQy0wM3l3Q2duQS1lREtOTmNwNXZOejJjRTQtNEE2aHlLVklweDVUS1Nldl9SMmhkOGF2NFRlNFFMN21seGR2WU9zcTJxVVVJRQ?oc=5",
+      "published": "2026-12-11T04:46:10+00:00",
+      "urgent": false,
+      "title_hu": "A dízel itt marad: Hogyan kezelik a Volkswagen és a DHL a teherautók átállását – és a dynaCERT a meglévő flottákra céloz – Stockhouse",
+      "summary_hu": "A dízelmotor itt marad: Hogyan kezelik a Volkswagen és a DHL a tehergépjárművek átállását – és a dynaCERT a meglévő flottákra összpontosít Stockhouse"
+    },
+    {
       "id": "37f9d93972bdf48bd702e7ea",
       "title": "Truck Drivers’ Day puts safe parking and driver wellbeing in focus - HGV Ireland",
       "summary": "Truck Drivers’ Day puts safe parking and driver wellbeing in focus HGV Ireland",
@@ -93,7 +131,7 @@
       "summary": "Lithuania returns 120 migrants to Latvia after truck interception LRT",
       "country": "EU",
       "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Litvánia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTHhpa2NwNHRIaUtBN2w3R1ZnUjhscjI2X2MzZnFVY1BjcUZkUFU2U3hpUXU3QnpRVkZ0N1NzZmZURlFKNXYwUWNKRjh3bllOcWZjeDg5Y0gwc0t6MF9xR3FJRVFDZGxueEJkVWdMcnI0ZllvYnFVc09OanAtNFdBbDF6NnBkR202dTNMSC1EamdRLTRDU1dRUlJMb0JWQU01ZnJtc0dDSEdOMGhCOEdYT1N2VGs?oc=5",
       "published": "2026-12-10T09:56:00+00:00",
       "urgent": false,
@@ -548,6 +586,18 @@
       "title_hu": "A gépjárművezetői szakmai alkalmassági bizonyítvány reformja felkerül a Bizottság politikai napirendjére – HGV Ireland"
     },
     {
+      "id": "f95247f79305402d6153aa94",
+      "title": "Europe’s road freight market nears 449 billion euro as rates hit records - Trans.INFO",
+      "summary": "Europe’s road freight market nears 449 billion euro as rates hit records Trans.INFO",
+      "country": "Spanyolország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSbGpnRkxNVi14LUdiNHJ2TjMxVVIxYklCbEdhYldFTlc3d3hYMEtiT3BFQ1JCWjRrVFpfWVNUblp4RThFX3pUZkpwV0xacTFZd2RDTE5sSFJ3YUxBQk1YSk5NMExjczFwYmdmUkhzSXEwLXdHaDhKSkttR2E?oc=5",
+      "published": "2026-12-08T10:09:33+00:00",
+      "urgent": false,
+      "title_hu": "Az európai közúti árufuvarozási piac elérte a 448,9 milliárd eurót – Trans.INFO"
+    },
+    {
       "id": "8403367d92135b53f8df4a03",
       "title": "Europe road freight market hits 448.9 billion euro - Trans.INFO",
       "summary": "Europe road freight market hits 448.9 billion euro Trans.INFO",
@@ -555,18 +605,6 @@
       "category": "Egyéb",
       "source": "Google News RSS – Hollandia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4ySDlJaEtGY3dvXzdpWXY0bUZhM3d4ZDl0SlRCUElSREJKUkIzSzFkcGNCUU9mYUZyVGVyN0lSSG5SMEhyMzBCbGhRMzgzckVzR2JBZ3RzYXg0a3ZyMzlnVXROWGNlN29DY1pHSmcxM1AtYUhQYlRONg?oc=5",
-      "published": "2026-12-08T10:09:33+00:00",
-      "urgent": false,
-      "title_hu": "Az európai közúti árufuvarozási piac elérte a 448,9 milliárd eurót – Trans.INFO"
-    },
-    {
-      "id": "f95247f79305402d6153aa94",
-      "title": "Europe road freight market hits 448.9 billion euro - Trans.INFO",
-      "summary": "Europe road freight market hits 448.9 billion euro Trans.INFO",
-      "country": "Spanyolország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSbGpnRkxNVi14LUdiNHJ2TjMxVVIxYklCbEdhYldFTlc3d3hYMEtiT3BFQ1JCWjRrVFpfWVNUblp4RThFX3pUZkpwV0xacTFZd2RDTE5sSFJ3YUxBQk1YSk5NMExjczFwYmdmUkhzSXEwLXdHaDhKSkttR2E?oc=5",
       "published": "2026-12-08T10:09:33+00:00",
       "urgent": false,
       "title_hu": "Az európai közúti árufuvarozási piac elérte a 448,9 milliárd eurót – Trans.INFO"
@@ -1598,9 +1636,9 @@
       "id": "b57a579c4a37132b82fd0e58",
       "title": "Out of order? How to sequence decarbonisation in road transport - IRU | World Road Transport Organisation",
       "summary": "Out of order? How to sequence decarbonisation in road transport IRU | World Road Transport Organisation",
-      "country": "Franciaország",
+      "country": "Egyesült Királyság",
       "category": "Egyéb",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTTRvR2otZ0tzdGZrQ29tYWxBVHlIZGZLaEh3UXNPVW9CNFJQWkx0Zk1FdE5QYTRtUlV2NnVMLXZJa0V4Rm4xSFlBNkFnS25TR21BaldPYTFPdWdWQU9WekVIaXQzazFCUThadXpEcExVeDNkOTJOMzNCcjdLTldYNnlPUDljRHV3cGVxUmpOUFQybFh1dVRhWlg0c0F2dw?oc=5",
       "published": "2026-12-01T10:13:18+00:00",
       "urgent": false,
@@ -3683,47 +3721,9 @@
       "urgent": false,
       "title_hu": "Tizenhat külföldi állampolgár rejtőzött egy élelmiszer-tároló konténereket szállító teherautóban – World Border Security Congress",
       "summary_hu": "Tizenhat külföldi állampolgár rejtőzött egy élelmiszer-tároló konténereket szállító teherautóban World Border Security Congress"
-    },
-    {
-      "id": "bd62be025ab00419476364a8",
-      "title": "Portugal: Government aims to reduce diesel, petrol use in transport - Macau Business",
-      "summary": "Portugal: Government aims to reduce diesel, petrol use in transport Macau Business",
-      "country": "Portugália",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Portugália fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaGF4OTdVLVpMdEttblBRdENoNlR1YkRlR1RkR1RGay1yb3pSUjk4UWdSVHVZOXZiOUpTU3lKZWFieG85a2x0MXhjNEM2dE5xaWlrcWJLb2hmQUJmR3JFWTZJQm0wVDNjanRUcTl1X2ZQaGlSVFBZUnhXUy0zUlZuRE84SXU0ZDZEdXhfTF9VZ05aOEhEelVJ?oc=5",
-      "published": "2026-11-19T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Portugália: A kormány célja a dízel- és a benzinhasználat csökkentése a közlekedésben – Macau Business"
-    },
-    {
-      "id": "38765739bd25e0683eeb6437",
-      "title": "For the first time, a fully electric truck transports fruit and vegetables from Spain to Sweden - Hortidaily",
-      "summary": "For the first time, a fully electric truck transports fruit and vegetables from Spain to Sweden Hortidaily",
-      "country": "EU",
-      "category": "Egyéb",
-      "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR0YxZnZaM1A1QzhkVFNvNVlUS0ZrTTVRWVJ6VkZJOTFYZHVudi1QOEFpbTRhdF9UZF9KQVJQVlpTTkFnS1h6a3p3VlJtZnhGN1J3MzliWUhHVV9ZZlZnUUR4OU9UZlBDbnhBRXVkVE5uY3YxU3hnSThJQW0xdGM2aG5iTmJTa2ZPSEpzVGlxMFl5bmdMTEJDd1czTnAxczNUSjNkcndDZWFWLUozOHZvdVotQnpDOHEzYlU2NTg5OEZvSWFXR2RHaFVlTWhCQ2RFenNLVg?oc=5",
-      "published": "2026-11-19T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Első alkalommal szállít teljesen elektromos teherautó gyümölcsöt és zöldséget Spanyolországból Svédországba – Hortidaily",
-      "summary_hu": "Első alkalommal szállít teljesen elektromos teherautó gyümölcsöt és zöldséget Spanyolországból Svédországba Hortidaily"
-    },
-    {
-      "id": "fd2c810ca3dd5df4cec7af2d",
-      "title": "Commission approves €38 million Slovenian state aid scheme for road transport companies facing increased fuel prices - EU Reporter",
-      "summary": "Commission approves €38 million Slovenian state aid scheme for road transport companies facing increased fuel prices EU Reporter",
-      "country": "Szlovénia",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Szlovénia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOcWRfWlg4cTFwelZ4NzB6d0p3OXAxTXZwbFdLakNEZjB5bVItUzdjTWZfNjJWVl9HM3MxRVFub3NqSDVOYktaNU9WUnRfdGNYVzliQjktZE0zS2JvZG9nR3JXTlZMakJ0MFNSYzNBUlI2OXp5TWJSYkQ3SkZFdVdlUGJza041LS1nMTdfb1NJR0hlTTQya1lsLVdEZ2drZ3ZfLVpha0YybTVGS3pNTEx1LU9zY2Q2Mi1JdGFodWJTczVTTDVTMHZmUHEyV09uYVp4SXZtbjdTam5GcXdkOU1uM3BIa2pCSDJhc2NHY3RNREVrLUZHRUg4bHBQY096TGhnUUE?oc=5",
-      "published": "2026-11-19T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A Bizottság jóváhagyja a megnövekedett üzemanyagárakkal küzdő közúti fuvarozási vállalatoknak nyújtandó 38 millió eurós szlovén állami támogatási programot – EU Reporter",
-      "summary_hu": "A Bizottság jóváhagyja a 38 millió eurós szlovén állami támogatási programot a megnövekedett üzemanyagárakkal küzdő közúti fuvarozási vállalatok számára EU Reporter"
     }
   ],
-  "updated_at": "2026-12-11T05:58:39.418193+00:00",
+  "updated_at": "2026-12-11T08:16:07.073145+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
