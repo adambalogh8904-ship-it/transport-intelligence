@@ -26,6 +26,19 @@
       "summary_hu": "Ideiglenesen felfüggesztik az árufuvarozási műveleteket a Giurgiulești–Galați határvámhivatalnál Radio Moldova"
     },
     {
+      "id": "e3e23aaa9bc9b31c9589b062",
+      "title": "Update: Freight operations have resumed at the Giurgiulesti–Galati customs checkpoint - ipn.md",
+      "summary": "Update: Freight operations have resumed at the Giurgiulesti–Galati customs checkpoint ipn.md",
+      "country": "Románia",
+      "category": "Határ",
+      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObnA2ajEySFhLaGExbFVaeC1mazFXVEJtMTRvWWd4SDRISy1CN1FCeW9Hc29ZTWVqUmhZVm9JNzRnek9RRjhZdkdoMU5Kb1QwaTB6Z1lpaVc0NkVPV2VhRzdNaGZCcWdSLVJYWTlUbm9ESGVvU3NBd2dmWW12T1BvMzE3YjdyX0F2WG12VTNyNWZDanhYN1Y3MGFrQ0pKTkdtRjJjUFpNRW95ZVBUdVZnRVdCRllfdw?oc=5",
+      "published": "2026-12-12T09:04:02+00:00",
+      "urgent": false,
+      "title_hu": "Hírek: Újraindultak a teherforgalmi műveletek a Giurgiulesti–Galați határátkelőhelyen – ipn.md",
+      "summary_hu": "Frissítés: Újraindultak a teherforgalmi műveletek a Giurgiulesti–Galați határátkelőhelyen ipn.md"
+    },
+    {
       "id": "c9dc3f73abc42edd9c38b5d5",
       "title": "Denver school bus crash prompts road closure in southeast - Rolling Out",
       "summary": "Denver school bus crash prompts road closure in southeast Rolling Out",
@@ -402,9 +415,9 @@
       "id": "16709a4933afff4a2db53dad",
       "title": "Foreign freight carriers pay nearly 14bn tenge to use Kazakhstan’s toll roads - jiji press",
       "summary": "Foreign freight carriers pay nearly 14bn tenge to use Kazakhstan’s toll roads jiji press",
-      "country": "Szerbia",
+      "country": "Oroszország",
       "category": "Útdíj",
-      "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vNi1IVm1HdWhPSkE3bW1IX1dRRHd1eEJVTDFKOE1VQjhaZktUSUxJOGxaU1FlZ0lvUm5hODJiS1dRWUxRWFoteWdrRmh3cWZ0Qjk1UjZMTWJhX0hrS3Y4ZkVhR0k0UkhRVFhYdmoxeHFSd0RzSkIxSXVNeVhKQQ?oc=5",
       "published": "2026-12-09T18:34:41+00:00",
       "urgent": false,
@@ -794,18 +807,6 @@
       "title_hu": "Irak jövőjének felépítése regionális kereskedelmi csomópontként – IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
     },
     {
-      "id": "f444880a9cb73cf2e14d0dbe",
-      "title": "Truck driving bans on 8 December: Austria, Italy, Liechtenstein and Spain - trafficban.com",
-      "summary": "Truck driving bans on 8 December: Austria, Italy, Liechtenstein and Spain trafficban.com",
-      "country": "EU",
-      "category": "Egyéb",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4ZGhUbGNxcFVQa0lBLThFa1U3SHhPUWpfdVV2V2FzVUlzN1F3VTJXeUlCREYzMXFBeGIteVhMY3JLMGFpcVZya2pqRmZxZw?oc=5",
-      "published": "2026-12-08T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Teherautó-forgalmi korlátozások december 8-án: Ausztria, Olaszország, Liechtenstein és Spanyolország – trafficban.com"
-    },
-    {
       "id": "a9d0e42ce7d23602620f837c",
       "title": "Daimler Truck Survey: Many Fleet Decision-Makers Consider E-Trucks More Economical than Diesel Trucks - Daimler Truck",
       "summary": "Daimler Truck Survey: Many Fleet Decision-Makers Consider E-Trucks More Economical than Diesel Trucks Daimler Truck",
@@ -829,6 +830,19 @@
       "published": "2026-12-08T07:39:35+00:00",
       "urgent": false,
       "title_hu": "Nagy tehergépjármű-forgalom Bulgáriából Törökország felé – БНР Новини"
+    },
+    {
+      "id": "2538117be3998ca5ed6359e7",
+      "title": "Axle falls off transport truck on Hwy. 401 in eastern Ontario, strikes another truck - CTV News",
+      "summary": "Axle falls off transport truck on Hwy. 401 in eastern Ontario, strikes another truck CTV News",
+      "country": "Szerbia",
+      "category": "Egyéb",
+      "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQckJaMHB4aEF2bDFNajlGcExWNWVDX0RDOWwzWWVUcGIzTUhXY2o5WDJ0R016SVBpOXVVWkhhaVR5a18xZm9kY1ItY3k3OXJfWnpkS1VhOHNNeEV2NVphTDlQdWJPOEFqU0RacDFCYm5sbVdoOHBpZ1JyeEdJQjhEeU43anp0c3hzNXhyaTJaVDk3eklfbVZUSF85RjhtY3ZhUy1uT0ROXzRkUnd5eVRFSTRWWUFrUVRXQVE?oc=5",
+      "published": "2026-12-07T22:27:04+00:00",
+      "urgent": false,
+      "title_hu": "Tengely esett le egy teherautóról a 401-es autópályán Kelet-Ontarióban, és eltalált egy másik teherautót – CTV News",
+      "summary_hu": "Tengely esett le egy teherautóról az Ontario keleti részén található 401-es autópályán, és eltalált egy másik teherautót CTV News"
     },
     {
       "id": "1ad34134612af6250e920703",
@@ -953,17 +967,16 @@
       "summary_hu": "Közel 628 kg, több mint 5,1 millió euró értékű kannabiszt találtak egy lengyel teherautóban a kulatai határátkelőn – BurgasMedia"
     },
     {
-      "id": "2538117be3998ca5ed6359e7",
-      "title": "Axle falls off transport truck on Hwy. 401 in eastern Ontario, strikes another truck - CTV News",
-      "summary": "Axle falls off transport truck on Hwy. 401 in eastern Ontario, strikes another truck CTV News",
-      "country": "Lettország",
+      "id": "f444880a9cb73cf2e14d0dbe",
+      "title": "Truck driving bans on 8 December: Austria, Italy, Liechtenstein and Spain - trafficban.com",
+      "summary": "Truck driving bans on 8 December: Austria, Italy, Liechtenstein and Spain trafficban.com",
+      "country": "EU",
       "category": "Egyéb",
-      "source": "Google News RSS – Lettország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQckJaMHB4aEF2bDFNajlGcExWNWVDX0RDOWwzWWVUcGIzTUhXY2o5WDJ0R016SVBpOXVVWkhhaVR5a18xZm9kY1ItY3k3OXJfWnpkS1VhOHNNeEV2NVphTDlQdWJPOEFqU0RacDFCYm5sbVdoOHBpZ1JyeEdJQjhEeU43anp0c3hzNXhyaTJaVDk3eklfbVZUSF85RjhtY3ZhUy1uT0ROXzRkUnd5eVRFSTRWWUFrUVRXQVE?oc=5",
-      "published": "2026-12-07T12:06:14+00:00",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA4ZGhUbGNxcFVQa0lBLThFa1U3SHhPUWpfdVV2V2FzVUlzN1F3VTJXeUlCREYzMXFBeGIteVhMY3JLMGFpcVZya2pqRmZxZw?oc=5",
+      "published": "2026-12-07T12:33:56+00:00",
       "urgent": false,
-      "title_hu": "Tengely esett le egy teherautóról a 401-es autópályán Kelet-Ontarióban, és eltalált egy másik teherautót – CTV News",
-      "summary_hu": "Tengely esett le egy teherautóról az Ontario keleti részén található 401-es autópályán, és eltalált egy másik teherautót CTV News"
+      "title_hu": "Teherautó-forgalmi korlátozások december 8-án: Ausztria, Olaszország, Liechtenstein és Spanyolország – trafficban.com"
     },
     {
       "id": "ec6ac4f70e1fbc62cf9d65b4",
@@ -2181,7 +2194,7 @@
       "summary": "Alsace truck toll due to start on 1 January 2027 HGV Ireland",
       "country": "Írország",
       "category": "Útdíj",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVHd1NWc2bGVic0lxMDFpdFZTbW9jVFRtY0lCRUlBaE1LazdLUkI0SDBkbHkxMHZVVDFyMXJGVHRuc3NmQlczSXk5MThRU1E2bUtqMHNHWGxkVV9JdWlDTXZWWjNYUGwyUC1lZ3dyVUtOclFaajQtU2xlTDJGbEwtU1Vn?oc=5",
       "published": "2026-11-29T08:40:31+00:00",
       "urgent": false,
@@ -3705,23 +3718,14 @@
       "published": "2026-11-20T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Üzemanyag-szállító tartálykocsi balesete Trenton közelében, a tűz miatt lezárták a 401-es autópályát kelet felé – CTV News"
-    },
-    {
-      "id": "e59efd75a03258074271c4d2",
-      "title": "EU visa-free deal near final draft as truck driver row eases: Turkish FM - Türkiye Today",
-      "summary": "EU visa-free deal near final draft as truck driver row eases: Turkish FM Türkiye Today",
-      "country": "Bulgária",
-      "category": "Vízum",
-      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPb0x2Uk4wdFJaQnBnQmV5MDV6bWZzQVZmc0FHWkFfbThfQ2pJT1NwcW1od1VxVmNhZFdKQlRDVllMdUkxclRhcGZZVEd2ZDhtTVZJZlFCUWtuMnlBZlNEQWV3UjBMRkJZNF9mY3pyeGloZFMtME1laGJQSk5NeS1pRm5ReEhmRVZOUzMxcnBzRmFNZERlOEI4dlJhbWN4THZzd0tTZjVWeFVKazZvTkRzT01GamZIZw?oc=5",
-      "published": "2026-11-20T06:43:09+00:00",
-      "urgent": false,
-      "title_hu": "Az EU-s vízummentességi megállapodás a végleges tervezet közelében jár, mivel enyhül a tehergépkocsi-vezetőkkel kapcsolatos vita: török külügyminiszter – Türkiye Today"
     }
   ],
-  "updated_at": "2026-12-12T13:44:39.766112+00:00",
-  "sources_ok": 34,
+  "updated_at": "2026-12-12T15:26:45.985378+00:00",
+  "sources_ok": 32,
   "sources_total": 34,
-  "sources_failed": [],
+  "sources_failed": [
+    "Google News RSS – Ausztria fuvarozás",
+    "Google News RSS – Bosznia-Hercegovina fuvarozás"
+  ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
