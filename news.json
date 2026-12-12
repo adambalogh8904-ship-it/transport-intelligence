@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "d5c7857c91852772cd39d3e8",
+      "title": "Irish hauliers face potential delays at French ferry ports from January - HGV Ireland",
+      "summary": "Irish hauliers face potential delays at French ferry ports from January HGV Ireland",
+      "country": "EU",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc1o5WW9nZFJEZFFJMmdHcWtOOUlrVDVKMUFlTVo0ZGwwYWp1cjNPMVZEZnc1VUxPTG43X04zX09IcU5kdVU2em54R1VadlQ5Ym9LWWZXc1FXWHM2TnYtSEpJdU1KR3NFUFI4YUhaWEs5R2pFaGVOXzB2TFQzbDl4RWhEXzBiamVmVGMxanZZMTNUVGFBcGhXMF9kZDhTcTBx?oc=5",
+      "published": "2026-12-12T11:17:38+00:00",
+      "urgent": false,
+      "title_hu": "Az ír fuvarozókat januárban potenciális késedelmek várják a francia kompkikötőkben – HGV Ireland"
+    },
+    {
       "id": "cf9722fbf0cd1a13b33a1f39",
       "title": "N-121-A Pamplona to France Road Closed at Almandoz Tunnel Cracks - deeparrival.com",
       "summary": "N-121-A Pamplona to France Road Closed at Almandoz Tunnel Cracks deeparrival.com",
@@ -1464,7 +1476,7 @@
       "summary": "French tugboat strike puts Irish hauliers on alert for ferry delays HGV Ireland",
       "country": "EU",
       "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPQ2xIYjdfMElyajBkekd6eExWR2x1aVdSNFdkMk5fekZSOWtpc1NDMWR3VG5uUjJ4SnVjSEJ5c21oWXNWWEh6YnFtM0d6X2Y3RldDemYwemZEZVEyUk80alA4VU1JT3B4cDRWcFREUkhXNzhNdm4yMVZhbmdjQUo0eDBBOUtYam9oNWJnR2xNS1BJQldqMGFUMlVFbw?oc=5",
       "published": "2026-12-03T12:30:27+00:00",
       "urgent": false,
@@ -3705,22 +3717,9 @@
       "urgent": false,
       "title_hu": "Javasolt útdíjak a Thika úton: Hogyan érintheti ez a Juja, Kenol és Sagana útvonalat használó gépjárművezetőket? – People Daily",
       "summary_hu": "Javasolt útdíjak a Thika úton: Hogyan érintheti ez a Juja, Kenol és Sagana útvonalat használó gépjárművezetőket? People Daily"
-    },
-    {
-      "id": "6afde5b22573892cd0c7de48",
-      "title": "For the first time, a fully electric truck transports fruit and vegetables from Spain to Sweden - FreshPlaza",
-      "summary": "For the first time, a fully electric truck transports fruit and vegetables from Spain to Sweden FreshPlaza",
-      "country": "EU",
-      "category": "Egyéb",
-      "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNakgxQzFOWkU2dURUeWZPRjZKdmJIRnFQV3c5UjdtS0xEWTlVM2RJdlF4Yk9lRmRVRWNDWEZLMDBIcVQwZzI2RGVuYlVtTjdSUFB2OXV5dVBuUF9pdld2cXdoNk9IdGhrRDB2M3BQX2ZIQ3NsTWJhMG9fOHlrMF8tUlJuakRWTXE0bXZJcWFnck93d3MxZVV5SFFnRWJYQlN2S0VzWHFPNjVjRnpGTl9ObE56bkVVREFrbkxNbERFbFZBcDYtSjlxQ3dyR1JrbHFEN2FGajEzVFJ0NTlyMkE?oc=5",
-      "published": "2026-11-19T17:03:01+00:00",
-      "urgent": false,
-      "title_hu": "Első alkalommal szállít egy teljesen elektromos teherautó gyümölcsöt és zöldséget Spanyolországból Svédországba – FreshPlaza",
-      "summary_hu": "Első alkalommal szállít teljesen elektromos teherautó gyümölcsöt és zöldséget Spanyolországból Svédországba FreshPlaza"
     }
   ],
-  "updated_at": "2026-12-12T09:45:34.145726+00:00",
+  "updated_at": "2026-12-12T11:27:38.276049+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
