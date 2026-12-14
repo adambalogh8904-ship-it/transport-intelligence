@@ -1,6 +1,56 @@
 {
   "items": [
     {
+      "id": "483524f9328e2be7f61528d8",
+      "title": "HGV parking in Inverness wins a reprieve from closure - FleetPoint",
+      "summary": "HGV parking in Inverness wins a reprieve from closure FleetPoint",
+      "country": "Írország",
+      "category": "Útlezárás",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVTBMSGZKX3hYMmk1Rk1ZZlE3MzB4SFZkM2VWcnZxc2RYRzVVWUlFcERiSkZ0ZWR6RUVIVzc5azdsVjJ5and5S25QLXdtSENwZExZWDhBQU1UY2dqTTlqOW9Td0FFQ2huNU92ZlJBdVZoLXpOWWQ1elBxdXhvM3N1VkR6bFVxYTFoWWFvSGJpVGd4eHo1dzl2b2dGcnZpb0tFQ2tubg?oc=5",
+      "published": "2026-12-14T10:37:52+00:00",
+      "urgent": false,
+      "title_hu": "Az invernessi tehergépjármű-parkoló megmenekült a bezárástól – FleetPoint"
+    },
+    {
+      "id": "eb885b078a4caa67a058aaa6",
+      "title": "Diesel prices fall sharply but hauliers face 32 cent excise hike - HGV Ireland",
+      "summary": "Diesel prices fall sharply but hauliers face 32 cent excise hike HGV Ireland",
+      "country": "Írország",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSUFqRFZZeWZWanRHNktya1lwMFMtM2hjWDFzUFNEYkxrSXZjNURYd0hNOEFSU0x6M1RXUjRuV1lQSC1RRVV2bFFRa09rRjdLcnMxMWQtdjdtNGt3MExGcVV6U0NZQXA4RE80am0xNFo4NFdUcEJiRGNXNElGLXp2bmIzdzBCTXFVMUpwaUpLUkl5QklKTlNJ?oc=5",
+      "published": "2026-12-14T09:21:57+00:00",
+      "urgent": false,
+      "title_hu": "A gázolaj ára erőteljesen csökken, de a fuvarozókat 32 centes jövedékiadó-emelés várja – HGV Ireland"
+    },
+    {
+      "id": "516e615cd906189f0a0c715c",
+      "title": "Uzbekistan, Belarus to launch e-permit pilot for road freight by July 2027 - Trend News Agency",
+      "summary": "Uzbekistan, Belarus to launch e-permit pilot for road freight by July 2027 Trend News Agency",
+      "country": "Fehéroroszország",
+      "category": "Engedély",
+      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9MZHZPcWxXcWREbGYxMFItYXFOQlJXeElkX2VNRlJDYkVBU3NLZHU0VEttYkQ0dUFNbTRGS1pSWG5pLTRoMjlfN3BfSXBJV0RwUzdybDFCRTdVV1NqVHlJ?oc=5",
+      "published": "2026-12-14T08:04:01+00:00",
+      "urgent": false,
+      "title_hu": "Üzbegisztán és Fehéroroszország 2027 júliusáig elindítja a közúti árufuvarozásra vonatkozó e-engedélyekkel kapcsolatos kísérleti projektet – Trend hírügynökség",
+      "summary_hu": "Üzbegisztán és Fehéroroszország 2027 júliusáig elindítja a közúti árufuvarozásra vonatkozó elektronikus engedélyekre irányuló kísérleti programot Trend hírügynökség"
+    },
+    {
+      "id": "4002c57de8c2256ac8b2c249",
+      "title": "ESTA ups campaign against escort vehicle tachograph rules - Heavy Lift & Project Forwarding International",
+      "summary": "ESTA ups campaign against escort vehicle tachograph rules Heavy Lift & Project Forwarding International",
+      "country": "Dánia",
+      "category": "Jogszabály",
+      "source": "Google News RSS – Dánia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZEM4OW1xdjFYSmlObl9pclFRS3ZoQXE3S211dFR1cE9kZHdhRUtRU2Jycy1Lc2xzcDhWckp2UTF6TlNFNWFVbUp3RnF1YTg0eWxLNUhRSGNFcm1ydUR2UXg5WjBaRmZrOGVRaWpGQXhOdlZRZUtzSEY2UUI1aldfR1E3by1qQ0lXYjJXZGdHN3hidTJZSExRQ3ItR3N4eHAwMVY2Q2RB?oc=5",
+      "published": "2026-12-14T07:41:04+00:00",
+      "urgent": false,
+      "title_hu": "Az ESTA kampányt indít a kísérőjárművek tachográfjára vonatkozó szabályok ellen – Heavy Lift & Project Forwarding International",
+      "summary_hu": "Az ESTA fokozza a kísérőjárművek tachográfjára vonatkozó szabályok elleni kampányát Heavy Lift & Project Forwarding International"
+    },
+    {
       "id": "969fc56f2325d349de89f89c",
       "title": "Tata’s Iveco lands 280-truck fleet order from Bulgaria’s PIMK - BusinessLine",
       "summary": "Tata’s Iveco lands 280-truck fleet order from Bulgaria’s PIMK BusinessLine",
@@ -260,18 +310,6 @@
       "title_hu": "A hamburgi kikötőben tesztelik a tehergépkocsik fékezési energiáját villamos energiává alakító technológiát – Breakbulk.News"
     },
     {
-      "id": "470948425d3327695c27989e",
-      "title": "When a customer refuses a delivery: A practical guide for Irish hauliers - HGV Ireland",
-      "summary": "When a customer refuses a delivery: A practical guide for Irish hauliers HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSFFHQWtubGxZVldyOHpSVUQya2k3dkRwVklMSF9WaXc5ejNYLU4tQnpSYXE5X1hDQThsNXlVVjJxVUNTRnozaHVUWVpvdUdVUDNxaVN4b1NiazYtQ1YxbUVpeHozaDBMSFBYR1NITFozc0F1WGJ0UWNRRWEwa1puVTV5Szh5UE9FcDQ0TUY1eWpVY1NjTHRKOHh0NXlzR0pH?oc=5",
-      "published": "2026-12-11T08:20:11+00:00",
-      "urgent": false,
-      "title_hu": "Amikor egy ügyfél elutasít egy szállítmányt: Gyakorlati útmutató ír fuvarozók számára – HGV Ireland"
-    },
-    {
       "id": "d29a465529fa78b2b3ca8107",
       "title": "Irish hauliers operating over Christmas face HGV travel restrictions in Europe - HGV Ireland",
       "summary": "Irish hauliers operating over Christmas face HGV travel restrictions in Europe HGV Ireland",
@@ -283,6 +321,18 @@
       "urgent": false,
       "title_hu": "Az ünnepek alatt működő ír fuvarozókra nehéztehergépjármű-forgalmi korlátozások vonatkoznak Európában – HGV Ireland",
       "summary_hu": "Azok az ír fuvarozók, akik karácsonykor is dolgoznak, nehéz tehergépjárművekre vonatkozó közlekedési korlátozásokkal szembesülnek Európában Nehéz tehergépjárművek Írország"
+    },
+    {
+      "id": "470948425d3327695c27989e",
+      "title": "When a customer refuses a delivery: A practical guide for Irish hauliers - HGV Ireland",
+      "summary": "When a customer refuses a delivery: A practical guide for Irish hauliers HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSFFHQWtubGxZVldyOHpSVUQya2k3dkRwVklMSF9WaXc5ejNYLU4tQnpSYXE5X1hDQThsNXlVVjJxVUNTRnozaHVUWVpvdUdVUDNxaVN4b1NiazYtQ1YxbUVpeHozaDBMSFBYR1NITFozc0F1WGJ0UWNRRWEwa1puVTV5Szh5UE9FcDQ0TUY1eWpVY1NjTHRKOHh0NXlzR0pH?oc=5",
+      "published": "2026-12-11T08:20:11+00:00",
+      "urgent": false,
+      "title_hu": "Amikor egy ügyfél elutasít egy szállítmányt: Gyakorlati útmutató ír fuvarozók számára – HGV Ireland"
     },
     {
       "id": "4f193c63da19b58e2e496db3",
@@ -318,7 +368,9 @@
       "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQS3Q4RF91eWk2clROZjgzY0dVNUIySFpfZTR6UWRobVFQUktGOXI2bWhlWGhrTDdUYXlXMFFsTkJ5ZG5iczFfanQzaTctN1RVWmRfS0ZHd05YdmJHVWlyVzZzTkJYN3dKZVV5YUQ4eWhSVmd4d3BFM3VvLVk4Vk9NSEVQa3RCaGw3U0RyOXBQNEp3dlp6QTBJcmxvWElvWkpsTjV6Q0d3UQ?oc=5",
       "published": "2026-12-10T22:37:20+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Egy kamionsofőr akár 10 év börtönbüntetésre is számíthat, miután a határőrök 31 migránst találtak a kamionjában – ForumDaily",
+      "summary_hu": "Egy kamionsofőr akár 10 év börtönbüntetésre is számíthat, miután a határőrök 31 migránst találtak a kamionjában – ForumDaily"
     },
     {
       "id": "37f9d93972bdf48bd702e7ea",
@@ -492,7 +544,8 @@
       "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdHJ6a3pGYnF1MG0zX1lCRnlzSTA0OEFIQjJqVHozMlVMQ21HM0UxOURsSFlhNXlmY3FYaXNFNnhlR1Fic0tGQkxRSjRRaUV2ZzB2d25KNDlZN3RGYzNRV3FiZ1k2akU5UUVCcGxLMHJyWl95czQtZDcwLWxBSDFmX1Z1b2RYVXp2aWlXdmlqVUNzTFh4TTVCdV9uQnFGdGNDSHc?oc=5",
       "published": "2026-12-09T20:58:20+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "A Sadler Road lezárása december 14-én kezdődik, mivel a fejlesztési projekt folytatódik – Henrico Citizen"
     },
     {
       "id": "b2d497407e4cac343b8d85aa",
@@ -540,7 +593,9 @@
       "source": "Google News RSS – Litvánia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNVElFWXlTUEFDbkktaGVab2JNdUhPTjJod3BzZ180YTctXzI5M2JTSGFySmlLUDVnTEhzbjdvVDl5QnRNM3BvS1RqY1ZCbXRvLWRyd0xEZ1ViZmlYSHppMmpWLUU2N3BuUExYbU5zLU1EbkJZVnF6NFFHVmptSGR4OHVmU0l0NkE?oc=5",
       "published": "2026-12-09T18:44:21+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Litvánia feltartóztatott egy 120 migránst szállító teherautót, amely Lettországból tartott Európa belseje felé – Yahoo News Singapore",
+      "summary_hu": "Litvánia feltartóztatott egy 120 migránst szállító teherautót, amely Lettországból tartott Európa belseje felé – Yahoo News Singapore"
     },
     {
       "id": "440e98f5a8c927db9c50f1e5",
@@ -569,8 +624,8 @@
     },
     {
       "id": "40acaa6814de467a0a45aaf9",
-      "title": "Lech to Warth Road Closed Dec. 9 as Avalanche Risk Rises - deeparrival.com",
-      "summary": "Lech to Warth Road Closed Dec. 9 as Avalanche Risk Rises deeparrival.com",
+      "title": "Lech to Warth Road Closed Dec. 9 as Avalanche Risk Rises - https://deeparrival.com/",
+      "summary": "Lech to Warth Road Closed Dec. 9 as Avalanche Risk Rises https://deeparrival.com/",
       "country": "Ausztria",
       "category": "Útlezárás",
       "source": "Google News RSS – Ausztria fuvarozás (RSS-találat, nem ellenőrzött)",
@@ -614,7 +669,8 @@
       "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPQ3dKX1Z2QmE0S2UydGh2eS02UF9sczhSeXdYNm5ORS1mc2JQN1loV1ZXWVRscXQxamxZQWhCLTRxU2xRVlFHdUNXaEVtR3hWWFF1VlNMcUtBVUNIT0hnMDJXM09aSmc?oc=5",
       "published": "2026-12-09T14:42:05+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "A köd miatt késik az A83-as út sziklaeltakarítása, és a skót útlezárás hátrányosan érinti a vállalkozásokat – Demokratis.co.id"
     },
     {
       "id": "2e627bead0164e18e323517c",
@@ -1533,7 +1589,7 @@
       "summary": "Brittany Ferries freight volumes rise 71% on Rosslare–Cherbourg route HGV Ireland",
       "country": "Írország",
       "category": "Egyéb",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZTQxOTVjTlN6UFpNY3lDQ1FRN2VmRXowZVJFdUdQS1hCc0VYWlA5em1TTDd1T1UtejAzTl9hb3FFb1Q3LUVDbXVfVWRXV0JMcnBFSXVDRm1OUHp0YVZlRmZoeUY5NU5mUEpVc2ZfRURZMUVXRTIwUVJsRXV3RXVLU3VOUHhBLWt1UHF1cHlNU2tXNmQtMGhLU00zYUQ?oc=5",
       "published": "2026-12-04T06:28:20+00:00",
       "urgent": false,
@@ -3658,64 +3714,11 @@
       "published": "2026-11-21T03:29:55+00:00",
       "urgent": false,
       "title_hu": "Újra megnyílik az IP3-as út egy újabb 12 napos portugáliai útzár előtt – The Portugal News"
-    },
-    {
-      "id": "b2de0cf31913fe93b09b1049",
-      "title": "Audio interview| Cross-border regulatory compliance challenges in Europe: Trucking solutions - ET Auto",
-      "summary": "Audio interview| Cross-border regulatory compliance challenges in Europe: Trucking solutions ET Auto",
-      "country": "Lengyelország",
-      "category": "Határ",
-      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVEliUHVKMVZnMVhmZU9MUUNiemZqcllocWxnUTM4ZjI1VFBsU1QxaGd1XzB3YXc1LUlhWk9kRW1MTTU5X2psZW5JbmpCejlxdXMwTjVrUFBqdUVmSVdHMWlrQnFaX0hYMG5sXzRjQUhja19jMHg4ZmdpUVlsbEN6c0MxS0ZHMkxnR2U4R2xHblV5N2l1eThqTWZ1dVJrQmtaeEdNUEUwTHlGdk9QX0ctUmNSNjNhNnJ1ZXNZTGZBVDk3MHQ2cUI0MGd6YlpubVl5SW1z0gHOAUFVX3lxTE9pNFBValRFcmU4OXlWb2M0bjA0T3NCNUJ3YjJGc2d1cFNMR2JJLUtvS2E1SjE3Z3FUVXF5NHNIdE1TTDBtcEZfQUs2am55bmMwazNVMVc2VkJjNkNLZFh1c3dSc1JyOHJXb1ZMd1RSQk1YMlppRnU5NUpjaHhuaFFJT2RjODE3ZVJJcjlaeU5NNWJmakt6M3ZMRUpzd01KSzFiczZPM2ZoeEZwc2tpaFNHd2tUVzY0N1BXVU5JeHFteUxleGdSM3FQVzF1UlNB?oc=5",
-      "published": "2026-11-20T23:35:21+00:00",
-      "urgent": false,
-      "title_hu": "Hanginterjú| A határokon átnyúló szabályozási megfelelés kihívásai Európában: Közúti fuvarozási megoldások – ET Auto",
-      "summary_hu": "Hanginterjú| A határokon átnyúló szabályozási megfelelés kihívásai Európában: Közúti fuvarozási megoldások ET Auto"
-    },
-    {
-      "id": "97b759b527bfa1c3f77bee82",
-      "title": "Roadworks on A4 motorway: Road closure between Esch-sur-Alzette junction and Leudelange this weekend - RTL Today",
-      "summary": "Roadworks on A4 motorway: Road closure between Esch-sur-Alzette junction and Leudelange this weekend RTL Today",
-      "country": "Luxemburg",
-      "category": "Útlezárás",
-      "source": "Google News RSS – Luxemburg fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYXJzemNaRE1ZUk1XakFSZldVRWlKX3FhaWZaNHdEUTl4TldUa2wwSmxEY3NwdDhaNWlUXzRvYU9UM2R0UkRCU2V2Y0VKYmtQeGhEODlkWGM0cWpSeWhuZjFldExXTnRTcmFFVDFKbHhLVVE0WmJXcVp2ZmlIRVZqbU1wUFpsTjRsOHUxMlJEU2p0SXFNcDZMUGhXTWdod2VqSW96enNlWWtwaXM5Ym81V05vWnJUVjBDMW1fNFJ4TQ?oc=5",
-      "published": "2026-11-20T21:26:26+00:00",
-      "urgent": false,
-      "title_hu": "Útépítési munkálatok az A4-es autópályán: Útzár az Esch-sur-Alzette csomópont és Leudelange között ezen a hétvégén – RTL Today",
-      "summary_hu": "Útépítési munkálatok az A4-es autópályán: Útzár az Esch-sur-Alzette csomópont és Leudelange között ezen a hétvégén RTL Today"
-    },
-    {
-      "id": "9e6e1c8910ccceab7002809c",
-      "title": "The suspension of border crossings at the Estonian-Russian road border crossing points - Kriis.ee",
-      "summary": "The suspension of border crossings at the Estonian-Russian road border crossing points Kriis.ee",
-      "country": "EU",
-      "category": "Határ",
-      "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORjVja1BVZDZqeF9sQjFBUFlCVnpnTmpBa01iMFBOcVFPaTVjOGloektKd0plQlFoSkRyNk5iUU01MURtWXItajFadDVuWHpqa3BMamwzYkZFM2NuaWtDQ0l6LWk0ejJKazU1dDhoV3hXZWV0ZHZnSGZzTXNtTzNwbW0xQW5qTGV5Rk96VVdaaHZsZWJLUHNV?oc=5",
-      "published": "2026-11-20T18:59:02+00:00",
-      "urgent": false,
-      "title_hu": "Az észt–orosz közúti határátkelőhelyeken történő határátlépés felfüggesztése – Kriis.ee",
-      "summary_hu": "Az észt–orosz közúti határátkelőhelyeken történő határátlépés felfüggesztése Kriis.ee"
-    },
-    {
-      "id": "2e3d9b52892ac243dd515ce1",
-      "title": "IP3 reopens ahead of another 12-day road closure in Portugal - The Portugal News",
-      "summary": "IP3 reopens ahead of another 12-day road closure in Portugal The Portugal News",
-      "country": "Portugália",
-      "category": "Útlezárás",
-      "source": "Google News RSS – Portugália fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN2dKTmEtTDh6dV9GSHM5MUpiakNaeHpHMkI1UFM3WnNOWm9zYmtFTHQ2SWpHTHN2X2o1SjJZc3l3TEtpYjVkZi1RYUMxNmtqYk9vS21Jb1Q1T18zcXNsWF9jclV4RkhwSkhCR2xtNHlTMWJ6RFMxcWtFNDBUeTZJc0Y4REFDdzRyVVhfa28zU1dQVjRKRW0tNFB1VFNIT3ppM285bXBJNlU1RjlkRXpESlpZdm5vcHM?oc=5",
-      "published": "2026-11-20T18:56:09+00:00",
-      "urgent": false,
-      "title_hu": "Újra megnyílik az IP3-as út egy újabb 12 napos portugáliai útzár előtt – The Portugal News"
     }
   ],
-  "updated_at": "2026-12-13T22:56:31.333264+00:00",
-  "sources_ok": 33,
+  "updated_at": "2026-12-14T10:51:12.623245+00:00",
+  "sources_ok": 34,
   "sources_total": 34,
-  "sources_failed": [
-    "Google News RSS – Szlovákia fuvarozás"
-  ],
+  "sources_failed": [],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
