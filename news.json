@@ -1,6 +1,43 @@
 {
   "items": [
     {
+      "id": "675c538e75d4a8537a71f83b",
+      "title": "EU roadworthiness deal brings new roadside checks for Irish hauliers - HGV Ireland",
+      "summary": "EU roadworthiness deal brings new roadside checks for Irish hauliers HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVm55V3VRYTVrTm9lWUd0b0F2ekhOSnpOU05OdjR0VlhkZWMzenVNUDJpdWh3V25UNFl1Q2tpMmk3Q1NXbldqUkRwU0luQnp0ZFozVHlQQ0Rnb1pCRXo1MENwVXR1X3NYY184UFdoYVpUc3NIYTBjOVRubTZ2NHJodm5UblAydjRiaXE0MEhDaVBHWjZxcFY5dFFqSlA?oc=5",
+      "published": "2026-12-17T14:16:50+00:00",
+      "urgent": false,
+      "title_hu": "Az uniós műszaki alkalmassági megállapodás új közúti ellenőrzéseket vezet be az ír fuvarozók számára – HGV Ireland"
+    },
+    {
+      "id": "6d1d29294ee6dc22472fc8dc",
+      "title": "EU, Ukraine extend road transport agreement until March 2029 – European Commission - Interfax-Ukraine",
+      "summary": "EU, Ukraine extend road transport agreement until March 2029 – European Commission Interfax-Ukraine",
+      "country": "Szlovákia",
+      "category": "Egyéb",
+      "source": "Google News RSS – Szlovákia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45bDVPTXN6SWxaUnpGdnJtWVBsTHhRT2NiLWo1UXV6OG5SQjJRX0lTMDYxWkV1WVJULUw3c0g1WUJfaElhOE5wSWpYVlhSRE40WVFkVlNuUVlFYjdhbF96R2Mzd9IBaEFVX3lxTE8wWlN4Q0VQVE5Yd0tydi1pSmF2Z2RxVExQV1Z4M2FXNkV4VFFveEk4VHRzeDVRM3ExY2lnajBjMVp5YkgybEpsWnhGRVRtSE0wYzhiWVBMcm9MbWh2akpGOWphcUdzT2l2?oc=5",
+      "published": "2026-12-17T12:46:10+00:00",
+      "urgent": false,
+      "title_hu": "Az EU és Ukrajna 2029 márciusáig meghosszabbítja a közúti közlekedési megállapodást – Európai Bizottság – Interfax-Ukrajna",
+      "summary_hu": "Az EU és Ukrajna 2029 márciusáig meghosszabbítja a közúti közlekedési megállapodást – Európai Bizottság Interfax-Ukrajna"
+    },
+    {
+      "id": "b44593c5d9b4d0a1ecb7475d",
+      "title": "GEODIS and sennder Launch Electric Truck Corridor for Castrol - The EV Report",
+      "summary": "GEODIS and sennder Launch Electric Truck Corridor for Castrol The EV Report",
+      "country": "Németország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORzN5YWJVX3N1azFQbjVBM1dBakRLWEc4SC1SR3ZlLUFFR2VadmRFdEcwamFkOXg3dkd1aFNGdU51T2ZUUjVBRTI3R0tKQ3VHRkRzbkJUbG5TdDMzU1Y5VXBRTkVCNzdycW1NQW9WUkE0VTdBOXhBQU5WZ2ktOEtvSjVhWGtWQlBIMjJqaGhOcw?oc=5",
+      "published": "2026-12-17T11:46:14+00:00",
+      "urgent": false,
+      "title_hu": "A GEODIS és a sennder elindítja az elektromos teherautó-folyosót a Castrol számára – Az elektromos járművekről szóló jelentés"
+    },
+    {
       "id": "fcc1571742800168eae219af",
       "title": "Christmas truck driving bans – up to 79 consecutive hours without a break - trafficban.com",
       "summary": "Christmas truck driving bans – up to 79 consecutive hours without a break trafficban.com",
@@ -8,8 +45,9 @@
       "category": "Egyéb",
       "source": "Google News RSS – Ausztria fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8yYmxsZ3M3MndhQXphRW5HNkt5S2x5TFJGaTRITjM0LXp2dEZBQmpRUHJrbF9ncTJ3RW9NcElOMWZhRnFXNURFaktfallzLVB1MWc?oc=5",
-      "published": "2026-12-17T10:41:52+00:00",
-      "urgent": false
+      "published": "2026-12-17T10:41:02+00:00",
+      "urgent": false,
+      "title_hu": "Karácsonyi teherautó-forgalmi korlátozások – akár 79 egymást követő óra szünet nélkül – trafficban.com"
     },
     {
       "id": "99e7203451dfa9b66aea505d",
@@ -20,7 +58,9 @@
       "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNRFhfTVllQTlFUGtJNGJhbUVKUWNsT3QyV09qSXY1bV9sMmVUYjB6eV93bGlzQkVlczJhcUxaaklyMWtIb3VhNUpoUjBETEZBYXQwOE9BUDFXSklZa1Z1V2FITk5oa3NhMXJSeU9RZkZEbXNpOW55NDBYQmtXT1lWaEJxMFVMR01IakpHY3p5VnNMQ0VWWm52VktpUl9iSWg5MGxoNGcyRU1Vb3l3VG9HNExManVSeHNqbnY5ekpBT3ZzM2J4R2dFMGtVV0JWbXl3bEVvNXlCdlM3ZG43SHhtc0sxZEplMHNCMVE?oc=5",
       "published": "2026-12-17T10:23:50+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "A DX felvásárolja a Countrywide Freight-et, kiegészítve az Egyesült Királyság–Írország közötti logisztikai és vámügyi szolgáltatásokat: 5 telephely összehasonlítása – NewsCord",
+      "summary_hu": "A DX felvásárolja a Countrywide Freight-et, kiegészítve az Egyesült Királyság–Írország közötti logisztikai és vámügyi szolgáltatásokat: 5 telephely összehasonlítva NewsCord"
     },
     {
       "id": "076606db712bb690c259805b",
@@ -31,7 +71,8 @@
       "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOX2RJX3ZtamNQV3N3a1ZzVmE0RnJXSXNWUTNWcW9NX2tMTHplME5oM2hLV3pmdGVhYTg3WlVTNzV4enRjaFU5UEUweXBUbEN2Wnc1RHhiQkR1WjFSUFA2S3FyVld1d3k1eEMwczRGUFJ1UDdkNDByZF9VaDVVekxxdV9ua0RtTkhScUhYaV9vRHl0RHd3dGxOM1hYMDROMnRJN3poU2NXdkR1MC1lRGdrNFBuQTVjUQ?oc=5",
       "published": "2026-12-17T10:02:16+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "A francia autópályadíjak emelkedése átlagosan 2,5%-ra korlátozódik 2027-ben – The Connexion"
     },
     {
       "id": "960319e326c55b450c3c32fb",
@@ -42,7 +83,8 @@
       "source": "Google News RSS – Málta fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNaXE5NzQ4dEl0SkhWbjgyM2JqMnI0QmstMVNJcVNudlZadE83OXhjVmczOEJSMGVlMDRwSFVKLTNKQWF2Y3d5TTRXY01UcEd6T1VCdF9iYzNFczV0V2ZSZ3BZYkxPNGxBVVVMSUxTN21tRjFubzJGdnBKLWlfaUV2Nk91dWljQTJiZXhkQm9yNy13SDRPQVl5cG96Q1pWQQ?oc=5",
       "published": "2026-12-17T09:41:00+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "A Parti út lezárása miatt dugóba kerültek az autósok Szent Pál-öbölben – Times of Malta"
     },
     {
       "id": "e9f5988ce9d13e002a743970",
@@ -64,7 +106,20 @@
       "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbkh6YXRNVllfNERocEVaV1cxdHQ1VjRtMWtxX3dWNDhycXFDazFmSHZkZVFEeFRLdDJTYnBWLS1DUnFna0ZfZmc0SUpNdHFEY0xuRGxEQzdKQ2hBY3VzSWcwX1RtSEN5cDNiVlA4YXNmWFFUZ1otalE0Qnk4YkJkRGl3d0hYZFF1T0JYbl83WDN0b0t6ZjM3RjdPXzktUdIBmgFBVV95cUxPQS15U0E3RXVEcXdXcllwQXZ0T0dSa1lnNFlnaG5TLVZCaUJSN1pJdHZacGhIQkFxek1BUWhDaWZpZHZxcjU3U0pYXzNZalVxTlZRMF9TOFJBb1lyMjZWWG1YaWlleXJGSHI0TzB4aU1YMnVzaFdtMGFrdEZPZWNfdEFwQk1xSWdrUkVBbXNkNk9DU3BXODNOcmJn?oc=5",
       "published": "2026-12-17T08:48:00+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Lengyelország korlátozza az ukrán közúti árufuvarozási engedélyeket – The New Voice of Ukraine"
+    },
+    {
+      "id": "587c9fe83fdc0e6e398cdc31",
+      "title": "European Clean Truck Alliance welcomes breakthrough on truck weight limits - HGV Ireland",
+      "summary": "European Clean Truck Alliance welcomes breakthrough on truck weight limits HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdHk2cVZpR2xuVE9Dc1F1MWY4dTdaSlF0UXJLNDJKUjc4alNmUmg2VnNtNVBTMEJEbVBvaE03VWxJWjB3clVoWHd5NTN0ZXlXdU5kLVRvRklLUXpDWnVpTi1jR3RNdnpCS2JQallUN3BQNUZPNGRzUU9MekF4akRLNTYydVc1TVBIRFFOTXFwRTdrODBqcm5NVkUyS09FeUR4YlpTRg?oc=5",
+      "published": "2026-12-17T08:15:46+00:00",
+      "urgent": false,
+      "title_hu": "Az Európai Tiszta Teherautók Szövetsége üdvözli az áttörést a teherautók tömegkorlátozása terén – HGV Ireland"
     },
     {
       "id": "15d1ed2ee47363fafec0ac48",
@@ -75,17 +130,6 @@
       "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWUdyRklvQ01sRTl4NTkybkM4eTdJNTlya21oTDFPOVBkRDFMdmZta3JBZjh0azhYMlFZcUNYaE0taFYxSVhybU12NWQ4Q3NlbDZZRS1JY294M0VmMXRHcEdHLWJkT1lqM1kzQ0ZPcEJLUUNxcm9GOGV4ZHN6M0JFS1pGSkFuTlNTSFQtRE9JeEI?oc=5",
       "published": "2026-12-17T08:00:03+00:00",
-      "urgent": false
-    },
-    {
-      "id": "587c9fe83fdc0e6e398cdc31",
-      "title": "European Clean Truck Alliance welcomes breakthrough on truck weight limits - HGV Ireland",
-      "summary": "European Clean Truck Alliance welcomes breakthrough on truck weight limits HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQdHk2cVZpR2xuVE9Dc1F1MWY4dTdaSlF0UXJLNDJKUjc4alNmUmg2VnNtNVBTMEJEbVBvaE03VWxJWjB3clVoWHd5NTN0ZXlXdU5kLVRvRklLUXpDWnVpTi1jR3RNdnpCS2JQallUN3BQNUZPNGRzUU9MekF4akRLNTYydVc1TVBIRFFOTXFwRTdrODBqcm5NVkUyS09FeUR4YlpTRg?oc=5",
-      "published": "2026-12-17T07:25:32+00:00",
       "urgent": false
     },
     {
@@ -275,9 +319,9 @@
       "id": "41066463df00e132f1858305",
       "title": "Tata Motors-Owned Iveco Wins 280-Truck Order from PIMK - Maritime Gateway",
       "summary": "Tata Motors-Owned Iveco Wins 280-Truck Order from PIMK Maritime Gateway",
-      "country": "Bulgária",
+      "country": "Németország",
       "category": "Egyéb",
-      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zb2FTMWhncTl4eWhYNkNjVjlld3otMEdqaEl4U2lVQnBYMm5Gei11ei03OExvUTlWbzFLempqU1Y0Sk81SkJ3NDUyWlBtSU44LWhRQm9qbWEtWktCX3VWYXROWkNvY3QybWNr?oc=5",
       "published": "2026-12-16T00:50:00+00:00",
       "urgent": false
@@ -1375,18 +1419,6 @@
       "title_hu": "A litván hatóságok megállítottak egy teherautót, amelyben 120 migránst zsúfoltak össze Lettországból – LRT"
     },
     {
-      "id": "8f05883ce35b460a046c7875",
-      "title": "Lithuanian police intercept lorry carrying 120 migrants from Latvia - Baltic News Network",
-      "summary": "Lithuanian police intercept lorry carrying 120 migrants from Latvia Baltic News Network",
-      "country": "EU",
-      "category": "Egyéb",
-      "source": "Google News RSS – Lettország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbGFzRnhGMmQ4aVViMTdSZTFGUVdNR2xOdG5JMnNzanFJRl92UzJsRnlvUTZmUnQyWFc0bTNpaUMyWXFXUjNkTE9pVVhQUHpHM0dUMUVVT29TTlRiSmU5bHBudW9kUHN0eEJ0X3ZyeFVoZ1hmczhjWFZISDFVWlJqNVhCS3VyZ2lQQTctRWpOX3ZuVFh1TE84UUhHOThlQmo3ZmhQcQ?oc=5",
-      "published": "2026-12-09T12:25:26+00:00",
-      "urgent": false,
-      "title_hu": "A litván rendőrség feltartóztatott egy 120 migránst szállító teherautót Lettországból – Baltic News Network"
-    },
-    {
       "id": "2928c6dfb87487053526d700",
       "title": "Lithuania Detains Truck Carrying 120 Migrants - REFORM.news",
       "summary": "Lithuania Detains Truck Carrying 120 Migrants REFORM.news",
@@ -1460,6 +1492,18 @@
       "published": "2026-12-09T08:14:56+00:00",
       "urgent": false,
       "title_hu": "A haszongépjármű-műhelyek a diagnosztikára összpontosítanak, ahogy közeleg a határidő – Írország, nehéz tehergépjárművek"
+    },
+    {
+      "id": "8f05883ce35b460a046c7875",
+      "title": "Lithuanian police intercept lorry carrying 120 migrants from Latvia - BNN — Baltic News Network",
+      "summary": "Lithuanian police intercept lorry carrying 120 migrants from Latvia BNN — Baltic News Network",
+      "country": "EU",
+      "category": "Egyéb",
+      "source": "Google News RSS – Lettország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbGFzRnhGMmQ4aVViMTdSZTFGUVdNR2xOdG5JMnNzanFJRl92UzJsRnlvUTZmUnQyWFc0bTNpaUMyWXFXUjNkTE9pVVhQUHpHM0dUMUVVT29TTlRiSmU5bHBudW9kUHN0eEJ0X3ZyeFVoZ1hmczhjWFZISDFVWlJqNVhCS3VyZ2lQQTctRWpOX3ZuVFh1TE84UUhHOThlQmo3ZmhQcQ?oc=5",
+      "published": "2026-12-09T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "A litván rendőrség feltartóztatott egy 120 migránst szállító teherautót Lettországból – Baltic News Network"
     },
     {
       "id": "66dc942eb013500dfeeda249",
@@ -1837,7 +1881,7 @@
       "category": "Határ",
       "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWHk1YTJGZ05rSlBPa1dXVkVIUmVkcU1BUEtKcGthYUo4Sy1mcGN3cEttcjZMeng2TjJBRE5MLWNER2hZck85U0txZDRJQjlJZW16U0UzclZWUHdYZUVUamw3R3djV2FZWGM4VGVhQVRxQ2tuUnRuNHczU1I0MTlZTFIwWjE2NWMtQW9YUlNycnRVbGpOOTRmMktmbDNGbVFmaFlv?oc=5",
-      "published": "2026-12-07T08:18:52+00:00",
+      "published": "2026-12-07T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Nagy tehergépjármű-forgalom a kapitan andreevói és a leszovói határátkelőhelyeken – БНР Новини"
     },
@@ -3627,48 +3671,14 @@
       "published": "2026-11-26T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Az Európai Közúti Biztonsági Charta kiemeli a tehergépjárművek biztonságosabbá tételének módjait – HGV Ireland"
-    },
-    {
-      "id": "0ad84baa688c32d18e8d4737",
-      "title": "Screwfix launches 30-minute Sprint delivery in Ireland with Gophr - HGV Ireland",
-      "summary": "Screwfix launches 30-minute Sprint delivery in Ireland with Gophr HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNSEVoM01DdnRiN3VNR0pkU3FERm81M2IybG9QSkczcDE0X3BpOXBQWEEzdWlSR0pVZE91ZDV1NHVIeU5tOXpuMV9xajNJTk9helR2ZlRJWUlNOVRCNnVqTkpGTXZ6U1lrN0dnNW5YQ3EzNFllNm1xVkR0ZXhzam5tUHJrRF9uLWt6bUNWS3h0ZzMtajQxS1FVdQ?oc=5",
-      "published": "2026-11-26T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A Screwfix elindítja a 30 perces Sprint kiszállítást Írországban a Gophrrel – HGV Ireland"
-    },
-    {
-      "id": "9993a45311b319abd68a635a",
-      "title": "One Million Rubles per Truck: Supply Costs to Occupied Crimea Quadruple Amid Ukrainian Drone Attacks - UNITED24 Media",
-      "summary": "One Million Rubles per Truck: Supply Costs to Occupied Crimea Quadruple Amid Ukrainian Drone Attacks UNITED24 Media",
-      "country": "Oroszország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQTGdFYXJlUmVSQ2dIR2xfMUZXWDhBVlJnOE1QTy1QVkdaNFJkZnJYZTg0MkJldWJvOHZBX29BWDhaR3lsRUxqb0J5V1IwRi0tWXZiTHVrTzBhRzhMcUNtVDRjQkNKYlFmb09hQzZiYXVXQ1dYUTVVYU96UEl0RFlPQlJpYVBmQ2JfS3lIQ3RCU2xGcGRfZHprZ1dQZkFBaGpVQ25vRFhVOV9ua1dzXzE1QkN0ZGYwaGtRWkt5ME1PNlFVMG10SmE1NFpGZmlDT3Z3My1CR3NhbXpROGU2R2Nz?oc=5",
-      "published": "2026-11-26T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Egymillió rubel teherautónként: a megszállt Krímbe irányuló szállítások költségei megnégyszereződtek az ukrán dróntámadások miatt – UNITED24 Media",
-      "summary_hu": "Egy millió rubel teherautónként: A megszállt Krímbe irányuló szállítások költségei megnégyszereződtek az ukrán dróntámadások miatt UNITED24 Media"
-    },
-    {
-      "id": "9f652cf9cb7269c701d31000",
-      "title": "Spirii to Manage H.Essers Electric Truck Charging - Wisevoter",
-      "summary": "Spirii to Manage H.Essers Electric Truck Charging Wisevoter",
-      "country": "Belgium",
-      "category": "Egyéb",
-      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPV2hBZmktdklpejV4UEFHTkVUaC1Ic0RtcHZuVldrcTh2U0tFQklkT1BjWnJJcFhWQmdmZFgxc25wQU9xR2tXemE3Q3RYX3g1LTNhMEFFd0dZX3FkLUlVR0x4MmtUSFBxV1lTa1RZLVUzYjJnenBzSk5RUWxVUEJRQmMtWDF2NmxzRENyRQ?oc=5",
-      "published": "2026-11-26T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A Spirii kezeli a H.Essers elektromos teherautóinak töltését – Wisevoter"
     }
   ],
-  "updated_at": "2026-12-17T11:03:36.067777+00:00",
-  "sources_ok": 34,
+  "updated_at": "2026-12-17T17:15:33.789412+00:00",
+  "sources_ok": 32,
   "sources_total": 34,
-  "sources_failed": [],
+  "sources_failed": [
+    "Google News RSS – Horvátország fuvarozás",
+    "Google News RSS – Lengyelország fuvarozás"
+  ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
