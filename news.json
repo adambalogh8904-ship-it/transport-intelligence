@@ -1,12 +1,25 @@
 {
   "items": [
     {
+      "id": "5fb44b16ca17fdb197357c2e",
+      "title": "From One Truck to 6,500: Lithuanian Logistics Company Girteka Turns 30 - Argophilia Travel News",
+      "summary": "From One Truck to 6,500: Lithuanian Logistics Company Girteka Turns 30 Argophilia Travel News",
+      "country": "Litvánia",
+      "category": "Egyéb",
+      "source": "Google News RSS – Litvánia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNU3JZcEp0ZUZTMHBrVVV2dXNyOEZ6VHFkbmFfVm9iNFpSU2RWLUE5YW53dGN6SVlkWVhZMEtjSUV2NXptdWRVNS1yb2NlRG95dlBHaGVHdExia2JRcEIxSE9lZXNhRXE1VTl3LUMzT2RXeDM5cVBMMkZMbnBGcldzNzBR0gGHAUFVX3lxTE5VZGJ0LUwtY25NNWVEelVxRm9oQ1h6SmJzYTd3bHVzR0MzMmtTX3NkYk9rbEhjd0hpYy14QWNPRF9XNENoMmlfWkZyNEdGSmYtd01ROGhQVkVOdUpBYjU5Qm5UV1RLSm1ZRnE3ZVBFWE5aQ3h6Y09xdGJET1NXbXVZb1U2RVh2VQ?oc=5",
+      "published": "2026-12-17T20:18:21+00:00",
+      "urgent": false,
+      "title_hu": "Egy teherautótól 6500-ig: 30 éves a litván Girteka logisztikai vállalat – Argophilia Travel News",
+      "summary_hu": "Egy teherautótól 6500-ig: a litván Girteka logisztikai vállalat 30 éves lesz – Argophilia Travel News"
+    },
+    {
       "id": "e79ddb05ab436d2b50b2a7a3",
       "title": "EU and Ukraine Extend Permit-Free Road Transport Until 2029 - Oj - Odessa Journal",
       "summary": "EU and Ukraine Extend Permit-Free Road Transport Until 2029 - Oj Odessa Journal",
-      "country": "Szlovákia",
+      "country": "Oroszország",
       "category": "Engedély",
-      "source": "Google News RSS – Szlovákia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZDk3LVFvV0hWZ2VLcmg2cEhRWmtrWGl6T0dtcERVQU1FUU1pampPTHlhSlQ4cERwSk1zbzBUczNkQnU5WTFVYjFPU1hlbE5uQUN3QlhpQU5JSGw2T3piRjN5T3NialJEbm41dnFqVmE3RDJmRTNFbmZIMlMzLWdySS1TeDJwdWtoQzNXOVZQaThHVlhfVFBTVWFWblNEMzFjcjdVU283SQ?oc=5",
       "published": "2026-12-17T19:11:13+00:00",
       "urgent": false,
@@ -28,9 +41,9 @@
       "id": "58f0dbd1db25bb31cd2136b0",
       "title": "Ukraine-EU trucking agreement renewed for two years as Black Sea remains blocked - The Kyiv Independent",
       "summary": "Ukraine-EU trucking agreement renewed for two years as Black Sea remains blocked The Kyiv Independent",
-      "country": "Oroszország",
+      "country": "Lengyelország",
       "category": "Egyéb",
-      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNEdEU1c3S0Q3dUVSb2R0MTRrcnBiMTBsZnZBbXViWVd4QzN0ZF9rNmctckRYcXZKay1UN3NTRGZ5bnZyajliVzhILU01Y19ZY29PU2NtMlN1a0FOc0VIakxkWkZmM3VneDJpT1dfaU9iVnVYUkJuMjJmUXpqUTIwTVNoRlUzc19EYy1tcDFkTkJoMmN4RlFRQnhGQlZibGN3YlFqMEFSRC1xRjZEakE?oc=5",
       "published": "2026-12-17T16:02:16+00:00",
       "urgent": false,
@@ -72,6 +85,18 @@
       "published": "2026-12-17T14:16:50+00:00",
       "urgent": false,
       "title_hu": "Az uniós műszaki alkalmassági megállapodás új közúti ellenőrzéseket vezet be az ír fuvarozók számára – HGV Ireland"
+    },
+    {
+      "id": "42cd96273f996078baba9a34",
+      "title": "European road freight rates hit record highs as diesel costs rise 27% - Hortidaily",
+      "summary": "European road freight rates hit record highs as diesel costs rise 27% Hortidaily",
+      "country": "Franciaország",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTDdweWZQWlV4RG9haTcyRzhuUFRBU3BVbmdGNTFuVnl0ZW5JUjMzb0IxZmVmNmxld28zZTFBUHFDZjcyMzB1WXpxU3FGemJSYi1qcnVsM2REMThHZElhNVZtekR4bkhIaFFpdHZNTXEwaGFlZ1AtbGJMOHVHeC04OEx0U0F1clR6NWNYeDctck5oRXdGTm5vclVxLTZ5SzdsMTdvNFN1ak1xSTFyeXcwTVhR?oc=5",
+      "published": "2026-12-17T13:26:15+00:00",
+      "urgent": false,
+      "title_hu": "A dízel árának 27%-os emelkedése rekordmagasságba emelte az európai közúti fuvarozási díjakat – Hortidaily"
     },
     {
       "id": "6d1d29294ee6dc22472fc8dc",
@@ -390,7 +415,8 @@
       "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zb2FTMWhncTl4eWhYNkNjVjlld3otMEdqaEl4U2lVQnBYMm5Gei11ei03OExvUTlWbzFLempqU1Y0Sk81SkJ3NDUyWlBtSU44LWhRQm9qbWEtWktCX3VWYXROWkNvY3QybWNr?oc=5",
       "published": "2026-12-16T00:50:00+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "A Tata Motors tulajdonában lévő Iveco 280 teherautóra szóló megrendelést kapott a PIMK-től – Maritime Gateway"
     },
     {
       "id": "18973f0c5642327b89c2d195",
@@ -449,7 +475,9 @@
       "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM1ZBdWpMZUhoWjZCRl95U21sdGw4MmViek1vaFhiTDNpRC1WczJ6ZWhTMTk1VllybDNGRVMyU3RGVi1iSkNkR250RmQzX2swTkxtTWk3YTJLZHJyYnhRUDV1YV9VenhkQksxSFJCMkdsN3lDOHNQeDVxYXVkRnJXR3NCR0lWRllSSUxFZ2Z2cVlrUEFWaF9oV010UjQxRGFhckNQdXZMOENkaHVuM3lFNzlvblU?oc=5",
       "published": "2026-12-15T15:05:48+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Az Európai Parlament plenáris ülése megerősítette a járművek dekarbonizációjával kapcsolatos pragmatikus irányváltást – IRU | Nemzetközi Közúti Szállítmányozási Szervezet",
+      "summary_hu": "Az Európai Parlament plenáris ülése megerősíti a pragmatikus irányváltást a járművek dekarbonizációja terén IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
     },
     {
       "id": "362a994c6d5498524643c129",
@@ -460,7 +488,8 @@
       "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQb3E5UGhWdEZNT2NDRVItMnRmZW9VOGtFUXVFVmdwdDFweUxsS1ZhR1V2MG9ZT29xWXJSUlBsRFpMNFdXSXBhUGFWbDZucUtQSktPQU5FTjdJc3luNUxIOEJBdEJYRE5pOElydGg5V2hEcEw4eE52WXpZdzF3WlZJU0FjRWQtbkhuX1NTa0NwNVRfa1VhdHVlM05FMG5HdkptSE1ZYtIBqgFBVV95cUxPR25KUmRweHA2b2RlVDZBTHZjM01GYmlmSjBWVnVaUHFfMFl5T0tieWJNY083NWJUUUdBTEg2SjY3M2tpQVJOVnF4U0dHWl84b0tyal85am9WQVREYTVUUXhmLURxajM3cWd3c3kzRUhocngwWTBydExqSzhLdUJKcTBFYmNySndFY3BQMVB2Qjc1MEoyUkNmcVNiNlFxM1h4cDVHZS14d2o2Zw?oc=5",
       "published": "2026-12-15T15:00:38+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "A spanyolországi és portugáliai közúti árufuvarozás 22,300 milliárd eurós bevételt hoz – Demócrata"
     },
     {
       "id": "b841d809b42428741cfe8773",
@@ -471,7 +500,8 @@
       "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNalJvM05WbUhpMkhqTElKUTc3SnhrY3F6WlBHRWd2cVM4bGpVdGtVRnhvWkY3NnpCOWJ6aVFDMThMUmFQR2xwMDRHQmFzTGdkek9PWWFsSUc4Z25Eem9pRnpiampmZzVDNVBnNzJiVG5WVDFQaUswbWdFYkJSM2ZEMHgyNnVsNGFGbWhVdw?oc=5",
       "published": "2026-12-15T14:36:00+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Az Indiana állambeli rendőrség megnyitotta a jelentkezést az útdíjas útszakaszok felügyeleti központjában dolgozó regionális diszpécseri állásra – KPCNews"
     },
     {
       "id": "532113b320246097f5986cd4",
@@ -482,7 +512,8 @@
       "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxORVRaR2EyLVh6al9oZ0xDaUpnMERpQU9QckVXS01ZSW1POEJ0enc4S2JPcUJXXzk4MDl2SzZTTnJOSXliME4tSVd1amZjaGZZTzRfejhENHJheUZHT2phVS1Cd1lIN24wWFBfYUxSdjBkOS01cTRDSWRHb3Q4cWU3RTBfRktGeDFtVVVTVFB2b3Fyai03U3FDTVdOODhjSjlRV2VHa2hSSW1CYTVfcXl1TmI4cmdsXzZJUV9WRlV0dzFmSF8ydW96VE1PaEpCZFZCTy1xZW1lQzZ3ZEpaNDVvZTVDMWQxZXJhcHJhcU1yUW9oWE1pRFE?oc=5",
       "published": "2026-12-15T14:26:00+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "A Milence új teherautó-töltőparkot nyitott Frankfurt (Oder) városában – Fuel Cells Works"
     },
     {
       "id": "3d8bbe7511d05970daf91d4b",
@@ -493,7 +524,8 @@
       "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb2pURXVhcjAtTllCYUJWdmtiTDhocnRLNWhGZmNpTklpQjV4aDBMWjBIdExUM0NpbWVnZUp1elptNGFOVWx2MUdqRWM3R1JzREdHNjJTaG82elBKdUd0cUZES2NCM003Z2ItU0V5VURwSFJHbmxmcXVfdW1KaXZ0bktsZUluV1JxMVFnamFYVUE3YkcxeW9Ua3U1VFNtUQ?oc=5",
       "published": "2026-12-15T13:00:00+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "A Milence teherautó-töltőparkot nyit a német–lengyel határ közelében – electrive.com"
     },
     {
       "id": "c4dc6958cd64b772c231eea1",
@@ -584,12 +616,25 @@
       "urgent": false
     },
     {
+      "id": "d5ac6724eaa2ffef430a04b7",
+      "title": "Amazon to receive more than 50 Mercedes-Benz eActros 600 electric trucks in Germany - Daimler Truck",
+      "summary": "Amazon to receive more than 50 Mercedes-Benz eActros 600 electric trucks in Germany Daimler Truck",
+      "country": "Németország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRVNYSWdNZklrb1h1Qm9MRXRIamFfRVZsLXB5bmpSODVPX2plcUtTZXVaTW1jeEJqNzVDblRkSzNCNEJremNXbEdsV2NZZ0huS0tPWVNVWkVZME9SU1cyMGxyQkhqd1NYc1FBQWdlYnVUTjlObU9tYTZlOVd1S3B5NFVMWWZocmhES2FramM3VFJSNlFKUXNpSXZibU9WRUdhbjk0eFNhdlB1bTB4ejZRcTBKVmlmR2l4empCd0twWVFXVzZOMl9pR0NnWFNnNXhBbEhHdXdHOTdMclJNRFhj?oc=5",
+      "published": "2026-12-15T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Az Amazon több mint 50 Mercedes-Benz eActros 600 elektromos teherautót kap Németországban – Daimler Truck",
+      "summary_hu": "Az Amazon több mint 50 Mercedes-Benz eActros 600 elektromos teherautót kap Németországban Daimler Truck"
+    },
+    {
       "id": "e51a2125816c49c720403714",
       "title": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - БНР Новини",
       "summary": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings БНР Новини",
-      "country": "Szerbia",
+      "country": "Románia",
       "category": "Határ",
-      "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUZUekZ3dXJjTjZUVEJGbFpVYkdhcS1aM19EcjhCbGdlUmNrbm1adjNJYkRqNnZjeWZxc3lrcXp3UXY0TFlLVW41SVNpS29CdkpYMFlXc21iR2tqWjBxS0JCbUhOZk43eEFRbnhuY041QlpZM3lOY2N6STg0UXdtRFZwZ1VmdnV0WnBPNDE4WVBGblFURk9JWkliSm4zVlY2TlR3?oc=5",
       "published": "2026-12-15T07:27:06+00:00",
       "urgent": false,
@@ -1572,19 +1617,6 @@
       "title_hu": "Litvánia feltartóztatott egy 120 migránst szállító teherautót – REFORM.news"
     },
     {
-      "id": "66dc942eb013500dfeeda249",
-      "title": "An open mindset: CEVA Logistics’ decarbonisation playbook - IRU | World Road Transport Organisation",
-      "summary": "An open mindset: CEVA Logistics’ decarbonisation playbook IRU | World Road Transport Organisation",
-      "country": "Bosznia-Hercegovina",
-      "category": "Egyéb",
-      "source": "Google News RSS – Bosznia-Hercegovina fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemlGRi1JRDgzaVBseXlIOGpZV0VHdlZtV29CaURzQVNQWktQU1Z0dnI2NzRsQk1DUkJFM3picWUzT002M19TWU81bTlqX08zaU92YWJzTEtNSTdRNGFKOTA3NXZ6NXhHWVVhcmUzYjVHUkRyRlJLZFJtckRrZFlya2h1RWtTejFGTlZjZ2VTZ3RjeGhJWWQtaktHVFI?oc=5",
-      "published": "2026-12-09T07:54:13+00:00",
-      "urgent": false,
-      "title_hu": "Nyitott gondolkodásmód: a CEVA Logistics dekarbonizációs kézikönyve – IRU | Nemzetközi Közúti Szállítmányozási Szövetség",
-      "summary_hu": "Nyitott gondolkodásmód: A CEVA Logistics dekarbonizációs kézikönyve IRU | Nemzetközi Közúti Szállítmányozási Szövetség"
-    },
-    {
       "id": "d75c165d4fdc80fe6f764ca2",
       "title": "Could former HGV drivers help solve Ireland’s recruitment crisis? - HGV Ireland",
       "summary": "Could former HGV drivers help solve Ireland’s recruitment crisis? HGV Ireland",
@@ -1777,6 +1809,19 @@
       "published": "2026-12-08T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Meghalt egy sofőr, miután rossz irányban haladva összeütközött egy teherautóval a 401-es autópályán – CTV News"
+    },
+    {
+      "id": "66dc942eb013500dfeeda249",
+      "title": "An open mindset: CEVA Logistics’ decarbonisation playbook - IRU | World Road Transport Organisation",
+      "summary": "An open mindset: CEVA Logistics’ decarbonisation playbook IRU | World Road Transport Organisation",
+      "country": "Bosznia-Hercegovina",
+      "category": "Egyéb",
+      "source": "Google News RSS – Bosznia-Hercegovina fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemlGRi1JRDgzaVBseXlIOGpZV0VHdlZtV29CaURzQVNQWktQU1Z0dnI2NzRsQk1DUkJFM3picWUzT002M19TWU81bTlqX08zaU92YWJzTEtNSTdRNGFKOTA3NXZ6NXhHWVVhcmUzYjVHUkRyRlJLZFJtckRrZFlya2h1RWtTejFGTlZjZ2VTZ3RjeGhJWWQtaktHVFI?oc=5",
+      "published": "2026-12-08T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Nyitott gondolkodásmód: a CEVA Logistics dekarbonizációs kézikönyve – IRU | Nemzetközi Közúti Szállítmányozási Szövetség",
+      "summary_hu": "Nyitott gondolkodásmód: A CEVA Logistics dekarbonizációs kézikönyve IRU | Nemzetközi Közúti Szállítmányozási Szövetség"
     },
     {
       "id": "a9d0e42ce7d23602620f837c",
@@ -2147,18 +2192,6 @@
       "title_hu": "Teherautó-sofőrök blokkolják az N4-es utat a Lebombo-határnál tapasztalható késedelmek miatt – Wisevoter"
     },
     {
-      "id": "d55c278daafe3b202ab6fecb",
-      "title": "Zero-emission trucks put to the test - IRU | World Road Transport Organisation",
-      "summary": "Zero-emission trucks put to the test IRU | World Road Transport Organisation",
-      "country": "Franciaország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TWVlkTEotMW1hSzNzZjdueU1Yajc1VFJyb0NGQlRQbmFmbGxYbEE2ZmZBa3Y2cUt3ZXRyYmtmcnlZRmVBUUZjQXZnWUlCN0FrQm1aVFJfc2NCbTgwSzZ2MzFUZUZUVXVzZmdtb2pCV0N5U1E0bHZrVHk0ZjJPZw?oc=5",
-      "published": "2026-12-05T10:30:14+00:00",
-      "urgent": false,
-      "title_hu": "Kibocsátásmentes tehergépjárművek tesztelése – IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
-    },
-    {
       "id": "266276313f82b64a4f34a4eb",
       "title": "Ireland needs a road safety commissioner to tackle troubling death toll, says TD - The Irish Sun",
       "summary": "Ireland needs a road safety commissioner to tackle troubling death toll, says TD The Irish Sun",
@@ -2330,6 +2363,18 @@
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbGFmSGJDNUJfcGFZS1FjcG02Sy0wMGN0N19LWk53T1RrZ1N3dUQzSTRISlV0M0RmMU4wdnhJV2pLSGRrOEU4RTJrdndZUldzZmYwX3ZLNkMzYU9rRWZUaEZRSlcwUmNCYWFsTXpBSXU1cjJwUmRyRTJ6NkFPT0s3OWVMRjhSZEVVYTc0MVhwUUl4T1R3WWJMWGxRbTNua1MyR0NEaWtRVy15YnB3?oc=5",
       "published": "2026-12-04T08:00:00+00:00",
       "urgent": false
+    },
+    {
+      "id": "d55c278daafe3b202ab6fecb",
+      "title": "Zero-emission trucks put to the test - IRU | World Road Transport Organisation",
+      "summary": "Zero-emission trucks put to the test IRU | World Road Transport Organisation",
+      "country": "Franciaország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5TWVlkTEotMW1hSzNzZjdueU1Yajc1VFJyb0NGQlRQbmFmbGxYbEE2ZmZBa3Y2cUt3ZXRyYmtmcnlZRmVBUUZjQXZnWUlCN0FrQm1aVFJfc2NCbTgwSzZ2MzFUZUZUVXVzZmdtb2pCV0N5U1E0bHZrVHk0ZjJPZw?oc=5",
+      "published": "2026-12-04T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Kibocsátásmentes tehergépjárművek tesztelése – IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
     },
     {
       "id": "00c9c8062ca4fbb19d4ee840",
@@ -3567,19 +3612,6 @@
       "title_hu": "Az új euromatrica-irányelv felülvizsgálja a tehergépjárművek CO2-kibocsátási osztályait – TrasportoEuropa"
     },
     {
-      "id": "d5ac6724eaa2ffef430a04b7",
-      "title": "Amazon to receive more than 50 Mercedes-Benz eActros 600 electric trucks in Germany - Daimler Truck",
-      "summary": "Amazon to receive more than 50 Mercedes-Benz eActros 600 electric trucks in Germany Daimler Truck",
-      "country": "Németország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQRVNYSWdNZklrb1h1Qm9MRXRIamFfRVZsLXB5bmpSODVPX2plcUtTZXVaTW1jeEJqNzVDblRkSzNCNEJremNXbEdsV2NZZ0huS0tPWVNVWkVZME9SU1cyMGxyQkhqd1NYc1FBQWdlYnVUTjlObU9tYTZlOVd1S3B5NFVMWWZocmhES2FramM3VFJSNlFKUXNpSXZibU9WRUdhbjk0eFNhdlB1bTB4ejZRcTBKVmlmR2l4empCd0twWVFXVzZOMl9pR0NnWFNnNXhBbEhHdXdHOTdMclJNRFhj?oc=5",
-      "published": "2026-11-27T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Az Amazon több mint 50 Mercedes-Benz eActros 600 elektromos teherautót kap Németországban – Daimler Truck",
-      "summary_hu": "Az Amazon több mint 50 Mercedes-Benz eActros 600 elektromos teherautót kap Németországban Daimler Truck"
-    },
-    {
       "id": "e7bf5b448fac04d33fa8efab",
       "title": "France publishes guide on indexing road transport prices to energy costs - energynews.pro",
       "summary": "France publishes guide on indexing road transport prices to energy costs energynews.pro",
@@ -3650,39 +3682,11 @@
       "published": "2026-11-27T04:02:00+00:00",
       "urgent": false,
       "title_hu": "Változások a litván vízumokkal kapcsolatban: Amit az afrikai kamionsofőröknek tudniuk kell – SA Trucker"
-    },
-    {
-      "id": "398c83093a0970f943997ef2",
-      "title": "Open Source Tool Estimates European Electric Truck Charging Infrastructure Investment Costs - Bioengineer.org",
-      "summary": "Open Source Tool Estimates European Electric Truck Charging Infrastructure Investment Costs Bioengineer.org",
-      "country": "Olaszország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVzNJcEJvc05DMFdBTkJWSWhkcEloVVJRQXBtNjNlQ2t4b0wwWk82eUpWa0x3WlZ5U1VOZ0FGeGdsX3AzNkJuYXBxTFdRc2JONng5U0VUT2hDMWJya1dubWlEVHNEeGk3M2ZLLVNPZ1NJSkVQb05lWWNUNUJCbEhDUzh0OVREdUl2WGNNUEN3MjREb21qTVVLQ1haejVBWV9TWk53ZFBzcHFzZ1BxRGE4MndPSFVqTkU?oc=5",
-      "published": "2026-11-27T03:25:59+00:00",
-      "urgent": false,
-      "title_hu": "Nyílt forráskódú eszköz becslései az európai elektromos teherautók töltőinfrastruktúrájának beruházási költségeiről – Bioengineer.org",
-      "summary_hu": "Nyílt forráskódú eszköz becslései az európai elektromos teherautók töltőinfrastruktúrájának beruházási költségeiről Bioengineer.org"
-    },
-    {
-      "id": "c7c9f33c9975c62e8c087410",
-      "title": "Atlas Arteria (ASX:ALX): Which French Tax Settings Matter for the ASX 200 Toll Road Owner? - Kalkine Media",
-      "summary": "Atlas Arteria (ASX:ALX): Which French Tax Settings Matter for the ASX 200 Toll Road Owner? Kalkine Media",
-      "country": "Franciaország",
-      "category": "Útdíj",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeGcteE4xNU1GOW5tNFVhd3FUYmRCTktjWldLd3d4SXlWckc2Y3pzNFZVcjh0MzBfMkVkSnhLcGtyWG9Sdm1WYm9uVmhERnhtOXdjdi1RdGdQYXo0aURYNXhuVHhPbVhlU25PY1IxVjFSLWdtcE5rWXpicXV5a1FWMldYdFpNLVpoQ0xmdG52U2RtZzFaVndTNWpVT0NPUTJibk5hYkEtSGdxY0R4Y3YwUjFFQS1PNm9zVFlqSXlVYzlNTmJNWjZ0OGdRZ1Ytd1dfYURUSzJFNHpObUpFdXFCV0N1ZWJBQQ?oc=5",
-      "published": "2026-11-27T02:07:00+00:00",
-      "urgent": false,
-      "title_hu": "Atlas Arteria (ASX:ALX): Mely francia adóbeállítások fontosak az ASX 200-as útdíjas utak tulajdonosa számára? – Kalkine Media",
-      "summary_hu": "Atlas Arteria (ASX:ALX): Mely francia adózási szabályok fontosak az ASX 200-as útdíjas utak tulajdonosa számára? Kalkine Media"
     }
   ],
-  "updated_at": "2026-12-17T21:22:38.970513+00:00",
-  "sources_ok": 33,
+  "updated_at": "2026-12-18T01:32:55.751687+00:00",
+  "sources_ok": 34,
   "sources_total": 34,
-  "sources_failed": [
-    "Google News RSS – Finnország fuvarozás"
-  ],
+  "sources_failed": [],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
