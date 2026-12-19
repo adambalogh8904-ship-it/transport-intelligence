@@ -1,6 +1,30 @@
 {
   "items": [
     {
+      "id": "4f312c6af0aea6715ae72366",
+      "title": "Ukrainian trucking companies must renew their licenses in 2027 - UA.NEWS",
+      "summary": "Ukrainian trucking companies must renew their licenses in 2027 UA.NEWS",
+      "country": "Szlovákia",
+      "category": "Egyéb",
+      "source": "Google News RSS – Szlovákia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV0JwbXNmTGoycTlwR1pVM1d6SjNpeEJHQmtLdnNTd1NsNmlwcGZ4WHpScW9raTNzcWU1UWtBdW1BcXNNQmVaQ0VRMHA0dEtvLTNyME1PVFhfREdSdC00eUJ3RzdRYlNoelctek51LVBqZ1hyRU5FX0lyVzNtVVgydlh0bzI0cVpXank2VTVRbzJiYXUwTlE?oc=5",
+      "published": "2026-12-19T14:55:59+00:00",
+      "urgent": false,
+      "title_hu": "Az ukrán közúti fuvarozó cégeknek 2027-ben meg kell újítaniuk az engedélyüket – UA.NEWS"
+    },
+    {
+      "id": "008ee91079cd05f1ced98e5c",
+      "title": "Police stop truck driver after 56 days without proper rest - The Brussels Times",
+      "summary": "Police stop truck driver after 56 days without proper rest The Brussels Times",
+      "country": "Belgium",
+      "category": "Egyéb",
+      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbWlzelU3Y3U5STJYTWJRV1RSVlpEV3pGQ0FPODRndTk1WHFmSTBaM0RVNndaakgtaVgxdERJMEhoVW5BZk41ckloU3p3bEtaWVR4NVNXeHlEVzZ1LUJKbjk1cTF2SkNQWGRWR0lnNDd4ZXg1WjM5Vjhaa0cydW9MdnVpZWhpZVFFbjZibjBxaS11UXp4Zkg2Tnh3Q00?oc=5",
+      "published": "2026-12-19T12:32:58+00:00",
+      "urgent": false,
+      "title_hu": "A rendőrség megállított egy kamionsofőrt, aki 56 napja nem pihent megfelelően – The Brussels Times"
+    },
+    {
       "id": "d0d7c48712129012e85c01a1",
       "title": "Police stop truck driver after 56 days without proper rest - The Brussels Times",
       "summary": "Police stop truck driver after 56 days without proper rest The Brussels Times",
@@ -9,7 +33,32 @@
       "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOXzg1LXBYb2VBanFxaW1aOUhJU2QtWkdMU016RU8zMHEtTVJ1WnNFX2xlcGtFSHZqMkNqRllGbkFwSDFBTkxYVTU4cEhaVzhTbm9jU1lpLXFhNllrRXM3THJIS1VTcUZScWc3S0VkLVgzamtZaGlDLUhmU0ozajBWSWhqOE9aLUgzdjQzbG51SnFNREtjZ085QzhkMzZsbFVNR1F0YndUVWE?oc=5",
       "published": "2026-12-19T12:29:54+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "A rendőrség megállított egy kamionsofőrt, aki 56 napja nem pihent megfelelően – The Brussels Times"
+    },
+    {
+      "id": "c8caa846e1bba6b17b11dc2e",
+      "title": "Georgia to raise truck transit fees by 43%, Armenian freight company chief says - CIVILNET",
+      "summary": "Georgia to raise truck transit fees by 43%, Armenian freight company chief says CIVILNET",
+      "country": "Dánia",
+      "category": "Egyéb",
+      "source": "Google News RSS – Dánia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yNHRxTUxzQXB1RHg5LXNGWlhvQlN0cnE2X1R0NkpMSm0zNVdOX3lUeEkyWG8zemMtTFpYWjVuUF9MTmZwRFBlVFJuUQ?oc=5",
+      "published": "2026-12-19T10:22:39+00:00",
+      "urgent": false,
+      "title_hu": "Grúzia 43%-kal emeli a tehergépjárművek tranzitdíját – mondja egy örmény fuvarozócég vezetője – CIVILNET"
+    },
+    {
+      "id": "77bf59404ddabe6803707e5b",
+      "title": "Azerbaijan approves international road transport agreement with China - Today.Az",
+      "summary": "Azerbaijan approves international road transport agreement with China Today.Az",
+      "country": "Fehéroroszország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMTThIMXR4a1dhOGotS1JNaDJRQmlDakZfOHpEbnI4TjFqcnVLOVNpV3ZjcmFoaFNjT0N0X2ppNDhlUUZQTUNUMF9wY3pNM3N1UG5iT01uWGl5UQ?oc=5",
+      "published": "2026-12-19T07:55:00+00:00",
+      "urgent": false,
+      "title_hu": "Azerbajdzsán jóváhagyta a Kínával kötött nemzetközi közúti szállítási megállapodást – Today.Az"
     },
     {
       "id": "c684adb0a91e6e9ff04b3df3",
@@ -20,7 +69,9 @@
       "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOHBiRzFQei1Ja1d2SXRZSzhrODlFZy1tMjFYaFN6R0UxaFc1aDhjMXBWak05b1pfYjFSakp0b1RHU0dwSmJ3d044UFdtUXpjMW1MUnpTbzVzZmZvWk5IVUVhMzBxSGZEUEpUT3hpRHJpd3J2R1EwRFZCdkNGY1hEYjZIeUJhRFBiTlNEVXlPdGpvSjhUbFVsRzA5SS1IcTZtVVJCTW9lc2F6clQ2UmNvR3NFT3dJTEJKUXd3?oc=5",
       "published": "2026-12-19T07:49:00+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Jóváhagyták az Azerbajdzsán és Kína közötti nemzetközi közúti közlekedésről szóló megállapodást – Operativ Media",
+      "summary_hu": "Jóváhagyták az Azerbajdzsán és Kína közötti nemzetközi közúti közlekedésről szóló megállapodást Operativ Media"
     },
     {
       "id": "7134cc19d1ec1cae1adcbcb4",
@@ -167,7 +218,8 @@
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRlB6R19jUDFIMEpDYUJKMVduZFR3QWVVNVdmaS1HVTZybU0wdGZfZElQWnotNXVsWEFjaEFvZkhxbXNyZG90bGlXS3lsTExUTWlGOUpaNENRV3dBLVdZT000NWdSN1RGVE5ib05CZ1cyVG5Lcl9NVWl6YkpqdlJzbU1PandDbFkzUGgzbFFjM0t4bUY5R3ZoNEJjazZydUxRMGZ4V05UXzBWSW9kcW50bkRQRXh4Sng4cDU3VnpjdnZYTWxFV2xadmlfSDAzWndOUWM2RGdwaktKeDJmYi1jQWJwUHFpeUp1d19sTk5zSDY?oc=5",
       "published": "2026-12-18T05:27:04+00:00",
       "urgent": false,
-      "title_hu": "Az Irkesztam közúti határátkelőhelyen ideiglenesen felfüggesztették a Kirgizisztánból Kínába irányuló tehergépkocsi-forgalmat. – open.kg"
+      "title_hu": "Az Irkesztam közúti határátkelőhelyen ideiglenesen felfüggesztették a Kirgizisztánból Kínába irányuló tehergépkocsi-forgalmat. – open.kg",
+      "summary_hu": "Az Irkesztam közúti határátkelőhelyen ideiglenesen felfüggesztették a Kirgizisztánból Kínába irányuló tehergépkocsi-forgalmat. open.kg"
     },
     {
       "id": "5fb44b16ca17fdb197357c2e",
@@ -281,6 +333,18 @@
       "summary_hu": "Az EU és Ukrajna 2029 márciusáig meghosszabbítja a közúti közlekedési megállapodást – Európai Bizottság Interfax-Ukrajna"
     },
     {
+      "id": "f5dcb360e6965ac46184f27d",
+      "title": "Queclink takes Gold at Merit Awards for advancing commercial fleet safety - HGV Ireland",
+      "summary": "Queclink takes Gold at Merit Awards for advancing commercial fleet safety HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYTVWOXNETW95VW1KZnhBQUYyMlg2Tk0xaGtyaFUwaURCb19USkpxXzlvWm9sWUFwU0lqeVhoVGg1am5abEN4UzhCZmJIcGkzUFM0R0RtdjFOakZ0a19SX3JCNnJHaENQcGY1VnJKNUNVM011WnpmV2gwZVJvcTNwcVZHM1Q3SWFTS1dsZXQ0Tkk5aHZLVFBHcHVMTTlKWlJadV93?oc=5",
+      "published": "2026-12-17T11:50:45+00:00",
+      "urgent": false,
+      "title_hu": "A Queclink aranyérmet szerzett a Merit Awards díjátadón a kereskedelmi flották biztonságának előmozdításáért – HGV Ireland"
+    },
+    {
       "id": "b44593c5d9b4d0a1ecb7475d",
       "title": "GEODIS and sennder Launch Electric Truck Corridor for Castrol - The EV Report",
       "summary": "GEODIS and sennder Launch Electric Truck Corridor for Castrol The EV Report",
@@ -313,7 +377,8 @@
       "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pWHZEd2xZV3JJYlZWSnRCblVqNHcyQXZSbkdMUEpIRXJ6MXV6N1ZSaUd5dzlxc1Rvb3FYT2NRYkJVMkdPa2EtREptWlFxQQ?oc=5",
       "published": "2026-12-17T10:41:02+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Karácsonyi teherautó-forgalmi korlátozások – akár 79 egymást követő óra szünet nélkül – trafficban.com"
     },
     {
       "id": "99e7203451dfa9b66aea505d",
@@ -351,6 +416,18 @@
       "published": "2026-12-17T09:41:00+00:00",
       "urgent": false,
       "title_hu": "A Parti út lezárása miatt dugóba kerültek az autósok Szent Pál-öbölben – Times of Malta"
+    },
+    {
+      "id": "81cc14d9d69c0a9207af878c",
+      "title": "DX acquires Countrywide Freight Group in third acquisition of 2026 - HGV Ireland",
+      "summary": "DX acquires Countrywide Freight Group in third acquisition of 2026 HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQVI4OTFOblc5dmVmcERodzN2a3o3WGpfRnJhSC1rZkhQamw5dlNQQVBHQ29nSTlVZHJxbFBkd1FobVV5enkwNlBHSXBDY3ZJemoyX0F5TFlnUW1HMi1uaVRQNGlXcjd5dzRnbGpSZmlfTlh5SHNSZ016MVFkS0RpX0RDYUttU1o0eTd5eUlSRUswVFdTWV9UT2Rn?oc=5",
+      "published": "2026-12-17T09:20:34+00:00",
+      "urgent": false,
+      "title_hu": "A DX megvásárolja a Countrywide Freight Groupot, ami a 2026-os év harmadik felvásárlása – HGV Ireland"
     },
     {
       "id": "5cd9609c483d7dd554abf85d",
@@ -397,7 +474,8 @@
       "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQVzFMb2l5YnMwSEpIbWx1SG1lRjJCZkVTUDlaR2xBbWhnOEthSm9MbFB0X1plSkV1cDlmOTVGZWlUMGZ2NFpXVGJDMnFxYUJXTlAwX3pGVzRJUnd1SWJaeldmT0txS1ZuM1owZGFWamFScWt4UnMzN0M3U2Z4Vm5XN3RWWHMxQURueUZHTkVSMFdaN3hCQ2FPSkM3RXAxZE95NVFJVktNaE9IdHZXMkFFMHFTbUFTaFFJZzV6RGlpREZIeVl1UzVvWlRHT0tzdWVSUVU3QmpfbVYxNG5PTnM1TzZZbzA1cFNTYzl0S0dXUUx3RXVKQlk2dlN1dUZFTkt3cWIyNC0zZTJTZTVnZS1ZeEVB?oc=5",
       "published": "2026-12-17T08:00:00+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Ellátási lánc piaci hírek: A Csendes-óceánon enyhül a csúcsidőszak, miközben a rekordmagas gázolajár és a Rajna történelmi alacsony vízszintje továbbra is feszítetté teszi a közúti szállítást – Legal 500"
     },
     {
       "id": "656e471307a5428085f040fe",
@@ -1398,18 +1476,6 @@
       "title_hu": "Az IRU és a szakszervezetek arra szólítják fel az EU-t, hogy hozzon létre egy keretrendszert a nem uniós gépjárművezetők toborzására és képzésére – HGV Ireland"
     },
     {
-      "id": "8ebd1960f0747ea01256a33c",
-      "title": "H2Haul clocks up 422,000km in European hydrogen truck trials - HGV Ireland",
-      "summary": "H2Haul clocks up 422,000km in European hydrogen truck trials HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGp4dW5Eak1fWENtbXBOdmlDYUFCLVFEWE45TmRTbkZLTVF3NHpFclhuaXU5MXBabktia2hxSGx3Tk9CNm1CbFd4TlZVcHk4cmhFMmh2ZGZGZ2hnX0FzWFN1aTRTdkNwZ0VTN0ltRTBIUDNnWmg0Wmkxc2ZGSDNmTmlsZmVTTmJHWWloRHdzWFI?oc=5",
-      "published": "2026-12-10T15:02:32+00:00",
-      "urgent": false,
-      "title_hu": "A H2Haul 422 000 km-t tett meg az európai hidrogénes teherautó-tesztek során – HGV Ireland"
-    },
-    {
       "id": "946c6e868c4372dcf0078487",
       "title": "Collision involving transport truck and pickup track closes roads in Wellington County - CTV News",
       "summary": "Collision involving transport truck and pickup track closes roads in Wellington County CTV News",
@@ -1460,6 +1526,18 @@
       "urgent": false,
       "title_hu": "Az eTIR bevezetése felgyorsul Közép-Ázsiában és a Kaukázusban – IRU | Nemzetközi Közúti Szállítmányozási Egyesület",
       "summary_hu": "Az eTIR bevezetése felgyorsul Közép-Ázsiában és a Kaukázusban IRU | Nemzetközi Közúti Szállítmányozási Egyesület"
+    },
+    {
+      "id": "8ebd1960f0747ea01256a33c",
+      "title": "H2Haul clocks up 422,000km in European hydrogen truck trials - HGV Ireland",
+      "summary": "H2Haul clocks up 422,000km in European hydrogen truck trials HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaGp4dW5Eak1fWENtbXBOdmlDYUFCLVFEWE45TmRTbkZLTVF3NHpFclhuaXU5MXBabktia2hxSGx3Tk9CNm1CbFd4TlZVcHk4cmhFMmh2ZGZGZ2hnX0FzWFN1aTRTdkNwZ0VTN0ltRTBIUDNnWmg0Wmkxc2ZGSDNmTmlsZmVTTmJHWWloRHdzWFI?oc=5",
+      "published": "2026-12-10T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "A H2Haul 422 000 km-t tett meg az európai hidrogénes teherautó-tesztek során – HGV Ireland"
     },
     {
       "id": "85a728ee9c9af67b528da7cb",
@@ -2142,18 +2220,6 @@
       "summary_hu": "A rendőrség egy olyan kerékpárost keres, aki „ráhajtott” egy útlezárásra és megsebesített egy rendőrt, mivel a rendőrség szerint „úgy döntött, hogy a kerékpározása fontosabb”. Road.cc"
     },
     {
-      "id": "956dc51e7ebebbd0856a715a",
-      "title": "MOYA Energia: Poland's First EV Truck Charging Corridor - Fuel Cells Works",
-      "summary": "MOYA Energia: Poland's First EV Truck Charging Corridor Fuel Cells Works",
-      "country": "Lengyelország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ0NnX285dW1nbmdkZFhVVzZpRXNJdm5tdG9wU0RPX2xqZUtoUjh5a0w4Umg5QTJNdUJTdVZSckphZjk4NlRBenR4UTFKWFR0QWtJMlZ2ZWsxUU83amZJeENZVFFaa1pRNktrVnhvRWdFQ1ZVMjVLMHNZLXpNT2VaZVd1bV9zd0JYcGRMSy1rTnhtSl9jM0QwcGo2M3N3bU5HemRSM3BfTHBnRm9ObGFHMnR1M29NMHhQVldxdTI4NERELWM?oc=5",
-      "published": "2026-12-07T15:11:00+00:00",
-      "urgent": false,
-      "title_hu": "MOYA Energia: Lengyelország első elektromos teherautó-töltőfolyosója – az üzemanyagcellák működnek"
-    },
-    {
       "id": "7a533eb7d680d7b0b5fbb92f",
       "title": "Road closure faces county council challenge over ten-week disruption - Cambs Times",
       "summary": "Road closure faces county council challenge over ten-week disruption Cambs Times",
@@ -2238,6 +2304,18 @@
       "published": "2026-12-07T08:00:00+00:00",
       "urgent": false,
       "title_hu": "„A vállalkozásom naponta 1000 fontot veszít a sziklatömb miatt lezárt út miatt” – BBC"
+    },
+    {
+      "id": "956dc51e7ebebbd0856a715a",
+      "title": "MOYA Energia: Poland's First EV Truck Charging Corridor - Fuel Cells Works",
+      "summary": "MOYA Energia: Poland's First EV Truck Charging Corridor Fuel Cells Works",
+      "country": "Lengyelország",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ0NnX285dW1nbmdkZFhVVzZpRXNJdm5tdG9wU0RPX2xqZUtoUjh5a0w4Umg5QTJNdUJTdVZSckphZjk4NlRBenR4UTFKWFR0QWtJMlZ2ZWsxUU83amZJeENZVFFaa1pRNktrVnhvRWdFQ1ZVMjVLMHNZLXpNT2VaZVd1bV9zd0JYcGRMSy1rTnhtSl9jM0QwcGo2M3N3bU5HemRSM3BfTHBnRm9ObGFHMnR1M29NMHhQVldxdTI4NERELWM?oc=5",
+      "published": "2026-12-07T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "MOYA Energia: Lengyelország első elektromos teherautó-töltőfolyosója – az üzemanyagcellák működnek"
     },
     {
       "id": "ee4f8d017e64fc81c0359862",
@@ -3605,83 +3683,9 @@
       "published": "2026-11-27T18:56:07+00:00",
       "urgent": false,
       "title_hu": "Két halott az N11-es úton történt kamionbalesetben Chuffies közelében – SA Trucker"
-    },
-    {
-      "id": "9629bb73b7102e592205fabb",
-      "title": "Council responds to chaos caused by 'poorly organised' Glasgow road closure - Glasgow Times",
-      "summary": "Council responds to chaos caused by 'poorly organised' Glasgow road closure Glasgow Times",
-      "country": "Olaszország",
-      "category": "Útlezárás",
-      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRjk1Q0hRRUwwT0lLRlZaSHBjWTR1RmQ0QUtSQVc1bWdpUUFBMVk0aTlOUUFnOXVVREJjaFVsWVczXzdNakZ1Nm5GTHlpX2xOVENacXcyX0hRNTU2OWYtakU1Z0F5cjMyTC1oVkFHWWdpY3h2Y1VSZVphS1FyTkpUMXB0WjB3X0VJUU9VaVU2RmxFbWRJUElTMUxId1ZITGc1?oc=5",
-      "published": "2026-11-27T17:30:56+00:00",
-      "urgent": false,
-      "title_hu": "A tanács reagál a „rosszul szervezett” glasgow-i útlezárás által okozott káoszra – Glasgow Times"
-    },
-    {
-      "id": "5ed6b6f36185bc80b78278c3",
-      "title": "EEA sets out charging and grid needs as Europe’s electric truck sales accelerate - INSIGHT EU MONITORING",
-      "summary": "EEA sets out charging and grid needs as Europe’s electric truck sales accelerate INSIGHT EU MONITORING",
-      "country": "Egyesült Királyság",
-      "category": "Egyéb",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNU3dZSE1VX3otZ0MtRV9HVXpXLVZRaXZFUzlRQk04ZkFqb3FFM2R3NkROYzctajlMeEpqYVBfUjJMWGNBNkZ5UWVfa2xCcU1BSko0WDJyVGVqX255TVVzUzh0a3lrXzFxakduUkw3OXNKSDBqZWVESnNlRmt1UHN1eHIxM2twLV9jcWkwQ091Rjd1blV1eUd0T1NoMEZ5aF80MldVWDhtSkVVS2JpMzdqcF8zb3ZQaUNhYjcxYlhaNzFrU202dFZ4V2NHU1oxUzRPS3RWRWVfZmpfRHlIcXhv?oc=5",
-      "published": "2026-11-27T16:24:43+00:00",
-      "urgent": false,
-      "title_hu": "Az EEA meghatározza a töltési és hálózati igényeket, ahogy Európában felgyorsul az elektromos teherautók értékesítése – INSIGHT EU MONITORING",
-      "summary_hu": "Az EEA meghatározza a töltési és hálózati igényeket, ahogy Európában felgyorsul az elektromos teherautók értékesítése ELEMZÉS EU-S FELMÉRÉS"
-    },
-    {
-      "id": "dc8b68afa686926419784126",
-      "title": "U.S. Freight Update: Port Congestion, Rail Performance, Barge Rates and Diesel Prices - News and Statistics - IndexBox",
-      "summary": "U.S. Freight Update: Port Congestion, Rail Performance, Barge Rates and Diesel Prices - News and Statistics IndexBox",
-      "country": "Egyesült Királyság",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdlZNejBydU0zcE5pcGU2eDhGdXFtay1NYkd5MTg4cENfWXhjS2RTT0R3TDRFb2c2WDJhRlpabE5iVk1jSFc0X3YzalF0bl9UN3RBcko5bzMzQUNiYlRMV1ZZanVqSHZsQTBOLUQzaXJJRkg4WjRPLWJDOWdDX08tbENEbmtZRFNOQUtYVU0zSFNLWTFkQzM4OWFEVXIwTnNYc1J0NzlIbw?oc=5",
-      "published": "2026-11-27T15:20:25+00:00",
-      "urgent": false,
-      "title_hu": "Friss hírek az amerikai árufuvarozásról: kikötői torlódások, vasúti teljesítmény, uszályszállítási díjak és gázolajárak – Hírek és statisztikák – IndexBox",
-      "summary_hu": "Friss hírek az amerikai árufuvarozásról: kikötői torlódások, vasúti teljesítmény, uszályszállítási díjak és gázolajárak – Hírek és statisztikák az IndexBoxon"
-    },
-    {
-      "id": "1f88fb80bb07a35a1d979bd6",
-      "title": "Another Zimbabwean Truck Driver Dies In Austria After Germany Crash - SA Trucker",
-      "summary": "Another Zimbabwean Truck Driver Dies In Austria After Germany Crash SA Trucker",
-      "country": "EU",
-      "category": "Egyéb",
-      "source": "Google News RSS – Litvánia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQY1lpczdNY1BOdWZWQUswSUluU2Y5U2pFRWZzVTk5QUpVS2ZJUUhFYlQ5Snp0V3E4TDBCVTQ5TjBzcmFnSlBXQ3owZTJNMW5xSGdDT19FZG52QUUxNXhIbEc2dHJmNTdyUFVHUjhSSFpJSTBwNGtMSmNiclhROEwzWUh2UHNvTEHSAYcBQVVfeXFMUGNZaXM3TWNQTnVmVkFLMElJblNmOVNqRUVmc1U5OUFKVUtmSVFIRWJUOUp6dFdxOEwwQlU0OU4wc3JhZ0pQV0N6MGUyTTFucUhnQ09fRWRudkFFMTV4SGxHNnRyZjU3clBVR1I4UkhaSUkwcDRrTEpjYnJYUThMM1lIdlBzb0xB?oc=5",
-      "published": "2026-11-27T14:03:18+00:00",
-      "urgent": false,
-      "title_hu": "Egy másik zimbabwei kamionsofőr halt meg Ausztriában a németországi baleset után – SA Trucker"
-    },
-    {
-      "id": "d53fd90f831d2220eaf65fe0",
-      "title": "Geneva does not want an urban road toll \"for the time being\" - Le Temps",
-      "summary": "Geneva does not want an urban road toll \"for the time being\" Le Temps",
-      "country": "Franciaország",
-      "category": "Útdíj",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOTGQwalFxRy1MMXJueUlaVHBtb3VsczVnSFBZNjdUTTRWbHgzUUc2Y2pGN1I3T09KZzhPOVpPbEI3NEVjNzJRYnJ4T2h0RGZmX0IwcGNRWS1yWm5iZmYzcFZHOUt3MkRuRU05TkxzYzFwbkV5YjNSQzQxc1pnMW1hRVc4VUJPSnhtSWJRTnJ5d2ZVbFpaelhMQ1V3d1R5bjRMeHhkaHVB?oc=5",
-      "published": "2026-11-27T13:33:10+00:00",
-      "urgent": false,
-      "title_hu": "Genf „egyelőre” nem akar városi útdíjat – Le Temps"
-    },
-    {
-      "id": "002a3cdd7b77bfcc3df18d22",
-      "title": "Eurowag Opens First E-Truck Charging Hub on Prague-Germany Route - The EV Report",
-      "summary": "Eurowag Opens First E-Truck Charging Hub on Prague-Germany Route The EV Report",
-      "country": "Németország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5xUnNEQW5uVS11LWE5OWxwUnVzT094VDd1VTBONzQwd3Bzd1otYWttYkZaRFRkMlo2VHkyQWlqWlgxNU9VQk9MeEhwd0JjQzd4dllXZG00bDZTZ1ZiUGdKNUlUaFhBVGx6aGR6cHVDR0JVVFZRa0E?oc=5",
-      "published": "2026-11-27T13:08:03+00:00",
-      "urgent": false,
-      "title_hu": "Az Eurowag megnyitja az első elektromos teherautó-töltőállomást a Prága–Németország útvonalon – Az EV-jelentés"
     }
   ],
-  "updated_at": "2026-12-19T13:23:16.987991+00:00",
+  "updated_at": "2026-12-19T18:34:17.458124+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
