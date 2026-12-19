@@ -1,15 +1,29 @@
 {
   "items": [
     {
-      "id": "dfd17b3ac8492f3a19331554",
-      "title": "EU extends Ukraine trucking deal to 2029 over Polish objections as Zelenskiy expects €1.5bn - IntelliNews",
-      "summary": "EU extends Ukraine trucking deal to 2029 over Polish objections as Zelenskiy expects €1.5bn IntelliNews",
+      "id": "7134cc19d1ec1cae1adcbcb4",
+      "title": "Jackknifed transport truck shuts down Highway 400 - CTV News",
+      "summary": "Jackknifed transport truck shuts down Highway 400 CTV News",
+      "country": "Belgium",
+      "category": "Egyéb",
+      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOFJlYWM4U2lkRTRaMFpDRzJUVVo3alJLdkQyNjVMTnRlbm9RYi1sMEpnZmxyUklVMFc1Z1h4WURlSXFKZ2NsRzFTWDAtSmpLMVZodlh4NlVraTMxdnk1c1lvNWVfWEcxVzdDc2NObElKWmlrQXQ2Zks0d0xoUVUtbTNYMnpRZGE5eVlzLWgyY1NJZw?oc=5",
+      "published": "2026-12-19T02:21:00+00:00",
+      "urgent": false,
+      "title_hu": "Egy keresztbe állt szállítókamion lezárta a 400-as autópályát – CTV News"
+    },
+    {
+      "id": "e765d58b9fc944649a699da6",
+      "title": "EU Pays €2.9 Billion to Ukraine, Signs Defense-Industry Pact and Extends Trucking Deal to 2029 - Latin Times",
+      "summary": "EU Pays €2.9 Billion to Ukraine, Signs Defense-Industry Pact and Extends Trucking Deal to 2029 Latin Times",
       "country": "Lengyelország",
       "category": "Egyéb",
-      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbktMVDBHRUFHNnhwZlVUNGkwMTFVYmVUbFc5ckEya25uVUxKV08zTnJsck9hSkhhMHpaVDJoRGZnbTBvcEFBa0hCV1c5Wi1CcVh6UG9wc20xeXNkcU0xbVZZdVVWM1BkZDF6aXlfTUU2ZVBjYU5DU2YyLUt1V2pzU2hVeFRpQzhSZVBtY1FXRkY1Q0RRM29lRmdPMWo0NEVuejZRSVhGQkxETXpTQ1FRNllDckE3MUZxOE9FRA?oc=5",
-      "published": "2026-12-18T20:10:30+00:00",
-      "urgent": false
+      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSnJ3SjdKMUE0b1NCNmNPcThvVkUxZ2pSRVdHMkI4R29PT1BJUDZ5R3dpa3pwUlZNT09iN0dLeGZsVlFSd2xfZTRnakE3Y1gwMzBIOTg0cGF1V1JROTFoRGd6SVJnRW1rMXpkcG5Zb0xHNTRKRTd3N0drNWtDSnlSY2RlZG9fc2JFOEE?oc=5",
+      "published": "2026-12-19T00:45:22+00:00",
+      "urgent": false,
+      "title_hu": "Az EU 2,9 milliárd eurót fizet Ukrajnának, védelmi ipari megállapodást ír alá, és 2029-ig meghosszabbítja a tehergépjármű-szállítási megállapodást – Latin Times",
+      "summary_hu": "Az EU 2,9 milliárd eurót fizet Ukrajnának, védelmi ipari megállapodást ír alá, és 2029-ig meghosszabbítja a tehergépjármű-szállítási megállapodást Latin Times"
     },
     {
       "id": "7131b2c62c19e13e0d191ef8",
@@ -19,8 +33,22 @@
       "category": "Üzemanyag",
       "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOHZEWTlkSlR5ajNXb1ZiYWdWZlhjZ1Qyay1oNS14dEtId3dJc1Bzb092T2Y2Ni1neXhVQVh0NFg0cGlyd0dIYlJzODBqSGFTbUxYUWVkeHZwNmlENGtqZDNZc3NlV3lKbFNRdE1aUFRqU3dkTFlHTjRjNmxPeHlENmpGUzlhOHVLbi1iYmpOVjV3NEZwaGFvbG1PNWM2cGdkVHVjMA?oc=5",
-      "published": "2026-12-18T19:27:45+00:00",
-      "urgent": false
+      "published": "2026-12-18T23:14:47+00:00",
+      "urgent": false,
+      "title_hu": "Az EPA 2027-es dízelkibocsátási szabályozásának végleges változata szorosan követi a júliusi javaslatot – Nehéz tehergépjárművek"
+    },
+    {
+      "id": "dfd17b3ac8492f3a19331554",
+      "title": "EU extends Ukraine trucking deal to 2029 over Polish objections as Zelenskiy expects €1.5bn - IntelliNews",
+      "summary": "EU extends Ukraine trucking deal to 2029 over Polish objections as Zelenskiy expects €1.5bn IntelliNews",
+      "country": "Lengyelország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbktMVDBHRUFHNnhwZlVUNGkwMTFVYmVUbFc5ckEya25uVUxKV08zTnJsck9hSkhhMHpaVDJoRGZnbTBvcEFBa0hCV1c5Wi1CcVh6UG9wc20xeXNkcU0xbVZZdVVWM1BkZDF6aXlfTUU2ZVBjYU5DU2YyLUt1V2pzU2hVeFRpQzhSZVBtY1FXRkY1Q0RRM29lRmdPMWo0NEVuejZRSVhGQkxETXpTQ1FRNllDckE3MUZxOE9FRA?oc=5",
+      "published": "2026-12-18T20:10:30+00:00",
+      "urgent": false,
+      "title_hu": "Az EU 2029-ig meghosszabbítja az ukrán tehergépjármű-forgalmi megállapodást a lengyel kifogások ellenére, Zelenszkij pedig 1,5 milliárd euróra számít – IntelliNews",
+      "summary_hu": "Az EU 2029-ig meghosszabbítja az ukrán tehergépjármű-szállítási megállapodást a lengyel kifogások ellenére, Zelenszkij pedig 1,5 milliárd euróra számít – IntelliNews"
     },
     {
       "id": "29e2f722e6a953739f12c2ef",
@@ -31,7 +59,8 @@
       "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOODRJeVNQQW1idmtQRnpZUWlzUnpuWXk5VGc1dXVGbVI5UXF0VU9iLXF1czBZZnRrU09VWk9qRnU4dGdnUVpvVWNTdDJGMi05T094a1ZzV1pBNGlQMTV5OU9yR1JNYVo2TGlSdTZMVVVHa3gxVDdBTjVMNzVSQm9FMHdjd3pGS0RXRzQzcFdBQTdOeW5MTTFPb1I2aWwzSEN4ODRCR0hXa2tRUVZsS2tfbHh3?oc=5",
       "published": "2026-12-18T14:30:00+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "A Geodis és a Sennder kibővítik a Castrol Belgium–Németország elektromos teherautós folyosóját – electrive.com"
     },
     {
       "id": "1c0fa3abd42b45ec5dc4681f",
@@ -42,7 +71,8 @@
       "source": "Google News RSS – Csehország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRGxBWkpRSFJSZzlqUURNWWhJUHlMX09yQlVQRy1XRWMtVENYekZDc2ZpUkpmby1YRHNaaWF0RDBacmJVcDZ4ZEhHWjNXMWREdFJzTUU1Ui1seGJmYV9WNGVXTEdSQklhcVhCRlB4ckhkZ01oemoyTjhrRWVPb0pLV0pTWXpLVUtyNGU3Zk45eUt5ZWxCbEV4eHFMcDREYVZyUXZKNjVzblU?oc=5",
       "published": "2026-12-18T12:45:00+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Teherautó és kisteherautó ütközése miatt lezárták a D1-es autópályát Brno irányában Domašov közelében – Expats.cz"
     },
     {
       "id": "2029439eb01ff16b01c33efb",
@@ -53,7 +83,8 @@
       "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1YS203LTVUQy13NklULXgzdVlYakd2dTBQMWVkWm9yTkVlRENlVVJFQmNxa0FIdHEydHBoOVJiS1Q5REhLWEQ4ZXkyUnpkM2lkTTFZSQ?oc=5",
       "published": "2026-12-18T11:07:00+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "A kínai teherautók meghódítják Oroszország árufuvarozási piacát – Radar.am"
     },
     {
       "id": "dcc367273d830a7fb159c8d2",
@@ -64,7 +95,8 @@
       "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOEd3VXZxdENHTVR6ZF9LS0xZcGg1UDU4bUVaUVZ5SzJ4elltSDFpTm1wVDRWcjFLZGRuRDRMREI4OTNlLWhlMU4tZFhRS2JUZDFnYXRBbU1WdjlKZ0RBMmJ1UUUzQjdFekRGMWxzYTVrT0tEZnhBYVA3S2g3WVhvcEtidnhyVWw5Mmo0bmxJVnFMWHZt0gGkAUFVX3lxTE1vTjJFTnNQbUpzWFhtd0ZnZy1OMXdMOXNZNGRYNGNWUW5jeGRUanU2UmcxVlJNUEl4Zk5UUUo5VlNjM1FweDZJRzBrdVhJTGk0bUNCMVhEelNGSGZ3QnZpOGx2RGg5akdJVnBBV3N6eUh6NFJ5bkxkclhDRUsyd0VlMGZlbXB2Nkw4cTVDRnVoc1BrWFQ3TFVlanh1Y3VWZEY5Q3RR?oc=5",
       "published": "2026-12-18T09:35:15+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Közúti szállítás: a főszezon fellendítette az azonnali árakat – Upply"
     },
     {
       "id": "81ac04aeae34f220fb741aa2",
@@ -75,7 +107,8 @@
       "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbzh5MV9jSnlxWXAxODdvU1NOTXBDclNGYUV4S2FscEtFT0pZcFR6NHFURDUwc0dSOFpFenE5d2NqbVd0MTI3MjBBLXAxdU1meFJ6cE96RkZna1E5YkpteWFnUmZjNWZaaFgwMHc2eU5DMGpRZ1VaQXIwMTNFcG9IYlNaX2c0MEtTLVFBZ0RpeG5wUjVhcmpuclZrYjRzZDFkaHdWRWRqX28?oc=5",
       "published": "2026-12-18T09:16:38+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "BTA :: Törökország arra kéri Bulgáriát és az EU-t, hogy enyhítsék a schengeni vízumra vonatkozó szabályokat a tehergépjármű-vezetők számára – БТА"
     },
     {
       "id": "ecf1b503b7ce03ad7d2fcd6f",
@@ -111,7 +144,8 @@
       "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRlB6R19jUDFIMEpDYUJKMVduZFR3QWVVNVdmaS1HVTZybU0wdGZfZElQWnotNXVsWEFjaEFvZkhxbXNyZG90bGlXS3lsTExUTWlGOUpaNENRV3dBLVdZT000NWdSN1RGVE5ib05CZ1cyVG5Lcl9NVWl6YkpqdlJzbU1PandDbFkzUGgzbFFjM0t4bUY5R3ZoNEJjazZydUxRMGZ4V05UXzBWSW9kcW50bkRQRXh4Sng4cDU3VnpjdnZYTWxFV2xadmlfSDAzWndOUWM2RGdwaktKeDJmYi1jQWJwUHFpeUp1d19sTk5zSDY?oc=5",
       "published": "2026-12-18T05:27:04+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Az Irkesztam közúti határátkelőhelyen ideiglenesen felfüggesztették a Kirgizisztánból Kínába irányuló tehergépkocsi-forgalmat. – open.kg"
     },
     {
       "id": "5fb44b16ca17fdb197357c2e",
@@ -558,9 +592,9 @@
       "id": "41066463df00e132f1858305",
       "title": "Tata Motors-Owned Iveco Wins 280-Truck Order from PIMK - Maritime Gateway",
       "summary": "Tata Motors-Owned Iveco Wins 280-Truck Order from PIMK Maritime Gateway",
-      "country": "Bulgária",
+      "country": "Németország",
       "category": "Egyéb",
-      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0zb2FTMWhncTl4eWhYNkNjVjlld3otMEdqaEl4U2lVQnBYMm5Gei11ei03OExvUTlWbzFLempqU1Y0Sk81SkJ3NDUyWlBtSU44LWhRQm9qbWEtWktCX3VWYXROWkNvY3QybWNr?oc=5",
       "published": "2026-12-16T00:50:00+00:00",
       "urgent": false,
@@ -595,9 +629,9 @@
       "id": "947d41dd40f256a4a1304ccf",
       "title": "Beyond electric buses: Alsa's journey to net-zero - IRU | World Road Transport Organisation",
       "summary": "Beyond electric buses: Alsa's journey to net-zero IRU | World Road Transport Organisation",
-      "country": "Egyesült Királyság",
+      "country": "Montenegró",
       "category": "Egyéb",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Montenegró fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeFQ2bkl5TlYyakVmeHV3V2xBVXp3WU42QVFPY2wzTW9sZXo4QnUwYWZsNnNwdjg2ZjMwcE9XVTdQTUZaZmpBcnFGZHAtaEU2NC1YbzNuZzQ5Y3BZVF93ejZBbHl0RnJFLVBteWNXSkVoWVJSbnVyc1ljdDhYcnZBaUV5THZZZ1hmeG1PbXRwQ3BVUQ?oc=5",
       "published": "2026-12-15T18:42:46+00:00",
       "urgent": false,
@@ -1633,19 +1667,6 @@
       "title_hu": "A köd miatt késik az A83-as út sziklaeltakarítása, és a skót útlezárás hátrányosan érinti a vállalkozásokat – Demokratis.co.id"
     },
     {
-      "id": "2e627bead0164e18e323517c",
-      "title": "Truck packed with 120 illegal migrants heading from Latvia detained in Lithuania - СБ. Беларусь сегодня",
-      "summary": "Truck packed with 120 illegal migrants heading from Latvia detained in Lithuania СБ. Беларусь сегодня",
-      "country": "EU",
-      "category": "Egyéb",
-      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMU1lZVlVajVpZ29hamhqNE5iS0RQbXVQOTVpUzNWRFRJUEdGcml3ZTBxWHhrSjlMWTY1djJPU3dUdXZyOFYyWnhWMDVSOHdpc2tYOVkwZnBPbmQwTmpPQzRYNjlOSzY1UUloVTl5Si1MSnExRVB0eFVERUR6VkhxVHlRUTNjSG1lWjAxWmNxR1hjQjFQeW1yWF9xcTVyc3FHR29uWkgxYmZndw?oc=5",
-      "published": "2026-12-09T13:35:00+00:00",
-      "urgent": false,
-      "title_hu": "120 illegális migránst szállító teherautót állítottak meg Litvániában, amely Lettországból tartott – СБ. Беларусь сегодня",
-      "summary_hu": "120 illegális migránssal megrakott teherautót tartóztattak fel Litvániában, amely Lettországból tartott az országba СБ. Беларусь сегодня"
-    },
-    {
       "id": "56cc2aa38de8f892f2dfb6f2",
       "title": "Eurowag opens first electric truck charging hub - Mobility Plaza",
       "summary": "Eurowag opens first electric truck charging hub Mobility Plaza",
@@ -1747,8 +1768,8 @@
     },
     {
       "id": "8f05883ce35b460a046c7875",
-      "title": "Lithuanian police intercept lorry carrying 120 migrants from Latvia - BNN — Baltic News Network",
-      "summary": "Lithuanian police intercept lorry carrying 120 migrants from Latvia BNN — Baltic News Network",
+      "title": "Lithuanian police intercept lorry carrying 120 migrants from Latvia - Baltic News Network",
+      "summary": "Lithuanian police intercept lorry carrying 120 migrants from Latvia Baltic News Network",
       "country": "EU",
       "category": "Egyéb",
       "source": "Google News RSS – Lettország fuvarozás (RSS-találat, nem ellenőrzött)",
@@ -1768,6 +1789,19 @@
       "published": "2026-12-09T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Litvánia feltartóztatott egy 120 migránst szállító teherautót – REFORM.news"
+    },
+    {
+      "id": "2e627bead0164e18e323517c",
+      "title": "Truck packed with 120 illegal migrants heading from Latvia detained in Lithuania - СБ. Беларусь сегодня",
+      "summary": "Truck packed with 120 illegal migrants heading from Latvia detained in Lithuania СБ. Беларусь сегодня",
+      "country": "EU",
+      "category": "Egyéb",
+      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMU1lZVlVajVpZ29hamhqNE5iS0RQbXVQOTVpUzNWRFRJUEdGcml3ZTBxWHhrSjlMWTY1djJPU3dUdXZyOFYyWnhWMDVSOHdpc2tYOVkwZnBPbmQwTmpPQzRYNjlOSzY1UUloVTl5Si1MSnExRVB0eFVERUR6VkhxVHlRUTNjSG1lWjAxWmNxR1hjQjFQeW1yWF9xcTVyc3FHR29uWkgxYmZndw?oc=5",
+      "published": "2026-12-09T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "120 illegális migránst szállító teherautót állítottak meg Litvániában, amely Lettországból tartott – СБ. Беларусь сегодня",
+      "summary_hu": "120 illegális migránssal megrakott teherautót tartóztattak fel Litvániában, amely Lettországból tartott az országba СБ. Беларусь сегодня"
     },
     {
       "id": "dc4a90cc3a6766431776617b",
@@ -1951,24 +1985,12 @@
       "title_hu": "Teherautó-forgalmi korlátozások december 8-án: Ausztria, Olaszország, Liechtenstein és Spanyolország – trafficban.com"
     },
     {
-      "id": "7b9d7aca2876ba6640b00c53",
-      "title": "Driver dead after wrong-way collision with transport truck on Hwy. 401 - CTV News",
-      "summary": "Driver dead after wrong-way collision with transport truck on Hwy. 401 CTV News",
-      "country": "Hollandia",
-      "category": "Egyéb",
-      "source": "Google News RSS – Hollandia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObEs0M3FfSG80dXVaQ1IwOXJMUGpkdENIUG9DblhpTGNRYmlxcXNEd01xUEk5ZmhNeERZY0ZidnJhTlJvR2dLYm5OaE5ReUNXeGtFNGFNWi1hd1FYOVlVQ0FYQnlldTgxdlFMTnhkM0NVSGdnMWJKcmRoMk0zN3RUcXpXMzdINndmektIeTNTaGJINlRtdEdvRFdIZTY2ek94TDRPQTJ2OERsbzNvSDNUOFFNMFUweFltdU9CQjJkS2trZ2lwQ1NxSGtwNnl3QQ?oc=5",
-      "published": "2026-12-08T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Meghalt egy sofőr, miután rossz irányban haladva összeütközött egy teherautóval a 401-es autópályán – CTV News"
-    },
-    {
       "id": "6a88cf8815cca130a2c59ee5",
       "title": "Building Iraq’s future as a regional trade hub - IRU | World Road Transport Organisation",
       "summary": "Building Iraq’s future as a regional trade hub IRU | World Road Transport Organisation",
-      "country": "Magyarország",
+      "country": "Lengyelország",
       "category": "Egyéb",
-      "source": "Google News RSS – Magyarország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRjctN0U1Z1c5ZWc0bHN6VjdNTDcyZm9XeWtKQ2p5QzdwN2dHcUpSRlB1LUxQd3VGMWpLZEtWX29BWm1HTUhqcTl4OG5pZW5BNmVadGE1aE5ISGE1ajRPaUJoUHJtX1l5bjc2dmNHZUppLUVLXzYxckVDZ2VmcVVPZWdnaXFLVmtSdUZlRA?oc=5",
       "published": "2026-12-08T08:00:00+00:00",
       "urgent": false,
@@ -1999,6 +2021,18 @@
       "urgent": false,
       "title_hu": "Daimler Truck felmérés: A flottákkal kapcsolatos döntéshozók közül sokan gazdaságosabbnak tartják az elektromos teherautókat a dízel teherautóknál – Daimler Truck",
       "summary_hu": "Daimler Truck felmérés: Számos flottakezelési döntéshozó gazdaságosabbnak tartja az elektromos teherautókat a dízel teherautóknál Daimler Truck"
+    },
+    {
+      "id": "7b9d7aca2876ba6640b00c53",
+      "title": "Driver dead after wrong-way collision with transport truck on Hwy. 401 - CTV News",
+      "summary": "Driver dead after wrong-way collision with transport truck on Hwy. 401 CTV News",
+      "country": "Hollandia",
+      "category": "Egyéb",
+      "source": "Google News RSS – Hollandia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObEs0M3FfSG80dXVaQ1IwOXJMUGpkdENIUG9DblhpTGNRYmlxcXNEd01xUEk5ZmhNeERZY0ZidnJhTlJvR2dLYm5OaE5ReUNXeGtFNGFNWi1hd1FYOVlVQ0FYQnlldTgxdlFMTnhkM0NVSGdnMWJKcmRoMk0zN3RUcXpXMzdINndmektIeTNTaGJINlRtdEdvRFdIZTY2ek94TDRPQTJ2OERsbzNvSDNUOFFNMFUweFltdU9CQjJkS2trZ2lwQ1NxSGtwNnl3QQ?oc=5",
+      "published": "2026-12-08T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Meghalt egy sofőr, miután rossz irányban haladva összeütközött egy teherautóval a 401-es autópályán – CTV News"
     },
     {
       "id": "19715a91e4010848414d302d",
@@ -2050,18 +2084,6 @@
       "title_hu": "Az EU ideiglenes megállapodásra jutott a műszaki alkalmassági csomagról – HGV Ireland"
     },
     {
-      "id": "dec38be10e6885a247445a11",
-      "title": "Austria introduces ETS2 for road transport from 1 January 2028 - Nafta.hr",
-      "summary": "Austria introduces ETS2 for road transport from 1 January 2028 Nafta.hr",
-      "country": "Ausztria",
-      "category": "Egyéb",
-      "source": "Google News RSS – Montenegró fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX1BLeWZ4UkhqRUozang3d2xpYU9GZ3cyQ1kxcno5aHk5TnBYNTJUckhNbnlhczk4UUpVMjNwb1hEYnFQemNpd3hKXzRoandIRm9GRE9rTGdDR1E4cFFjNk1ZUmtaUnJnOW5iZUZ5bHYyLWd3SHF6U2w3cE1lWUQ3YllBeTB1dVlxUzQ4?oc=5",
-      "published": "2026-12-07T18:40:17+00:00",
-      "urgent": false,
-      "title_hu": "Ausztria 2028. január 1-jétől bevezeti az ETS2-t a közúti közlekedésben – Nafta.hr"
-    },
-    {
       "id": "dbc48dfaf6c08a9c96482633",
       "title": "Stretch of M3 reopens after man struck by lorry - BBC",
       "summary": "Stretch of M3 reopens after man struck by lorry BBC",
@@ -2085,18 +2107,6 @@
       "urgent": false,
       "title_hu": "A rendőrség egy olyan kerékpárost keres, aki „ráhajtott” egy útlezárásra, és megsebesített egy rendőrt, mivel a rendőrség szerint „úgy döntött, hogy a kerékpározása fontosabb” – Road.cc",
       "summary_hu": "A rendőrség egy olyan kerékpárost keres, aki „ráhajtott” egy útlezárásra és megsebesített egy rendőrt, mivel a rendőrség szerint „úgy döntött, hogy a kerékpározása fontosabb”. Road.cc"
-    },
-    {
-      "id": "99408ca6e5c5f8400cff4b32",
-      "title": "'My business is losing £1,000 a day due to boulder road closure' - BBC",
-      "summary": "'My business is losing £1,000 a day due to boulder road closure' BBC",
-      "country": "Írország",
-      "category": "Útlezárás",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02NlpCS1VDeGw5YXF0cEctcklIdFlzaUFweUk4UWZQcWpGTjY0TzhUOXlfNmtoM0RJaldzcGpBX0RTRV8wS0x1M1A5Smt5bldqeWdURl9VSmMtRmc?oc=5",
-      "published": "2026-12-07T15:37:19+00:00",
-      "urgent": false,
-      "title_hu": "„A vállalkozásom naponta 1000 fontot veszít a sziklatömb miatt lezárt út miatt” – BBC"
     },
     {
       "id": "956dc51e7ebebbd0856a715a",
@@ -2161,16 +2171,40 @@
       "summary_hu": "A CMR-egyezményt felvették a Logisztikai Hírességek Csarnokába IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
     },
     {
+      "id": "dec38be10e6885a247445a11",
+      "title": "Austria introduces ETS2 for road transport from 1 January 2028 - Nafta.hr",
+      "summary": "Austria introduces ETS2 for road transport from 1 January 2028 Nafta.hr",
+      "country": "Ausztria",
+      "category": "Egyéb",
+      "source": "Google News RSS – Horvátország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX1BLeWZ4UkhqRUozang3d2xpYU9GZ3cyQ1kxcno5aHk5TnBYNTJUckhNbnlhczk4UUpVMjNwb1hEYnFQemNpd3hKXzRoandIRm9GRE9rTGdDR1E4cFFjNk1ZUmtaUnJnOW5iZUZ5bHYyLWd3SHF6U2w3cE1lWUQ3YllBeTB1dVlxUzQ4?oc=5",
+      "published": "2026-12-07T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Ausztria 2028. január 1-jétől bevezeti az ETS2-t a közúti közlekedésben – Nafta.hr"
+    },
+    {
       "id": "d1386b491fcdd768cf7075b3",
       "title": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - БНР Новини",
       "summary": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings БНР Новини",
-      "country": "Románia",
+      "country": "Bulgária",
       "category": "Határ",
-      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWHk1YTJGZ05rSlBPa1dXVkVIUmVkcU1BUEtKcGthYUo4Sy1mcGN3cEttcjZMeng2TjJBRE5MLWNER2hZck85U0txZDRJQjlJZW16U0UzclZWUHdYZUVUamw3R3djV2FZWGM4VGVhQVRxQ2tuUnRuNHczU1I0MTlZTFIwWjE2NWMtQW9YUlNycnRVbGpOOTRmMktmbDNGbVFmaFlv?oc=5",
       "published": "2026-12-07T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Nagy tehergépjármű-forgalom a kapitan andreevói és a leszovói határátkelőhelyeken – БНР Новини"
+    },
+    {
+      "id": "99408ca6e5c5f8400cff4b32",
+      "title": "'My business is losing £1,000 a day due to boulder road closure' - BBC",
+      "summary": "'My business is losing £1,000 a day due to boulder road closure' BBC",
+      "country": "Írország",
+      "category": "Útlezárás",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02NlpCS1VDeGw5YXF0cEctcklIdFlzaUFweUk4UWZQcWpGTjY0TzhUOXlfNmtoM0RJaldzcGpBX0RTRV8wS0x1M1A5Smt5bldqeWdURl9VSmMtRmc?oc=5",
+      "published": "2026-12-07T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "„A vállalkozásom naponta 1000 fontot veszít a sziklatömb miatt lezárt út miatt” – BBC"
     },
     {
       "id": "ee4f8d017e64fc81c0359862",
@@ -3651,36 +3685,14 @@
       "urgent": false,
       "title_hu": "Az Engen támogatja a Truck Test 2026 versenyt a V-Max Diesel üzemanyaggal, mivel az üzemanyag-hatékonyság kerül a középpontba – SA Trucker",
       "summary_hu": "Az Engen támogatja a Truck Test 2026 versenyt a V-Max Diesel üzemanyaggal, mivel az üzemanyag-hatékonyság kerül a középpontba SA Trucker"
-    },
-    {
-      "id": "b655829b1dd97c2908a9d355",
-      "title": "New dual-fuel BELAZ dump truck on its way to Russia’s premier coal-mining region for field trials - СБ. Беларусь сегодня",
-      "summary": "New dual-fuel BELAZ dump truck on its way to Russia’s premier coal-mining region for field trials СБ. Беларусь сегодня",
-      "country": "Oroszország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeXFzenFsOHdDTWhCeUNlRDZuVmJ5cXpYMFNVZmpuSGE4WGVyRDBCSkFDSEM1aGl5eGZCYmtYdnFDVXhhWnFHSm5TcElLOG05XzNXSWYydGw1SUJQckVkZzJ6RDRPaTNySC03YWdvek82NWhYUVViQUlzLTNuMkZBcU1JUktyUkNYbnM3VFZxSmlHY2tZcnNvMUx2QjVMbmdDWk1wVGtrR1FqcW5PQklqTWxfSGpaNzBXY0xYaDF6UVI?oc=5",
-      "published": "2026-11-27T09:38:00+00:00",
-      "urgent": false,
-      "title_hu": "Új, kétféle üzemanyaggal működő BELAZ dömper tart terepi tesztekre az oroszországi fő szénbányászati régióba – СБ. Беларусь сегодня",
-      "summary_hu": "Új, kétféle üzemanyaggal működő BELAZ dömper tart Oroszország legfontosabb szénbányászati régiójába a terepi tesztekre СБ. Беларусь сегодня"
-    },
-    {
-      "id": "2e4423a4dab7017ac35f059c",
-      "title": "Solin-Klis road closure: overnight works and detour - KarloBag.eu",
-      "summary": "Solin-Klis road closure: overnight works and detour KarloBag.eu",
-      "country": "Horvátország",
-      "category": "Útlezárás",
-      "source": "Google News RSS – Horvátország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQamVZYWdSUDNYMzBzVkFYTkJGQVV5WkFiV01VeHJMbkxiV3FCSkJCTWl0aW9PcDR4X2RwQ2JtckNDWW1SeTNkX3phRlE5eXp1RXFnT1V4WTZJZHJvZTBjU29WbjN4ZlMtV1A3TndKWTBrbTFxNThEZThzWFBaeE95cndNVVRjVkcySnlHaVZ0SkZQVlhuM1V2dHZPWXpPOEpWUjh6VmhjRFp2UGtsOC10QlJuT0s3S0k?oc=5",
-      "published": "2026-11-27T09:25:41+00:00",
-      "urgent": false,
-      "title_hu": "A Solin–Klis út lezárása: éjszakai munkálatok és kerülőút – KarloBag.eu"
     }
   ],
-  "updated_at": "2026-12-19T00:40:39.902070+00:00",
-  "sources_ok": 34,
+  "updated_at": "2026-12-19T06:27:52.951884+00:00",
+  "sources_ok": 32,
   "sources_total": 34,
-  "sources_failed": [],
+  "sources_failed": [
+    "Google News RSS – Magyarország fuvarozás",
+    "Google News RSS – Szlovénia fuvarozás"
+  ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
