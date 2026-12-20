@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "6cde7bc4ed7fd137f283062a",
+      "title": "UK Electronic Travel Authorisation (ETA): What Irish hauliers need to know - HGV Ireland",
+      "summary": "UK Electronic Travel Authorisation (ETA): What Irish hauliers need to know HGV Ireland",
+      "country": "EU",
+      "category": "Egyéb",
+      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPQjIyZE5JU0FlZ0h6Wm03enNWa3l4TWNOSzdJMHBDWmFPT281VmctSUduQkFfVzNBRnVpQ1VGTnVUZllWVzRCMGJTTWZRMnNJbXRKYWlWQUs0ZUZIaTRTcEZxR0ZkVDF4SDdjODV1V3dQRGhyRHlXcVhjRkR6Y1hxZWtDTUpnNmhSZFBwbWlUU1dGa3F1YmxwSWw2enB2MnVI?oc=5",
+      "published": "2026-12-20T07:55:10+00:00",
+      "urgent": false,
+      "title_hu": "Egyesült Királyságbeli elektronikus utazási engedély (ETA): Amit az ír fuvarozóknak tudniuk kell – HGV Ireland"
+    },
+    {
+      "id": "95175584c6f4fa7b438fc744",
+      "title": "HGVs diverted following rockfall at Mont Blanc Tunnel - HGV Ireland",
+      "summary": "HGVs diverted following rockfall at Mont Blanc Tunnel HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVWtPeExmYlFtVEExMExvYTFzNGt2Q3RXSXk3TjZWV2ZITjFha3dCWmQwbzliLXZYRHpVZndDX2dYd2VuZkNPc0htM1ppalZGUmxaZTdLNWV0NExKSkgxTnd5aExzeVd5OVBDM2NEOUQtS205amRXWUpfQnZIQklCclMwMnhNNGZr?oc=5",
+      "published": "2026-12-20T07:44:51+00:00",
+      "urgent": false,
+      "title_hu": "A Mont Blanc-alagútban történt kőomlás miatt elterelték a nehéz tehergépjárműveket – Nehéz tehergépjárművek Írország"
+    },
+    {
+      "id": "c4dd50a05bab43b540566698",
+      "title": "Irish Ferries brings Dublin–Holyhead sailings forward from 5 January - HGV Ireland",
+      "summary": "Irish Ferries brings Dublin–Holyhead sailings forward from 5 January HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeXJabGkxc2IxcmdzaGxWUnZJY1ZlZ3lOMUQtRVhfRTRCTzh6bXVsSUFseWFWVlFpWkY0a2I1SmdtQ2ZfenNoVG9XbEQwNm9aNVlfbnN4YTdJdlBHQXdRdjZZbDU5STJYaktOdXhYbVpFbExNSjgtZkZLVm9iaFpIS2ItUW9WdlB3cFUzQmtpeUVNNE02Mm5nVDVYUG8?oc=5",
+      "published": "2026-12-20T07:44:51+00:00",
+      "urgent": false,
+      "title_hu": "Az Irish Ferries előrehozza a Dublin–Holyhead járatokat január 5-től – HGV Ireland"
+    },
+    {
       "id": "4f312c6af0aea6715ae72366",
       "title": "Ukrainian trucking companies must renew their licenses in 2027 - UA.NEWS",
       "summary": "Ukrainian trucking companies must renew their licenses in 2027 UA.NEWS",
@@ -40,9 +76,9 @@
       "id": "c8caa846e1bba6b17b11dc2e",
       "title": "Georgia to raise truck transit fees by 43%, Armenian freight company chief says - CIVILNET",
       "summary": "Georgia to raise truck transit fees by 43%, Armenian freight company chief says CIVILNET",
-      "country": "Dánia",
+      "country": "Oroszország",
       "category": "Egyéb",
-      "source": "Google News RSS – Dánia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yNHRxTUxzQXB1RHg5LXNGWlhvQlN0cnE2X1R0NkpMSm0zNVdOX3lUeEkyWG8zemMtTFpYWjVuUF9MTmZwRFBlVFJuUQ?oc=5",
       "published": "2026-12-19T10:22:39+00:00",
       "urgent": false,
@@ -743,7 +779,7 @@
       "summary": "Russia considers regional expansion of Platon truck toll system IntelliNews",
       "country": "Oroszország",
       "category": "Útdíj",
-      "source": "Google News RSS – Albánia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Észtország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZF9xZm9paFlwUERvdFJMU0R3ZGU4cnphdDEwOEI3VlFlUk5zYTNjSzNRbS1YS0VNajhYQUszdE52LWVXQmFnaEUwNDZRck1QUzd5MnczaDNmaHhlX19RY2xkbDc0cnMxOEtaWWhydkpuY19kVUZ4NXRiTnM3T0k4Z0JfZ095d2R6bFVyQWpzb1dvaDlSbjZR?oc=5",
       "published": "2026-12-15T21:07:24+00:00",
       "urgent": false,
@@ -1965,7 +2001,8 @@
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3aWU2bWxBbWpkV1VqaUJKbjZTVkJxS2huMTJtSkZlcHhvWnF6OXJDZlc1TjVKZndUcnowVHozdXhtVzhxRWNOQ1JlbTd5QQ?oc=5",
       "published": "2026-12-09T08:00:00+00:00",
       "urgent": false,
-      "title_hu": "Svédország szigoríthatja a kabotázsszabályok megsértése miatti büntetéseket és a fuvarozási ügyfelek felelősségét – trafficban.com"
+      "title_hu": "Svédország szigoríthatja a kabotázsszabályok megsértése miatti büntetéseket és a fuvarozási ügyfelek felelősségét – trafficban.com",
+      "summary_hu": "Svédország szigoríthatja a kabotázsszabályok megsértése miatti büntetéseket és a fuvarozási ügyfelek felelősségét trafficban.com"
     },
     {
       "id": "d75c165d4fdc80fe6f764ca2",
@@ -2138,18 +2175,6 @@
       "title_hu": "Teherautó-forgalmi korlátozások december 8-án: Ausztria, Olaszország, Liechtenstein és Spanyolország – trafficban.com"
     },
     {
-      "id": "7b9d7aca2876ba6640b00c53",
-      "title": "Driver dead after wrong-way collision with transport truck on Hwy. 401 - CTV News",
-      "summary": "Driver dead after wrong-way collision with transport truck on Hwy. 401 CTV News",
-      "country": "Hollandia",
-      "category": "Egyéb",
-      "source": "Google News RSS – Hollandia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObEs0M3FfSG80dXVaQ1IwOXJMUGpkdENIUG9DblhpTGNRYmlxcXNEd01xUEk5ZmhNeERZY0ZidnJhTlJvR2dLYm5OaE5ReUNXeGtFNGFNWi1hd1FYOVlVQ0FYQnlldTgxdlFMTnhkM0NVSGdnMWJKcmRoMk0zN3RUcXpXMzdINndmektIeTNTaGJINlRtdEdvRFdIZTY2ek94TDRPQTJ2OERsbzNvSDNUOFFNMFUweFltdU9CQjJkS2trZ2lwQ1NxSGtwNnl3QQ?oc=5",
-      "published": "2026-12-08T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Meghalt egy sofőr, miután rossz irányban haladva összeütközött egy teherautóval a 401-es autópályán – CTV News"
-    },
-    {
       "id": "6a88cf8815cca130a2c59ee5",
       "title": "Building Iraq’s future as a regional trade hub - IRU | World Road Transport Organisation",
       "summary": "Building Iraq’s future as a regional trade hub IRU | World Road Transport Organisation",
@@ -2173,6 +2198,18 @@
       "urgent": false,
       "title_hu": "Nyitott gondolkodásmód: a CEVA Logistics dekarbonizációs kézikönyve – IRU | Nemzetközi Közúti Szállítmányozási Szövetség",
       "summary_hu": "Nyitott gondolkodásmód: A CEVA Logistics dekarbonizációs kézikönyve IRU | Nemzetközi Közúti Szállítmányozási Szövetség"
+    },
+    {
+      "id": "7b9d7aca2876ba6640b00c53",
+      "title": "Driver dead after wrong-way collision with transport truck on Hwy. 401 - CTV News",
+      "summary": "Driver dead after wrong-way collision with transport truck on Hwy. 401 CTV News",
+      "country": "Hollandia",
+      "category": "Egyéb",
+      "source": "Google News RSS – Hollandia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxObEs0M3FfSG80dXVaQ1IwOXJMUGpkdENIUG9DblhpTGNRYmlxcXNEd01xUEk5ZmhNeERZY0ZidnJhTlJvR2dLYm5OaE5ReUNXeGtFNGFNWi1hd1FYOVlVQ0FYQnlldTgxdlFMTnhkM0NVSGdnMWJKcmRoMk0zN3RUcXpXMzdINndmektIeTNTaGJINlRtdEdvRFdIZTY2ek94TDRPQTJ2OERsbzNvSDNUOFFNMFUweFltdU9CQjJkS2trZ2lwQ1NxSGtwNnl3QQ?oc=5",
+      "published": "2026-12-08T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Meghalt egy sofőr, miután rossz irányban haladva összeütközött egy teherautóval a 401-es autópályán – CTV News"
     },
     {
       "id": "a9d0e42ce7d23602620f837c",
@@ -2312,6 +2349,18 @@
       "summary_hu": "A CMR-egyezményt felvették a Logisztikai Hírességek Csarnokába IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
     },
     {
+      "id": "dec38be10e6885a247445a11",
+      "title": "Austria introduces ETS2 for road transport from 1 January 2028 - Nafta.hr",
+      "summary": "Austria introduces ETS2 for road transport from 1 January 2028 Nafta.hr",
+      "country": "Ausztria",
+      "category": "Egyéb",
+      "source": "Google News RSS – Montenegró fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX1BLeWZ4UkhqRUozang3d2xpYU9GZ3cyQ1kxcno5aHk5TnBYNTJUckhNbnlhczk4UUpVMjNwb1hEYnFQemNpd3hKXzRoandIRm9GRE9rTGdDR1E4cFFjNk1ZUmtaUnJnOW5iZUZ5bHYyLWd3SHF6U2w3cE1lWUQ3YllBeTB1dVlxUzQ4?oc=5",
+      "published": "2026-12-07T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Ausztria 2028. január 1-jétől bevezeti az ETS2-t a közúti közlekedésben – Nafta.hr"
+    },
+    {
       "id": "d1386b491fcdd768cf7075b3",
       "title": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - БНР Новини",
       "summary": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings БНР Новини",
@@ -2322,18 +2371,6 @@
       "published": "2026-12-07T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Nagy tehergépjármű-forgalom a kapitan andreevói és a leszovói határátkelőhelyeken – БНР Новини"
-    },
-    {
-      "id": "dec38be10e6885a247445a11",
-      "title": "Austria introduces ETS2 for road transport from 1 January 2028 - Nafta.hr",
-      "summary": "Austria introduces ETS2 for road transport from 1 January 2028 Nafta.hr",
-      "country": "Ausztria",
-      "category": "Egyéb",
-      "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX1BLeWZ4UkhqRUozang3d2xpYU9GZ3cyQ1kxcno5aHk5TnBYNTJUckhNbnlhczk4UUpVMjNwb1hEYnFQemNpd3hKXzRoandIRm9GRE9rTGdDR1E4cFFjNk1ZUmtaUnJnOW5iZUZ5bHYyLWd3SHF6U2w3cE1lWUQ3YllBeTB1dVlxUzQ4?oc=5",
-      "published": "2026-12-07T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Ausztria 2028. január 1-jétől bevezeti az ETS2-t a közúti közlekedésben – Nafta.hr"
     },
     {
       "id": "956dc51e7ebebbd0856a715a",
@@ -2713,7 +2750,8 @@
       "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbGFmSGJDNUJfcGFZS1FjcG02Sy0wMGN0N19LWk53T1RrZ1N3dUQzSTRISlV0M0RmMU4wdnhJV2pLSGRrOEU4RTJrdndZUldzZmYwX3ZLNkMzYU9rRWZUaEZRSlcwUmNCYWFsTXpBSXU1cjJwUmRyRTJ6NkFPT0s3OWVMRjhSZEVVYTc0MVhwUUl4T1R3WWJMWGxRbTNua1MyR0NEaWtRVy15YnB3?oc=5",
       "published": "2026-12-04T08:00:00+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Egy jelentés szerint Európa naponta 200 millió eurót fizet dízelprémiumként – Transport & Environment"
     },
     {
       "id": "d55c278daafe3b202ab6fecb",
@@ -2748,7 +2786,9 @@
       "source": "Google News RSS – Hollandia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVVVQS0tTekpxUzhDU082V0M3TXlzZnIwNXktUndXQ205d3JuMExTVUx4UFZFYzZFdlJJV3J6MUhZalc0T3VZZWd6czhuaURzVmpPamJ1UWdPTXkzUi1Fd2xBMlpfWXR1eXRZZFFoMTI2a1F4UEVnWFllcXp4bV9nSFdkcmxMa3lreUtFcHVMRHc5dGJoNTZxWVVRWUVWUTNKektULUs2cmFkQ1Q3aUZNSEFhVTRuQzBWYmpHT2doMVI1eTRTWFFxcWZjWU1YaU1WWkxZeWlsd2x4b0hBOFpMUWpjQmt3emUzRG5xZjdSNXVPcVRyRVJR?oc=5",
       "published": "2026-12-04T08:00:00+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Hollandia továbbra sem tagja a METSAF-nak; a közlekedési ágazatnak a jövedéki adó csökkentésével és adókedvezményekkel kell kezelnie a gázolajárak kérdését – TTM.nl",
+      "summary_hu": "Hollandia továbbra sem tagja a METSAF-nak; a közlekedési ágazatnak a jövedéki adó csökkentésével és adókedvezményekkel kell kezelnie a gázolajárak kérdését TTM.nl"
     },
     {
       "id": "05537406282552ef3b061fa6",
@@ -2982,7 +3022,8 @@
       "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcnhENFhXbUFFQ2R0TVYxbkxHaUFzWEhiX1RJMHV6ZmtkYU4xXzlmUnkzMkhqSnVKakVfWmlmeFpMZTk5SkVLcXFZUG1RWk8wRkl6MXFzNjRXSTF4VkFSVzcxZjlqeHp3cHloY0RnOE1UNlo1anhwWUNlZWdIdjF1Sjd0dWJsR0hfdXJOUS1SYVFMS1BkdkdIRDFVRVFyMzl0eWJBUVJrZGnSAa4BQVVfeXFMT3VUTDJubWpIeDhCNTh4T2JRNDZQQWNmcUdJMXZIQmNnemN6cTdwcmpmNXJ4VmpfdDFJdUdINEQ5X1phXy1ZSDFPODM1WTk0SUtnckVGRENqRWY5NXNIT1hxc1dYYm5ISzdFMWVBNWlCbk85M0FnVGV2SHFIWFlBUExHWVF5Mzlwc18yZ2tMeXNMZTRJYnU5cTFjMEx3QU5hV1pSdDJxZ2VpSGJrTlNR?oc=5",
       "published": "2026-12-03T08:00:00+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Motorkerékpáros halt meg egy vontatóval történt ütközésben a kulai útdíj-fizetési ponton – NST Online"
     },
     {
       "id": "7ac68f030fe5f2d2bf6809a5",
@@ -3178,7 +3219,9 @@
       "source": "Google News RSS – Finnország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVkdxQjZFR2tMMGw2bE9WdWNka05tMWQwbFFMTzV1bG1wenNfT0N4bmV1QTl5MF9wM0p6UUhxbm5jdDVObkVoYVByT1RSbzZnWVQ5TExCeS1pbVV3NHZXT3dYa2FTLXpkVFBsMGs1V0FkWGR1Nkc1WFZJRm9LdURBd0lPX25lU215RDBmWDIyT0V4a1FHbXpNTEtKZWZNTERHc3k5WmJBVUtEOFlGcVdfdWxpbHp4MGc2enpXRWtaQ1VLdzFqc3IxaFJXQi1NZ1Nac0J1dGJ4RTRnYWVJZGtSTWMyUzFFTm5ZVlFr?oc=5",
       "published": "2026-12-01T13:23:23+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "A Janus Electric elindítja az első amerikai dízelről elektromosra átalakított teherautót az Ability Tri-Modal számára – NewsBreak: Helyi hírek és értesítések",
+      "summary_hu": "A Janus Electric bemutatja az első amerikai dízelről elektromosra átalakított teherautót az Ability Tri-Modal számára NewsBreak: Helyi hírek és értesítések"
     },
     {
       "id": "a8c8833ba0275dc98deeb3fe",
@@ -3663,47 +3706,9 @@
       "published": "2026-11-28T08:32:23+00:00",
       "urgent": false,
       "title_hu": "31-en haltak meg, amikor egy üzemanyagszállító tartálykocsi kigyulladt egy kairói autópályán – Bol News"
-    },
-    {
-      "id": "3cf2aad2805222cf2019ddc0",
-      "title": "Nitin Gadkari-led Road transport ministry announces five times penalty for drivers who deliberately mask - The Times of India",
-      "summary": "Nitin Gadkari-led Road transport ministry announces five times penalty for drivers who deliberately mask The Times of India",
-      "country": "Albánia",
-      "category": "Egyéb",
-      "source": "Google News RSS – Albánia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQdzQzNnUtaWxPbjM0aVA2MFJoNTdCdWJGSGpWdjdTMVhra3QxdHNXcTFPOXVnOXBTdUl1SlBXM0FrUG5yTjFJbGs2Sk5rYTRlQVVqYWNDdklJbm1oUzM0cWg1S2NFVmRlMzY4N2FsSm5vdks5bXpLcGtyM0lFR1BjSmV0QWd3OERXTG9DZlNDSkZJQVdNdXAtYmFhcmpZdVVoaGxmNW9PTVl0dUNKMzFscWlqSEZpWlVoSEtVTkFoN0QtRHRzM0taczBocV9VeF9lTUtWeTFPVFpfaXZzTmpmQjV1ai1SY0pjenhYd2FGU3lEY0EyZlUxM0tWaWpFSFRVOVY3OTNZQmVvXzZCYUlGcFhibHhpTlVjYTBIM0RONVd3YjVYclBvQzBEb28xZW4xLUdnWFB0NHRGS2FCSEFOY1BMRnI1UUVleTRqdEUxOHNOX09EclU1alFkOFJSUjZwSWR1dmIyNW1wNnR6WjA3a0dqOWdBQ3BZeXp2cFpMWjFhcFd2ZmxXZzdyeTBDeXNBTGROWnNMYzEyU1J5MkhtNVJKdTRGQWc1Y2d0aG530gGzA0FVX3lxTE92ekpqdGtpMEh4SGRVa2YyQUVGQnItZW9ieHptbk5hdGlfTnpTLU1xMF9WNm1PZF9hNG9FMEZoTlFGWjRCbFFCOXNtbFdiWDhSQzFROFp6YlBrbkxDSHl5bzY1Q1I1VzJLRUx6RzNOM3BOdUE5NEtvdTB1dHo5cFRLZV83QXI1WFlVdWhLbTFoXzMwNUE4RkZ5SXZtaVVPWlVOWHFhV2dXUzkya3RTU0RydUtZdjJCakZpVm5ERmJaNlRpNEYtNUl5eXJXdTFUWUxNVVRER1Q5QldwdVFZa2tMTHR4a2R6UFoyemliMVdqVHU4aFYwZWVNclBFNU1ZVVNDUl9aRDdIUEM4U2lCeUVZMzV5Q0ttb2IyZ1BCZkZGbmR6ZWtoSDhSX0RjNURuM0M2Z0dWdWI3Vm43RFpxZ0JCZXBSRjhCTGFtdWloS2V3ZUQ1QVh3WV82WGltLXFCbFBWZVUwN1kyWUdSaW5yOTl6dlJVTVRORmlaQjRkYlVfQ2NMN0RFX3l1dmtobkYtY3lLZm56WlZ6UUdEejNydjUwN1VlTV9sbzRDOEhHMS1nV0tvbw?oc=5",
-      "published": "2026-11-28T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Nitin Gadkari vezette Közlekedési Minisztérium ötszörös büntetést jelentett be azokra a járművezetőkre vonatkozóan, akik szándékosan nem viselnek maszkot – The Times of India",
-      "summary_hu": "Nitin Gadkari vezetésével a Közúti Közlekedési Minisztérium ötszörös büntetést jelentett be azokra a járművezetőkre vonatkozóan, akik szándékosan elfedik a rendszámot – The Times of India"
-    },
-    {
-      "id": "2d4bfb9ae5894f3d9115f235",
-      "title": "Kennedy International Transport marks 30 years with five new Scania 660 S trucks - HGV Ireland",
-      "summary": "Kennedy International Transport marks 30 years with five new Scania 660 S trucks HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRW5YUE1VSFd0WTB2Z0dwRy1JckZuejY2T21SVkx6Tmlsem9MMjF2NEdYcDJyZUJQU0FmSWY3N0k5b3FrYmsyVEp4ak8wdEYyd0FpWHNmZzYxR2FqS2ZpdTRWdHhfc2J2SVNtTGFMREIweXRVNzJMTG5SRDZJM2dtSmdCWVc0RUxrdG5MQXN5RmdYR3g3MExmd2ZkRUJGckJkeHRySWNmbFFOSjRl?oc=5",
-      "published": "2026-11-28T07:24:56+00:00",
-      "urgent": false,
-      "title_hu": "A Kennedy International Transport 30 éves fennállását öt új Scania 660 S teherautóval ünnepli – HGV Ireland",
-      "summary_hu": "A Kennedy International Transport 30 éves fennállását öt új Scania 660 S teherautóval ünnepli HGV Ireland"
-    },
-    {
-      "id": "ce06f57143d26e2fb59b005c",
-      "title": "Queclink launches entry-level mobile digital video recorder - HGV Ireland",
-      "summary": "Queclink launches entry-level mobile digital video recorder HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNYm5tSnBPc09qc09LYmo1aFdwWmUxRkhDY1N1YklRazQwZTFSYS1TV3VnTWpBaUxRWlVRY1Rid0hQY2V3X0dQQ2Jtcy1lSnpxYlg1UnBZdXVCTk5QZ0ZZM1ZWUGJDVkNzbVRpWEQ3cHRGTjhKS3h1al9Ic29lRkdZaWY4V0MxNTBmV3pxeHdOcFY?oc=5",
-      "published": "2026-11-28T07:24:56+00:00",
-      "urgent": false,
-      "title_hu": "A Queclink bevezeti a belépő szintű mobil digitális videórögzítőt – HGV Ireland"
     }
   ],
-  "updated_at": "2026-12-20T01:59:47.735186+00:00",
+  "updated_at": "2026-12-20T08:22:34.423720+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
