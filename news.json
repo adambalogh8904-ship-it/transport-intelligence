@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "4924b6028c6c8e9c2c983758",
+      "title": "BTA :: 10-Kilometre Truck Tailback Forms at Kapitan Andreevo Border Checkpoint - БТА",
+      "summary": "BTA :: 10-Kilometre Truck Tailback Forms at Kapitan Andreevo Border Checkpoint БТА",
+      "country": "Bulgária",
+      "category": "Határ",
+      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yMW8yNkp3MWk2NDFJVkp3M191N0dSWTlFdmx4ZDk1cEkzSklLMXE1VENLTlY0QjRkUUNMMlFHUEJSQTRXdHlUMkZxb1o0RnRPd2d2NGxfcWw1UVZzUFhfWkVKTQ?oc=5",
+      "published": "2026-12-21T19:42:43+00:00",
+      "urgent": false,
+      "title_hu": "BTA :: 10 kilométeres kamiontorlódás alakult ki a Kapitan Andreevo határátkelőhelyen – БТА"
+    },
+    {
       "id": "423d0ef6b8521fee066e9e8c",
       "title": "Lithuania to introduce new road toll system in 2027 - BurgasMedia",
       "summary": "Lithuania to introduce new road toll system in 2027 BurgasMedia",
@@ -20,9 +32,21 @@
       "category": "Egyéb",
       "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOUxGOE15Y2RTX25JUGpVdy1YZmt6NkgyQ1hHV3Bpa2Mxb3p6S1IxWjJSbWRrMmlhT2EzZE10U20wWDRUYlNqbXNMM08zVk10Skt4TU5uX1REdXlHQ2swSnV1RW5JWlBNTmF1aU9mWkFTMDBBN0pLQUlBUTBZNE9GdnNCa2hMaHE0aGRYbjE2RUdlVGxfdk1nQ0VlNW9tdnhVRTByaA?oc=5",
-      "published": "2026-12-21T13:12:47+00:00",
+      "published": "2026-12-21T13:12:31+00:00",
       "urgent": false,
       "title_hu": "A nehéz tehergépjárművek vezetőit arra kérik, hogy legyenek különösen óvatosak a Nemzeti Lassítás Napján, december 23-án – HGV Ireland"
+    },
+    {
+      "id": "29eeb5ca5b4c909e2e3be9a5",
+      "title": "Call for support for businesses affected by Stranraer road closure - BBC",
+      "summary": "Call for support for businesses affected by Stranraer road closure BBC",
+      "country": "Írország",
+      "category": "Útlezárás",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBJMXFGYzhIRDNqNGRKcUlNR09hSHFpd2tzd0M2ZTVYOUNIZlJvLW4wbHJmd1BIWTBjeGQ3c3loRFpnMUpXN19rdElNZHpoRGYyNkh5Y1laN1Y0M3c?oc=5",
+      "published": "2026-12-21T13:00:05+00:00",
+      "urgent": false,
+      "title_hu": "Felhívás a Stranraer útzár által érintett vállalkozások támogatására – BBC"
     },
     {
       "id": "71e44ac9d4410d0a66e0671d",
@@ -55,23 +79,11 @@
       "summary": "France and Spain lead used-truck enquiries with 40.5% Trans.INFO",
       "country": "EU",
       "category": "Egyéb",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aYUVGMWtLM2lKMm9fU2NSTXV4dVBYM2U1SDNOdk5QWnVKSFpVTHlYSnIteTFMQ0xJdlZEOXhRUGxTYmxJNlN4cFVMbTVJTElvbXd6OXpWOU5oNk1EdmVGSFdKQk41M0lUcHUyZFRCc0NxQQ?oc=5",
       "published": "2026-12-21T04:55:17+00:00",
       "urgent": false,
       "title_hu": "Franciaország és Spanyolország vezeti a használt teherautókra vonatkozó érdeklődéseket 40,5%-kal – Trans.INFO"
-    },
-    {
-      "id": "4924b6028c6c8e9c2c983758",
-      "title": "BTA :: 10-Kilometre Truck Tailback Forms at Kapitan Andreevo Border Checkpoint - БТА",
-      "summary": "BTA :: 10-Kilometre Truck Tailback Forms at Kapitan Andreevo Border Checkpoint БТА",
-      "country": "Bulgária",
-      "category": "Határ",
-      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1yMW8yNkp3MWk2NDFJVkp3M191N0dSWTlFdmx4ZDk1cEkzSklLMXE1VENLTlY0QjRkUUNMMlFHUEJSQTRXdHlUMkZxb1o0RnRPd2d2NGxfcWw1UVZzUFhfWkVKTQ?oc=5",
-      "published": "2026-12-20T19:56:22+00:00",
-      "urgent": false,
-      "title_hu": "BTA :: 10 kilométeres kamiontorlódás alakult ki a Kapitan Andreevo határátkelőhelyen – БТА"
     },
     {
       "id": "81ac04aeae34f220fb741aa2",
@@ -337,7 +349,7 @@
       "summary": "Geodis and Sennder expand Castrol’s Belgium-Germany electric truck corridor electrive.com",
       "country": "EU",
       "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOODRJeVNQQW1idmtQRnpZUWlzUnpuWXk5VGc1dXVGbVI5UXF0VU9iLXF1czBZZnRrU09VWk9qRnU4dGdnUVpvVWNTdDJGMi05T094a1ZzV1pBNGlQMTV5OU9yR1JNYVo2TGlSdTZMVVVHa3gxVDdBTjVMNzVSQm9FMHdjd3pGS0RXRzQzcFdBQTdOeW5MTTFPb1I2aWwzSEN4ODRCR0hXa2tRUVZsS2tfbHh3?oc=5",
       "published": "2026-12-18T14:30:00+00:00",
       "urgent": false,
@@ -569,9 +581,9 @@
       "id": "b44593c5d9b4d0a1ecb7475d",
       "title": "GEODIS and sennder Launch Electric Truck Corridor for Castrol - The EV Report",
       "summary": "GEODIS and sennder Launch Electric Truck Corridor for Castrol The EV Report",
-      "country": "Németország",
+      "country": "Belgium",
       "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORzN5YWJVX3N1azFQbjVBM1dBakRLWEc4SC1SR3ZlLUFFR2VadmRFdEcwamFkOXg3dkd1aFNGdU51T2ZUUjVBRTI3R0tKQ3VHRkRzbkJUbG5TdDMzU1Y5VXBRTkVCNzdycW1NQW9WUkE0VTdBOXhBQU5WZ2ktOEtvSjVhWGtWQlBIMjJqaGhOcw?oc=5",
       "published": "2026-12-17T11:46:14+00:00",
       "urgent": false,
@@ -740,9 +752,9 @@
       "id": "85400643ede567bfd6ac38f5",
       "title": "GEODIS and sennder launch an electric truck corridor in Europe - India Shipping News",
       "summary": "GEODIS and sennder launch an electric truck corridor in Europe India Shipping News",
-      "country": "Németország",
+      "country": "Belgium",
       "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWHIzc3lHUnNfUDNsZTRsenRwTHUtYlNILW1JWUtTX1dhMEwzOFgtTDEwTVVLRWM0NVpTWGd3YzhXc2hCeVdkRU10S2lHMDJCTDdBTGd6TGRYeGNLNXlhZnE3V3pJWnpMdjZ4MjNFeVZ1SzhyU3RMR0puMm1PZ1FsYjBDejEtc0F4T285aVQ4bkJuQ1RkY05IdEJJZGdMQ0JpRHpqTERRMTRkejNwdmNPaG95Tmt1U3M?oc=5",
       "published": "2026-12-17T03:32:00+00:00",
       "urgent": false,
@@ -1015,7 +1027,8 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSGFqU05jYkFrczJ2LWVFb0czSVJaaE55OTlUWEJ2dUlYZnVKRnlqaDZBaE1fLU5ja0NkV2tERW9WMUo1ejBzcEpRZFNsRWgwdzdFWFhfNjhGNEhvS3N5Nlh1TDdLOFpaTDVIdTR6N1NKelcyeHhHVHF5cEVtd3EtVlpfQ0xKMHRXYTRRRUNEa2VIS2FBbXVjbTRZUjlMVDJjcldpUHRzRjRjLWVYUUYzNlVn?oc=5",
       "published": "2026-12-15T14:37:49+00:00",
       "urgent": false,
-      "title_hu": "Egy nő meghalt, miután elütötte egy 18 kerekű teherautó a Hardy Toll Roadon, mondja el Harris megye 4. körzetének rendőre – KHOU"
+      "title_hu": "Egy nő meghalt, miután elütötte egy 18 kerekű teherautó a Hardy Toll Roadon, mondja el Harris megye 4. körzetének rendőre – KHOU",
+      "summary_hu": "Egy nő meghalt, miután elütötte egy 18 kerekű teherautó a Hardy Toll Roadon – mondja el a KHOU-nak Harris megye 4. körzetének rendőre"
     },
     {
       "id": "b841d809b42428741cfe8773",
@@ -1047,7 +1060,7 @@
       "summary": "Milence opens truck charging park near German-Polish border electrive.com",
       "country": "EU",
       "category": "Határ",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPb2pURXVhcjAtTllCYUJWdmtiTDhocnRLNWhGZmNpTklpQjV4aDBMWjBIdExUM0NpbWVnZUp1elptNGFOVWx2MUdqRWM3R1JzREdHNjJTaG82elBKdUd0cUZES2NCM003Z2ItU0V5VURwSFJHbmxmcXVfdW1KaXZ0bktsZUluV1JxMVFnamFYVUE3YkcxeW9Ua3U1VFNtUQ?oc=5",
       "published": "2026-12-15T13:00:00+00:00",
       "urgent": false,
@@ -1176,7 +1189,8 @@
       "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE03ZGdzaFZkZWVHT19TcllaT0NBZ0RZTWRSUG9XVGhUcXZOZHhvb3NMX3k5R21LeWMzQWtLOGNMTEJIWGE3X2pJZ0N4QURpUWE2VTBvR3FDUEFQMnozWC15MldsYzhTYkRfZnM3Uk80WXR3Q2NUWWQ4U0ItSEZVeGs?oc=5",
       "published": "2026-12-15T08:00:00+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Tehergépjármű-szállítási piac mérete, részesedése és iparági előrejelzés 2035-ig – Piackutatási jövőkép"
     },
     {
       "id": "d5ac6724eaa2ffef430a04b7",
@@ -1195,9 +1209,9 @@
       "id": "e51a2125816c49c720403714",
       "title": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - БНР Новини",
       "summary": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings БНР Новини",
-      "country": "Románia",
+      "country": "Bulgária",
       "category": "Határ",
-      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUZUekZ3dXJjTjZUVEJGbFpVYkdhcS1aM19EcjhCbGdlUmNrbm1adjNJYkRqNnZjeWZxc3lrcXp3UXY0TFlLVW41SVNpS29CdkpYMFlXc21iR2tqWjBxS0JCbUhOZk43eEFRbnhuY041QlpZM3lOY2N6STg0UXdtRFZwZ1VmdnV0WnBPNDE4WVBGblFURk9JWkliSm4zVlY2TlR3?oc=5",
       "published": "2026-12-15T07:27:06+00:00",
       "urgent": false,
@@ -1652,9 +1666,9 @@
       "id": "2b78a99bfb3c64ed0b0a3734",
       "title": "Hamburg port tests truck braking technology to generate electricity - Breakbulk.News",
       "summary": "Hamburg port tests truck braking technology to generate electricity Breakbulk.News",
-      "country": "Németország",
+      "country": "Ausztria",
       "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Ausztria fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQc1dJaDVsblVUaDl3MUhvWjhlMDdlY2Jib2xaU1VBUUswdm1ZUEUtbXJXS2U1SXFXc3NrTU9ybnZqcGI2aFRhNjJmQ19QdWxHd21yQXM4S1gzRlVxUEVKVGpaVDY5Q1ZJemgzZTU2VXZ1NzhkOHNfNDhOZ3pGdXZWc1p6ZVQ5dEVpMjRRRGpjdzQ2NUx1N2c?oc=5",
       "published": "2026-12-11T09:16:58+00:00",
       "urgent": false,
@@ -1691,7 +1705,7 @@
       "summary": "Off-Road Diesel Rebate Explained: Germany, France, the UK and the US Compared globaloilshock.com",
       "country": "EU",
       "category": "Üzemanyag",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50TFlqUUw3R3NramJRMHlLdGt5Vm15S0pBU0ZrZy1kM1V3SE1WY2I5OHZKeWR1cHo0YVotNHFJSmFHalY0YWUxZUQtTm5nRGJjUHlxcG9fWXQwVm9xX3FMQzFiaTU5Y25QMkNXd1A1TQ?oc=5",
       "published": "2026-12-11T08:00:00+00:00",
       "urgent": false,
@@ -2163,18 +2177,6 @@
       "summary_hu": "A litván rendőrség feltartóztatott egy 120 migránst szállító teherautót Lettországból BNN – Baltic News Network"
     },
     {
-      "id": "2928c6dfb87487053526d700",
-      "title": "Lithuania Detains Truck Carrying 120 Migrants - REFORM.news",
-      "summary": "Lithuania Detains Truck Carrying 120 Migrants REFORM.news",
-      "country": "Litvánia",
-      "category": "Egyéb",
-      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hMHhiLThLMVUxcGhIc0IyX0hoRXlGb296YnBfQ2NIeFctVVhIMldOYjlNc3gyZG5OMk02Y1FqR0JlUWFrOG96WjNzYlE3bVZ6S0ZfMzhpVEo5TW5yZHhid3djcXBGVTJOUS1wcmRPYldtR3hPcUZSMtIBfkFVX3lxTE00ejFHS05qd0dSb3NEZ20zX2J4RHJ0WU9ZYVZ2OGJiTHozMkNSNDgyRmNNVG1jRDdlNFp4Z3F4emtBLTJVcWlWaktEWDlLem1fX2o5Rzg4d3hsOEpwQ1k0WHhHbU04eDNZQnBhcWs0WHkwRUlqUVljQlMzai00Zw?oc=5",
-      "published": "2026-12-09T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Litvánia feltartóztatott egy 120 migránst szállító teherautót – REFORM.news"
-    },
-    {
       "id": "c00b92861f5c2e28a6b757f2",
       "title": "Lithuania intercepts truck carrying 120 migrants from Latvia further into Europe - Yahoo News Singapore",
       "summary": "Lithuania intercepts truck carrying 120 migrants from Latvia further into Europe Yahoo News Singapore",
@@ -2186,6 +2188,18 @@
       "urgent": false,
       "title_hu": "Litvánia feltartóztatott egy 120 migránst szállító teherautót, amely Lettországból tartott Európa belseje felé – Yahoo News Singapore",
       "summary_hu": "Litvánia feltartóztatott egy 120 migránst szállító teherautót, amely Lettországból tartott Európa belseje felé – Yahoo News Singapore"
+    },
+    {
+      "id": "2928c6dfb87487053526d700",
+      "title": "Lithuania Detains Truck Carrying 120 Migrants - REFORM.news",
+      "summary": "Lithuania Detains Truck Carrying 120 Migrants REFORM.news",
+      "country": "Litvánia",
+      "category": "Egyéb",
+      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hMHhiLThLMVUxcGhIc0IyX0hoRXlGb296YnBfQ2NIeFctVVhIMldOYjlNc3gyZG5OMk02Y1FqR0JlUWFrOG96WjNzYlE3bVZ6S0ZfMzhpVEo5TW5yZHhid3djcXBGVTJOUS1wcmRPYldtR3hPcUZSMtIBfkFVX3lxTE00ejFHS05qd0dSb3NEZ20zX2J4RHJ0WU9ZYVZ2OGJiTHozMkNSNDgyRmNNVG1jRDdlNFp4Z3F4emtBLTJVcWlWaktEWDlLem1fX2o5Rzg4d3hsOEpwQ1k0WHhHbU04eDNZQnBhcWs0WHkwRUlqUVljQlMzai00Zw?oc=5",
+      "published": "2026-12-09T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Litvánia feltartóztatott egy 120 migránst szállító teherautót – REFORM.news"
     },
     {
       "id": "2e627bead0164e18e323517c",
@@ -3690,24 +3704,17 @@
       "urgent": false,
       "title_hu": "A Janus Electric bemutatja az első amerikai dízelről elektromosra átalakított teherautót az Ability Tri-Modal számára, amelyet az Electrovaya akkumulátorai működtetnek – PR Newswire",
       "summary_hu": "A Janus Electric bemutatja az első amerikai dízelről elektromosra átalakított teherautót az Ability Tri-Modal számára, amelyet az Electrovaya akkumulátorai működtetnek PR Newswire"
-    },
-    {
-      "id": "c9ce7cfb50012aba61dfe66f",
-      "title": "Janus Electric launches first US diesel-to-electric truck conversion for Ability Tri-Modal, powered by Electrovaya batteries - TradingView",
-      "summary": "Janus Electric launches first US diesel-to-electric truck conversion for Ability Tri-Modal, powered by Electrovaya batteries TradingView",
-      "country": "Spanyolország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNVUNHYkY1b3cxVFdhQjN1UmJDczRFMGw5T2dxQjY1ODE0a3B4a0FETHY5X0gzVVYwU05zWlVGRUdXQm1IckxrVU9RNVJnWmlpSnBvTHdVOU1iMHpBTEE3STRZWHVZVGRtUXpKWVhWS3RpYVNtbzRxTjM2cy1kM1dubk9fekJvMUhEcEo5SkdXR0JjSmtNZ2FKaUxUZGJtTmVPQUtXczk3bEFqOXdOQjZhandtT1BvMXduWTRyRi1BcFluWEhjeDk1Mnh1anRVVjlWWkVSSmx2dkhMN0k4dndzOHJFZnNCNzZqYXFSS0M0WkNwdXNyeTVuMThYWVZXclBTS2w1eWVrWjBxTjFYTHdDZW1B?oc=5",
-      "published": "2026-11-30T13:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A Janus Electric bemutatja az első amerikai dízelről elektromosra átalakított teherautót az Ability Tri-Modal számára, amelyet az Electrovaya akkumulátorai működtetnek – TradingView",
-      "summary_hu": "A Janus Electric bemutatja az első amerikai dízelről elektromosra átalakított teherautót az Ability Tri-Modal számára, amelyet az Electrovaya akkumulátorai működtetnek TradingView"
     }
   ],
-  "updated_at": "2026-12-21T15:45:46.009210+00:00",
-  "sources_ok": 34,
+  "updated_at": "2026-12-21T23:06:16.754285+00:00",
+  "sources_ok": 29,
   "sources_total": 34,
-  "sources_failed": [],
+  "sources_failed": [
+    "Google News RSS – Görögország fuvarozás",
+    "Google News RSS – Németország fuvarozás",
+    "Google News RSS – Portugália fuvarozás",
+    "Google News RSS – Bosznia-Hercegovina fuvarozás",
+    "Google News RSS – Egyesült Királyság fuvarozás"
+  ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
