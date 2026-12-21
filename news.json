@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "407201594fa6c702d1c74c43",
+      "title": "France and Spain lead used-truck enquiries with 40.5% - Trans.INFO",
+      "summary": "France and Spain lead used-truck enquiries with 40.5% Trans.INFO",
+      "country": "EU",
+      "category": "Egyéb",
+      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aYUVGMWtLM2lKMm9fU2NSTXV4dVBYM2U1SDNOdk5QWnVKSFpVTHlYSnIteTFMQ0xJdlZEOXhRUGxTYmxJNlN4cFVMbTVJTElvbXd6OXpWOU5oNk1EdmVGSFdKQk41M0lUcHUyZFRCc0NxQQ?oc=5",
+      "published": "2026-12-21T04:55:17+00:00",
+      "urgent": false
+    },
+    {
       "id": "71e44ac9d4410d0a66e0671d",
       "title": "Ukraine Says Strikes on the Crimean Bridge’s Rail Line Halted All Traffic After November’s Road Closure - Thought Catalog",
       "summary": "Ukraine Says Strikes on the Crimean Bridge’s Rail Line Halted All Traffic After November’s Road Closure Thought Catalog",
@@ -24,6 +35,18 @@
       "published": "2026-12-20T19:56:22+00:00",
       "urgent": false,
       "title_hu": "BTA :: 10 kilométeres kamiontorlódás alakult ki a Kapitan Andreevo határátkelőhelyen – БТА"
+    },
+    {
+      "id": "81ac04aeae34f220fb741aa2",
+      "title": "BTA :: Turkiye Asks Bulgaria, EU to Ease Schengen Visa Rules for Truck Drivers - БТА",
+      "summary": "BTA :: Turkiye Asks Bulgaria, EU to Ease Schengen Visa Rules for Truck Drivers БТА",
+      "country": "Bulgária",
+      "category": "Vízum",
+      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbzh5MV9jSnlxWXAxODdvU1NOTXBDclNGYUV4S2FscEtFT0pZcFR6NHFURDUwc0dSOFpFenE5d2NqbVd0MTI3MjBBLXAxdU1meFJ6cE96RkZna1E5YkpteWFnUmZjNWZaaFgwMHc2eU5DMGpRZ1VaQXIwMTNFcG9IYlNaX2c0MEtTLVFBZ0RpeG5wUjVhcmpuclZrYjRzZDFkaHdWRWRqX28?oc=5",
+      "published": "2026-12-20T19:09:29+00:00",
+      "urgent": false,
+      "title_hu": "BTA :: Törökország arra kéri Bulgáriát és az EU-t, hogy enyhítsék a schengeni vízumra vonatkozó szabályokat a tehergépjármű-vezetők számára – БТА"
     },
     {
       "id": "58ae5f6cd0de40b7126a90f2",
@@ -115,9 +138,9 @@
       "id": "4f312c6af0aea6715ae72366",
       "title": "Ukrainian trucking companies must renew their licenses in 2027 - UA.NEWS",
       "summary": "Ukrainian trucking companies must renew their licenses in 2027 UA.NEWS",
-      "country": "Szlovákia",
+      "country": "Románia",
       "category": "Egyéb",
-      "source": "Google News RSS – Szlovákia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPV0JwbXNmTGoycTlwR1pVM1d6SjNpeEJHQmtLdnNTd1NsNmlwcGZ4WHpScW9raTNzcWU1UWtBdW1BcXNNQmVaQ0VRMHA0dEtvLTNyME1PVFhfREdSdC00eUJ3RzdRYlNoelctek51LVBqZ1hyRU5FX0lyVzNtVVgydlh0bzI0cVpXank2VTVRbzJiYXUwTlE?oc=5",
       "published": "2026-12-19T14:55:59+00:00",
       "urgent": false,
@@ -151,9 +174,9 @@
       "id": "c8caa846e1bba6b17b11dc2e",
       "title": "Georgia to raise truck transit fees by 43%, Armenian freight company chief says - CIVILNET",
       "summary": "Georgia to raise truck transit fees by 43%, Armenian freight company chief says CIVILNET",
-      "country": "Oroszország",
+      "country": "Dánia",
       "category": "Egyéb",
-      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Dánia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yNHRxTUxzQXB1RHg5LXNGWlhvQlN0cnE2X1R0NkpMSm0zNVdOX3lUeEkyWG8zemMtTFpYWjVuUF9MTmZwRFBlVFJuUQ?oc=5",
       "published": "2026-12-19T10:22:39+00:00",
       "urgent": false,
@@ -319,18 +342,6 @@
       "title_hu": "Közúti szállítás: a főszezon fellendítette az azonnali árakat – Upply"
     },
     {
-      "id": "81ac04aeae34f220fb741aa2",
-      "title": "BTA :: Turkiye Asks Bulgaria, EU to Ease Schengen Visa Rules for Truck Drivers - БТА",
-      "summary": "BTA :: Turkiye Asks Bulgaria, EU to Ease Schengen Visa Rules for Truck Drivers БТА",
-      "country": "Bulgária",
-      "category": "Vízum",
-      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbzh5MV9jSnlxWXAxODdvU1NOTXBDclNGYUV4S2FscEtFT0pZcFR6NHFURDUwc0dSOFpFenE5d2NqbVd0MTI3MjBBLXAxdU1meFJ6cE96RkZna1E5YkpteWFnUmZjNWZaaFgwMHc2eU5DMGpRZ1VaQXIwMTNFcG9IYlNaX2c0MEtTLVFBZ0RpeG5wUjVhcmpuclZrYjRzZDFkaHdWRWRqX28?oc=5",
-      "published": "2026-12-18T09:16:38+00:00",
-      "urgent": false,
-      "title_hu": "BTA :: Törökország arra kéri Bulgáriát és az EU-t, hogy enyhítsék a schengeni vízumra vonatkozó szabályokat a tehergépjármű-vezetők számára – БТА"
-    },
-    {
       "id": "ecf1b503b7ce03ad7d2fcd6f",
       "title": "Brussels proposes new liability for haulage subcontracting - HGV Ireland",
       "summary": "Brussels proposes new liability for haulage subcontracting HGV Ireland",
@@ -470,9 +481,9 @@
       "id": "6d1d29294ee6dc22472fc8dc",
       "title": "EU, Ukraine extend road transport agreement until March 2029 – European Commission - Interfax-Ukraine",
       "summary": "EU, Ukraine extend road transport agreement until March 2029 – European Commission Interfax-Ukraine",
-      "country": "Szlovákia",
+      "country": "Románia",
       "category": "Egyéb",
-      "source": "Google News RSS – Szlovákia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45bDVPTXN6SWxaUnpGdnJtWVBsTHhRT2NiLWo1UXV6OG5SQjJRX0lTMDYxWkV1WVJULUw3c0g1WUJfaElhOE5wSWpYVlhSRE40WVFkVlNuUVlFYjdhbF96R2Mzd9IBaEFVX3lxTE8wWlN4Q0VQVE5Yd0tydi1pSmF2Z2RxVExQV1Z4M2FXNkV4VFFveEk4VHRzeDVRM3ExY2lnajBjMVp5YkgybEpsWnhGRVRtSE0wYzhiWVBMcm9MbWh2akpGOWphcUdzT2l2?oc=5",
       "published": "2026-12-17T12:46:10+00:00",
       "urgent": false,
@@ -1703,19 +1714,6 @@
       "summary_hu": "Az OTS három prioritást vázol fel a regionális közúti közlekedési együttműködésre vonatkozóan 2029-ig Trend News Agency"
     },
     {
-      "id": "92fde123f3953105d924685f",
-      "title": "eTIR rollout accelerates across Central Asia and the Caucasus - IRU | World Road Transport Organisation",
-      "summary": "eTIR rollout accelerates across Central Asia and the Caucasus IRU | World Road Transport Organisation",
-      "country": "Franciaország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZWoxbjFtSzZwNEVaRmw5dVVpZnY4VFZLM25DclhaNlBsX0FZRjhnWWNPblRZRXZoQ3daY05TZGwzeG9WT3BKcW15RElPR0JHVjNJSU5hb25DaGVEQlpJeFpEUHFfbm9jLVBiUUZRMVotX2JMU0l6aHdaVlVQaGdrTVI2STFJSWJ4M2dFTFJ4YUZGY19nZjZ1OU5BbEdwMHhJNkhN?oc=5",
-      "published": "2026-12-10T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Az eTIR bevezetése felgyorsul Közép-Ázsiában és a Kaukázusban – IRU | Nemzetközi Közúti Szállítmányozási Egyesület",
-      "summary_hu": "Az eTIR bevezetése felgyorsul Közép-Ázsiában és a Kaukázusban IRU | Nemzetközi Közúti Szállítmányozási Egyesület"
-    },
-    {
       "id": "8ebd1960f0747ea01256a33c",
       "title": "H2Haul clocks up 422,000km in European hydrogen truck trials - HGV Ireland",
       "summary": "H2Haul clocks up 422,000km in European hydrogen truck trials HGV Ireland",
@@ -1750,6 +1748,19 @@
       "published": "2026-12-10T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Az európai közúti árufuvarozás 2026-os áttekintése – Upply"
+    },
+    {
+      "id": "92fde123f3953105d924685f",
+      "title": "eTIR rollout accelerates across Central Asia and the Caucasus - IRU | World Road Transport Organisation",
+      "summary": "eTIR rollout accelerates across Central Asia and the Caucasus IRU | World Road Transport Organisation",
+      "country": "Franciaország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZWoxbjFtSzZwNEVaRmw5dVVpZnY4VFZLM25DclhaNlBsX0FZRjhnWWNPblRZRXZoQ3daY05TZGwzeG9WT3BKcW15RElPR0JHVjNJSU5hb25DaGVEQlpJeFpEUHFfbm9jLVBiUUZRMVotX2JMU0l6aHdaVlVQaGdrTVI2STFJSWJ4M2dFTFJ4YUZGY19nZjZ1OU5BbEdwMHhJNkhN?oc=5",
+      "published": "2026-12-10T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Az eTIR bevezetése felgyorsul Közép-Ázsiában és a Kaukázusban – IRU | Nemzetközi Közúti Szállítmányozási Egyesület",
+      "summary_hu": "Az eTIR bevezetése felgyorsul Közép-Ázsiában és a Kaukázusban IRU | Nemzetközi Közúti Szállítmányozási Egyesület"
     },
     {
       "id": "5b59ef1903c2b136c9234e76",
@@ -1813,18 +1824,6 @@
       "published": "2026-12-09T20:58:20+00:00",
       "urgent": false,
       "title_hu": "A Sadler Road lezárása december 14-én kezdődik, mivel a fejlesztési projekt folytatódik – Henrico Citizen"
-    },
-    {
-      "id": "8eadc3638e9e10156c2477b5",
-      "title": "€50m in RTSS payments expected from week beginning 14 December - HGV Ireland",
-      "summary": "€50m in RTSS payments expected from week beginning 14 December HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUjhZcHZrUVZ3c0VzUHFPQ080SXJ0SlpFZ2RTSE5RSlNubXZqY3FUeUowU0xFdFJqTmxvUGhpczMzMHJQWmI3eElOUW9McVo5ZDNfc245T2V3aTgwTTNaYzhnUTNJUnA5eUtmMXlrVko1bjhXdnRsb01fa0EzRDBVdmc0b0JubWlZUUFvUmlQcU9rSkZy?oc=5",
-      "published": "2026-12-09T20:10:09+00:00",
-      "urgent": false,
-      "title_hu": "50 millió euró összegű RTSS-kifizetések várhatók a december 14-én kezdődő héttől – Írország, nehéz tehergépjárművek"
     },
     {
       "id": "0f57f5bcebe1b8780a6c6ebd",
@@ -2026,6 +2025,18 @@
       "published": "2026-12-09T08:14:56+00:00",
       "urgent": false,
       "title_hu": "A haszongépjármű-műhelyek a diagnosztikára összpontosítanak, ahogy közeleg a határidő – Írország, nehéz tehergépjárművek"
+    },
+    {
+      "id": "8eadc3638e9e10156c2477b5",
+      "title": "€50m in RTSS payments expected from week beginning 14 December - HGV Ireland",
+      "summary": "€50m in RTSS payments expected from week beginning 14 December HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQUjhZcHZrUVZ3c0VzUHFPQ080SXJ0SlpFZ2RTSE5RSlNubXZqY3FUeUowU0xFdFJqTmxvUGhpczMzMHJQWmI3eElOUW9McVo5ZDNfc245T2V3aTgwTTNaYzhnUTNJUnA5eUtmMXlrVko1bjhXdnRsb01fa0EzRDBVdmc0b0JubWlZUUFvUmlQcU9rSkZy?oc=5",
+      "published": "2026-12-09T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "50 millió euró összegű RTSS-kifizetések várhatók a december 14-én kezdődő héttől – Írország, nehéz tehergépjárművek"
     },
     {
       "id": "b2d497407e4cac343b8d85aa",
@@ -2242,9 +2253,9 @@
       "id": "f95247f79305402d6153aa94",
       "title": "Europe’s road freight market nears 449 billion euro as rates hit records - Trans.INFO",
       "summary": "Europe’s road freight market nears 449 billion euro as rates hit records Trans.INFO",
-      "country": "Franciaország",
+      "country": "Belgium",
       "category": "Egyéb",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSbGpnRkxNVi14LUdiNHJ2TjMxVVIxYklCbEdhYldFTlc3d3hYMEtiT3BFQ1JCWjRrVFpfWVNUblp4RThFX3pUZkpwV0xacTFZd2RDTE5sSFJ3YUxBQk1YSk5NMExjczFwYmdmUkhzSXEwLXdHaDhKSkttR2E?oc=5",
       "published": "2026-12-08T10:09:33+00:00",
       "urgent": false,
@@ -3692,23 +3703,14 @@
       "published": "2026-11-30T04:04:28+00:00",
       "urgent": false,
       "title_hu": "A Scania R550 fogyasztja a legkevesebb dízelt a teherautóteszten – Wisevoter"
-    },
-    {
-      "id": "b30cab2e0aaf31c8c9ec13a3",
-      "title": "Truck test exposes limits of fuel consumption as measure of productivity - Business Day",
-      "summary": "Truck test exposes limits of fuel consumption as measure of productivity Business Day",
-      "country": "Svédország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRVVSNEpCaFhUUzd1RGVBYk44c0p3N1p6YnFvXzNIaEg5OEJ3VVltTEpuZm95Z3N1MFM1eC1VUGw3SGhsd1gzUElmZ1B6anJSQWpIX2dwRUxyenZaU19Rb2VwanY3ZnRUZVo0ZUE4SmhsSEVxbzdrQVdOQ3VCRUNXZFJsQ2x2Skk3ay13RUFyYW9SUTVFeTNwbkpuVVRWUUhDcURYN05mekgxaHZ3NVZkNk82REVtc2hlNEsxaldqMUVpdw?oc=5",
-      "published": "2026-11-30T03:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A teherautóteszt feltárja az üzemanyag-fogyasztás korlátait a termelékenység mérőszámaként – Business Day"
     }
   ],
-  "updated_at": "2026-12-20T23:41:48.470419+00:00",
-  "sources_ok": 34,
+  "updated_at": "2026-12-21T05:53:29.941401+00:00",
+  "sources_ok": 32,
   "sources_total": 34,
-  "sources_failed": [],
+  "sources_failed": [
+    "Google News RSS – Franciaország fuvarozás",
+    "Google News RSS – Szlovákia fuvarozás"
+  ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
