@@ -1,6 +1,28 @@
 {
   "items": [
     {
+      "id": "7f7c029396734af22b149dc9",
+      "title": "Iran’s Saipa Diesel raises Foton truck prices up to 41% - IntelliNews",
+      "summary": "Iran’s Saipa Diesel raises Foton truck prices up to 41% IntelliNews",
+      "country": "Szerbia",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcjFsUmlPWjZLYWUxVDI1bXp0U3N4dDZ6cTU0R2piWncweEYtY29aWEZTcUFKTW1BMnd3VF9UQktrZHBJcTBjZ3pHMVJPeGwtS2VyLVNXaS03d0ZnN3FRankxREM3WVRmV3VPaDhjaFVFOTMyaUo1eXk5elJobS1Yem1rQU8xVngtSlE?oc=5",
+      "published": "2026-12-22T17:04:36+00:00",
+      "urgent": false
+    },
+    {
+      "id": "0fcb4e6cd0a908e49cb322e5",
+      "title": "MAN delivers eTGL battery electric truck to first German customers - electrive.com",
+      "summary": "MAN delivers eTGL battery electric truck to first German customers electrive.com",
+      "country": "Németország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWXlEWmdqWjhHckRIRUhVdF91TFVmbkt0RzFlWU9FYUUxZXlYeVMwSWstWmVXbDA1bm5YaTZDUnVnbWdkQWVGdEw3UjlxNkJTMXRIQjR4Y05idmRlMC11RUszWTRKX3Y3ZERNSkhzVGdOUFFncVlPeXZKMEk0U184QW1adUd6OW5TN1AtWU9uQ3RRb0FLQjlIUXN6Z1BrY3BVUkRfV2NrVQ?oc=5",
+      "published": "2026-12-22T12:30:00+00:00",
+      "urgent": false
+    },
+    {
       "id": "65e2a54d2d55318ba4fb2cfc",
       "title": "Road Transport Department signs €1,005,440 contract to digitise vehicle files in Cyprus - Cyprus Inform",
       "summary": "Road Transport Department signs €1,005,440 contract to digitise vehicle files in Cyprus Cyprus Inform",
@@ -32,7 +54,7 @@
       "summary": "EES, Schengen 90/180 and UK ETA: 2027 guide for Irish hauliers HGV Ireland",
       "country": "EU",
       "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMDh2Yk5OSmh3aTdPdnc4T3BoM19ZSElDNVJkYV81UHlRTllqeFFnNlNMYTVoVWpCZE1jVmtvM09DbnhKSTlZbUpsWlFTRF9oZVJFckhWcGJCSlBWR2IzSUYxNmNzSnZpY0t1anFJeTRqOEgtZUNlblhUbGktM2x4SldPNEFFeVFVd1YzR29MMXJ6QQ?oc=5",
       "published": "2026-12-22T07:58:46+00:00",
       "urgent": false,
@@ -184,18 +206,6 @@
       "published": "2026-12-21T04:55:17+00:00",
       "urgent": false,
       "title_hu": "Franciaország és Spanyolország vezeti a használt teherautókra vonatkozó érdeklődéseket 40,5%-kal – Trans.INFO"
-    },
-    {
-      "id": "81ac04aeae34f220fb741aa2",
-      "title": "BTA :: Turkiye Asks Bulgaria, EU to Ease Schengen Visa Rules for Truck Drivers - БТА",
-      "summary": "BTA :: Turkiye Asks Bulgaria, EU to Ease Schengen Visa Rules for Truck Drivers БТА",
-      "country": "Bulgária",
-      "category": "Vízum",
-      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbzh5MV9jSnlxWXAxODdvU1NOTXBDclNGYUV4S2FscEtFT0pZcFR6NHFURDUwc0dSOFpFenE5d2NqbVd0MTI3MjBBLXAxdU1meFJ6cE96RkZna1E5YkpteWFnUmZjNWZaaFgwMHc2eU5DMGpRZ1VaQXIwMTNFcG9IYlNaX2c0MEtTLVFBZ0RpeG5wUjVhcmpuclZrYjRzZDFkaHdWRWRqX28?oc=5",
-      "published": "2026-12-20T19:09:29+00:00",
-      "urgent": false,
-      "title_hu": "BTA :: Törökország arra kéri Bulgáriát és az EU-t, hogy enyhítsék a schengeni vízumra vonatkozó szabályokat a tehergépjármű-vezetők számára – БТА"
     },
     {
       "id": "58ae5f6cd0de40b7126a90f2",
@@ -513,6 +523,18 @@
       "published": "2026-12-18T09:35:15+00:00",
       "urgent": false,
       "title_hu": "Közúti szállítás: a főszezon fellendítette az azonnali árakat – Upply"
+    },
+    {
+      "id": "81ac04aeae34f220fb741aa2",
+      "title": "BTA :: Turkiye Asks Bulgaria, EU to Ease Schengen Visa Rules for Truck Drivers - БТА",
+      "summary": "BTA :: Turkiye Asks Bulgaria, EU to Ease Schengen Visa Rules for Truck Drivers БТА",
+      "country": "Bulgária",
+      "category": "Vízum",
+      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbzh5MV9jSnlxWXAxODdvU1NOTXBDclNGYUV4S2FscEtFT0pZcFR6NHFURDUwc0dSOFpFenE5d2NqbVd0MTI3MjBBLXAxdU1meFJ6cE96RkZna1E5YkpteWFnUmZjNWZaaFgwMHc2eU5DMGpRZ1VaQXIwMTNFcG9IYlNaX2c0MEtTLVFBZ0RpeG5wUjVhcmpuclZrYjRzZDFkaHdWRWRqX28?oc=5",
+      "published": "2026-12-18T09:16:38+00:00",
+      "urgent": false,
+      "title_hu": "BTA :: Törökország arra kéri Bulgáriát és az EU-t, hogy enyhítsék a schengeni vízumra vonatkozó szabályokat a tehergépjármű-vezetők számára – БТА"
     },
     {
       "id": "ecf1b503b7ce03ad7d2fcd6f",
@@ -1381,9 +1403,9 @@
       "id": "8a295cb4cf935f10e772b73b",
       "title": "European road freight rates hit record highs as diesel costs rise 27% - FloralDaily",
       "summary": "European road freight rates hit record highs as diesel costs rise 27% FloralDaily",
-      "country": "Németország",
+      "country": "Spanyolország",
       "category": "Üzemanyag",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdE1sSkprbWQyNExRTnRtb1VQZDFuQVoweTIxLWh0SnM3clBKdVcydm1MMzNiSTE0WHVqWkJWTksxcXlielZYdHJoZlo0bkdleXJBWE1hZmF2RUxGTE1EVWtxakhaWXRqVHA5bDQyZkxCdnpXMUhQMVdkcEIwNEJLd1NhaVR2QVgtVnFSaDRaZ1ZLM3lIZVhnTjM5Qi1hTWpFczJYanFHNG9VRWlDa2NBOTBLZw?oc=5",
       "published": "2026-12-14T13:40:40+00:00",
       "urgent": false,
@@ -1925,6 +1947,19 @@
       "summary_hu": "Az OTS három prioritást vázol fel a regionális közúti közlekedési együttműködésre vonatkozóan 2029-ig Trend News Agency"
     },
     {
+      "id": "92fde123f3953105d924685f",
+      "title": "eTIR rollout accelerates across Central Asia and the Caucasus - IRU | World Road Transport Organisation",
+      "summary": "eTIR rollout accelerates across Central Asia and the Caucasus IRU | World Road Transport Organisation",
+      "country": "Franciaország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZWoxbjFtSzZwNEVaRmw5dVVpZnY4VFZLM25DclhaNlBsX0FZRjhnWWNPblRZRXZoQ3daY05TZGwzeG9WT3BKcW15RElPR0JHVjNJSU5hb25DaGVEQlpJeFpEUHFfbm9jLVBiUUZRMVotX2JMU0l6aHdaVlVQaGdrTVI2STFJSWJ4M2dFTFJ4YUZGY19nZjZ1OU5BbEdwMHhJNkhN?oc=5",
+      "published": "2026-12-10T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Az eTIR bevezetése felgyorsul Közép-Ázsiában és a Kaukázusban – IRU | Nemzetközi Közúti Szállítmányozási Egyesület",
+      "summary_hu": "Az eTIR bevezetése felgyorsul Közép-Ázsiában és a Kaukázusban IRU | Nemzetközi Közúti Szállítmányozási Egyesület"
+    },
+    {
       "id": "8ebd1960f0747ea01256a33c",
       "title": "H2Haul clocks up 422,000km in European hydrogen truck trials - HGV Ireland",
       "summary": "H2Haul clocks up 422,000km in European hydrogen truck trials HGV Ireland",
@@ -1947,19 +1982,6 @@
       "published": "2026-12-10T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Litvánia 120 migránst küldött vissza Lettországba egy teherautó feltartóztatása után – LRT"
-    },
-    {
-      "id": "92fde123f3953105d924685f",
-      "title": "eTIR rollout accelerates across Central Asia and the Caucasus - IRU | World Road Transport Organisation",
-      "summary": "eTIR rollout accelerates across Central Asia and the Caucasus IRU | World Road Transport Organisation",
-      "country": "Franciaország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZWoxbjFtSzZwNEVaRmw5dVVpZnY4VFZLM25DclhaNlBsX0FZRjhnWWNPblRZRXZoQ3daY05TZGwzeG9WT3BKcW15RElPR0JHVjNJSU5hb25DaGVEQlpJeFpEUHFfbm9jLVBiUUZRMVotX2JMU0l6aHdaVlVQaGdrTVI2STFJSWJ4M2dFTFJ4YUZGY19nZjZ1OU5BbEdwMHhJNkhN?oc=5",
-      "published": "2026-12-10T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Az eTIR bevezetése felgyorsul Közép-Ázsiában és a Kaukázusban – IRU | Nemzetközi Közúti Szállítmányozási Egyesület",
-      "summary_hu": "Az eTIR bevezetése felgyorsul Közép-Ázsiában és a Kaukázusban IRU | Nemzetközi Közúti Szállítmányozási Egyesület"
     },
     {
       "id": "12922bd2f5dcc65971f78a27",
@@ -2263,17 +2285,29 @@
       "title_hu": "A litván hatóságok megállítottak egy teherautót, amelyben 120 migránst zsúfoltak össze Lettországból – LRT"
     },
     {
-      "id": "8f05883ce35b460a046c7875",
-      "title": "Lithuanian police intercept lorry carrying 120 migrants from Latvia - BNN — Baltic News Network",
-      "summary": "Lithuanian police intercept lorry carrying 120 migrants from Latvia BNN — Baltic News Network",
-      "country": "EU",
+      "id": "2928c6dfb87487053526d700",
+      "title": "Lithuania Detains Truck Carrying 120 Migrants - REFORM.news",
+      "summary": "Lithuania Detains Truck Carrying 120 Migrants REFORM.news",
+      "country": "Litvánia",
       "category": "Egyéb",
-      "source": "Google News RSS – Lettország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbGFzRnhGMmQ4aVViMTdSZTFGUVdNR2xOdG5JMnNzanFJRl92UzJsRnlvUTZmUnQyWFc0bTNpaUMyWXFXUjNkTE9pVVhQUHpHM0dUMUVVT29TTlRiSmU5bHBudW9kUHN0eEJ0X3ZyeFVoZ1hmczhjWFZISDFVWlJqNVhCS3VyZ2lQQTctRWpOX3ZuVFh1TE84UUhHOThlQmo3ZmhQcQ?oc=5",
+      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hMHhiLThLMVUxcGhIc0IyX0hoRXlGb296YnBfQ2NIeFctVVhIMldOYjlNc3gyZG5OMk02Y1FqR0JlUWFrOG96WjNzYlE3bVZ6S0ZfMzhpVEo5TW5yZHhid3djcXBGVTJOUS1wcmRPYldtR3hPcUZSMtIBfkFVX3lxTE00ejFHS05qd0dSb3NEZ20zX2J4RHJ0WU9ZYVZ2OGJiTHozMkNSNDgyRmNNVG1jRDdlNFp4Z3F4emtBLTJVcWlWaktEWDlLem1fX2o5Rzg4d3hsOEpwQ1k0WHhHbU04eDNZQnBhcWs0WHkwRUlqUVljQlMzai00Zw?oc=5",
       "published": "2026-12-09T08:00:00+00:00",
       "urgent": false,
-      "title_hu": "A litván rendőrség feltartóztatott egy 120 migránst szállító teherautót Lettországból – Baltic News Network",
-      "summary_hu": "A litván rendőrség feltartóztatott egy 120 migránst szállító teherautót Lettországból BNN – Baltic News Network"
+      "title_hu": "Litvánia feltartóztatott egy 120 migránst szállító teherautót – REFORM.news"
+    },
+    {
+      "id": "2e627bead0164e18e323517c",
+      "title": "Truck packed with 120 illegal migrants heading from Latvia detained in Lithuania - СБ. Беларусь сегодня",
+      "summary": "Truck packed with 120 illegal migrants heading from Latvia detained in Lithuania СБ. Беларусь сегодня",
+      "country": "EU",
+      "category": "Egyéb",
+      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMU1lZVlVajVpZ29hamhqNE5iS0RQbXVQOTVpUzNWRFRJUEdGcml3ZTBxWHhrSjlMWTY1djJPU3dUdXZyOFYyWnhWMDVSOHdpc2tYOVkwZnBPbmQwTmpPQzRYNjlOSzY1UUloVTl5Si1MSnExRVB0eFVERUR6VkhxVHlRUTNjSG1lWjAxWmNxR1hjQjFQeW1yWF9xcTVyc3FHR29uWkgxYmZndw?oc=5",
+      "published": "2026-12-09T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "120 illegális migránst szállító teherautót állítottak meg Litvániában, amely Lettországból tartott – СБ. Беларусь сегодня",
+      "summary_hu": "120 illegális migránssal megrakott teherautót tartóztattak fel Litvániában, amely Lettországból tartott az országba СБ. Беларусь сегодня"
     },
     {
       "id": "c00b92861f5c2e28a6b757f2",
@@ -2289,29 +2323,30 @@
       "summary_hu": "Litvánia feltartóztatott egy 120 migránst szállító teherautót, amely Lettországból tartott Európa belseje felé – Yahoo News Singapore"
     },
     {
-      "id": "2928c6dfb87487053526d700",
-      "title": "Lithuania Detains Truck Carrying 120 Migrants - REFORM.news",
-      "summary": "Lithuania Detains Truck Carrying 120 Migrants REFORM.news",
-      "country": "Litvánia",
+      "id": "dc4a90cc3a6766431776617b",
+      "title": "Sweden may tighten penalties for cabotage violations and transport clients’ liability - trafficban.com",
+      "summary": "Sweden may tighten penalties for cabotage violations and transport clients’ liability trafficban.com",
+      "country": "Svédország",
       "category": "Egyéb",
-      "source": "Google News RSS – Litvánia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1hMHhiLThLMVUxcGhIc0IyX0hoRXlGb296YnBfQ2NIeFctVVhIMldOYjlNc3gyZG5OMk02Y1FqR0JlUWFrOG96WjNzYlE3bVZ6S0ZfMzhpVEo5TW5yZHhid3djcXBGVTJOUS1wcmRPYldtR3hPcUZSMtIBfkFVX3lxTE00ejFHS05qd0dSb3NEZ20zX2J4RHJ0WU9ZYVZ2OGJiTHozMkNSNDgyRmNNVG1jRDdlNFp4Z3F4emtBLTJVcWlWaktEWDlLem1fX2o5Rzg4d3hsOEpwQ1k0WHhHbU04eDNZQnBhcWs0WHkwRUlqUVljQlMzai00Zw?oc=5",
+      "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3aWU2bWxBbWpkV1VqaUJKbjZTVkJxS2huMTJtSkZlcHhvWnF6OXJDZlc1TjVKZndUcnowVHozdXhtVzhxRWNOQ1JlbTd5QQ?oc=5",
       "published": "2026-12-09T08:00:00+00:00",
       "urgent": false,
-      "title_hu": "Litvánia feltartóztatott egy 120 migránst szállító teherautót – REFORM.news"
+      "title_hu": "Svédország szigoríthatja a kabotázsszabályok megsértése miatti büntetéseket és a fuvarozási ügyfelek felelősségét – trafficban.com",
+      "summary_hu": "Svédország szigoríthatja a kabotázsszabályok megsértése miatti büntetéseket és a fuvarozási ügyfelek felelősségét trafficban.com"
     },
     {
-      "id": "2e627bead0164e18e323517c",
-      "title": "Truck packed with 120 illegal migrants heading from Latvia detained in Lithuania - СБ. Беларусь сегодня",
-      "summary": "Truck packed with 120 illegal migrants heading from Latvia detained in Lithuania СБ. Беларусь сегодня",
+      "id": "8f05883ce35b460a046c7875",
+      "title": "Lithuanian police intercept lorry carrying 120 migrants from Latvia - BNN — Baltic News Network",
+      "summary": "Lithuanian police intercept lorry carrying 120 migrants from Latvia BNN — Baltic News Network",
       "country": "EU",
       "category": "Egyéb",
-      "source": "Google News RSS – Litvánia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMU1lZVlVajVpZ29hamhqNE5iS0RQbXVQOTVpUzNWRFRJUEdGcml3ZTBxWHhrSjlMWTY1djJPU3dUdXZyOFYyWnhWMDVSOHdpc2tYOVkwZnBPbmQwTmpPQzRYNjlOSzY1UUloVTl5Si1MSnExRVB0eFVERUR6VkhxVHlRUTNjSG1lWjAxWmNxR1hjQjFQeW1yWF9xcTVyc3FHR29uWkgxYmZndw?oc=5",
+      "source": "Google News RSS – Lettország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbGFzRnhGMmQ4aVViMTdSZTFGUVdNR2xOdG5JMnNzanFJRl92UzJsRnlvUTZmUnQyWFc0bTNpaUMyWXFXUjNkTE9pVVhQUHpHM0dUMUVVT29TTlRiSmU5bHBudW9kUHN0eEJ0X3ZyeFVoZ1hmczhjWFZISDFVWlJqNVhCS3VyZ2lQQTctRWpOX3ZuVFh1TE84UUhHOThlQmo3ZmhQcQ?oc=5",
       "published": "2026-12-09T08:00:00+00:00",
       "urgent": false,
-      "title_hu": "120 illegális migránst szállító teherautót állítottak meg Litvániában, amely Lettországból tartott – СБ. Беларусь сегодня",
-      "summary_hu": "120 illegális migránssal megrakott teherautót tartóztattak fel Litvániában, amely Lettországból tartott az országba СБ. Беларусь сегодня"
+      "title_hu": "A litván rendőrség feltartóztatott egy 120 migránst szállító teherautót Lettországból – Baltic News Network",
+      "summary_hu": "A litván rendőrség feltartóztatott egy 120 migránst szállító teherautót Lettországból BNN – Baltic News Network"
     },
     {
       "id": "9b163dcfa4521a6d686b889d",
@@ -2324,19 +2359,6 @@
       "published": "2026-12-09T08:00:00+00:00",
       "urgent": false,
       "title_hu": "A köd miatt késik az A83-as út sziklaeltakarítása, és a skót útlezárás hátrányosan érinti a vállalkozásokat – Demokratis.co.id"
-    },
-    {
-      "id": "dc4a90cc3a6766431776617b",
-      "title": "Sweden may tighten penalties for cabotage violations and transport clients’ liability - trafficban.com",
-      "summary": "Sweden may tighten penalties for cabotage violations and transport clients’ liability trafficban.com",
-      "country": "Svédország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3aWU2bWxBbWpkV1VqaUJKbjZTVkJxS2huMTJtSkZlcHhvWnF6OXJDZlc1TjVKZndUcnowVHozdXhtVzhxRWNOQ1JlbTd5QQ?oc=5",
-      "published": "2026-12-09T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Svédország szigoríthatja a kabotázsszabályok megsértése miatti büntetéseket és a fuvarozási ügyfelek felelősségét – trafficban.com",
-      "summary_hu": "Svédország szigoríthatja a kabotázsszabályok megsértése miatti büntetéseket és a fuvarozási ügyfelek felelősségét trafficban.com"
     },
     {
       "id": "d75c165d4fdc80fe6f764ca2",
@@ -3680,44 +3702,11 @@
       "published": "2026-12-01T05:08:24+00:00",
       "urgent": false,
       "title_hu": "Egy brit kamionsofőr egyéves schengeni tilalmat kapott a határregisztrációs rendszer (EES) adatainak megsértése miatt – Trans.INFO"
-    },
-    {
-      "id": "93b3fcaa81f472a57dd18293",
-      "title": "UK truck driver gets one-year Schengen ban over EES data - Trans.INFO",
-      "summary": "UK truck driver gets one-year Schengen ban over EES data Trans.INFO",
-      "country": "Egyesült Királyság",
-      "category": "Egyéb",
-      "source": "Google News RSS – Hollandia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOandzLUVJaFROU1NQSDhORWtldkpXVkwxOUE1TzhHR05FTGRoMDctc0thTGJuOFBxQlNQZFZnY0Zsa1E5dHBHcFZiRnNnd25NVC1FTU45SG8zR3lSTk1rcXE2Q3hSRnNRTFFUSXVzWnJmRnFpV2JaeFRMN1ZLZHlJLVJ4YjhjYTV3Ry1BT1pWZDVfb3l0TFFLMjVYSnFFVENSdUxQNG9QVHRsYVExakk5Tk0xTTNiQzdLbFBaQUlOOUxaYkt1b3YtTE5EQ1UzN3VFeXlOMWxHRGJNMFc5Rm1QRzB3QzBLdjJ1SU9zbjFDd0lFUDNYdEZodkpn?oc=5",
-      "published": "2026-12-01T05:07:17+00:00",
-      "urgent": false,
-      "title_hu": "Egy brit kamionsofőr egyéves schengeni tilalmat kapott a határregisztrációs rendszer (EES) adatainak megsértése miatt – Trans.INFO"
-    },
-    {
-      "id": "fa44b9962f4c36f58d62817a",
-      "title": "Heavy truck traffic at the border with Turkey ᐉ News from Fakti.bg - Bulgaria - Fakti.bg",
-      "summary": "Heavy truck traffic at the border with Turkey ᐉ News from Fakti.bg - Bulgaria Fakti.bg",
-      "country": "Bulgária",
-      "category": "Határ",
-      "source": "Google News RSS – Görögország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVkJ0TVNwcXlhOG16WXRRTktnUGxmNzZwNU1Md0lvQjM3cnlZV1NNV090SmFpdWlzMlliYUpyeTRjUU5JYy1jMllUVkhDcjNFTm4tb2hjcW1UU0NDek5Db1lNcmpBbHhuc19UMXVpVEVudkxtTzlWcGRwRnd5c2V3UldEbko4UGJ2amc?oc=5",
-      "published": "2026-12-01T04:22:00+00:00",
-      "urgent": false,
-      "title_hu": "Nagy tehergépkocsi-forgalom a török határnál ᐉ Hírek a Fakti.bg-ről – Bulgária – Fakti.bg"
     }
   ],
-  "updated_at": "2026-12-22T11:46:26.083792+00:00",
-  "sources_ok": 26,
+  "updated_at": "2026-12-22T19:27:53.618496+00:00",
+  "sources_ok": 34,
   "sources_total": 34,
-  "sources_failed": [
-    "Google News RSS – Belgium fuvarozás",
-    "Google News RSS – Dánia fuvarozás",
-    "Google News RSS – Franciaország fuvarozás",
-    "Google News RSS – Málta fuvarozás",
-    "Google News RSS – Spanyolország fuvarozás",
-    "Google News RSS – Fehéroroszország fuvarozás",
-    "Google News RSS – Szerbia fuvarozás",
-    "Google News RSS – Bosznia-Hercegovina fuvarozás"
-  ],
+  "sources_failed": [],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
