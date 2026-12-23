@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "369d9899b4b093d8eddd98a2",
+      "title": "T Nolan’s marks 50 years in business with special edition Scania V8 - HGV Ireland",
+      "summary": "T Nolan’s marks 50 years in business with special edition Scania V8 HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT0ZDQk03NGFSZ2diVWJ0eVVaUUFXTlBPV1JPdzlrSk5RRkJLcGNFd21NOVd1anpVM01oUDY4Z0lReFp4MWVSZnFmUHZETzAwcnZZN3RJS2FRMGQxUlh4SzV0NGJjM29rYm1zdTFTS0ZkTWxURHVZSWU2UEdOdWNsSTNKc0d0U2NwNWFMTU1EUWJrT3VzbW5ET0Zn?oc=5",
+      "published": "2026-12-23T17:48:45+00:00",
+      "urgent": false,
+      "title_hu": "A T Nolan 50 éves üzleti tevékenységét egy különleges kiadású Scania V8-assal ünnepli – HGV Ireland"
+    },
+    {
       "id": "abdce5e21e120fe7190f1cec",
       "title": "30 violations found during an A4 inspection: truck stopped by road transport inspectors - istotne.pl",
       "summary": "30 violations found during an A4 inspection: truck stopped by road transport inspectors istotne.pl",
@@ -9,7 +21,9 @@
       "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBqY3NqQnU0RjZWU1FzMGV1Ny02a1c3M21kY3FKZDNPM2JteVpaVTFKZlFWS21kOFJMSlhBX0dicUJOWmNHN1V0dllpTnF0QQ?oc=5",
       "published": "2026-12-23T13:06:00+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "30 szabálysértést találtak egy A4-es ellenőrzés során: a közúti közlekedési felügyelők megállították a teherautót – istotne.pl",
+      "summary_hu": "30 szabálysértést találtak egy A4-es ellenőrzés során: a közúti közlekedési felügyelők megállították a teherautót istotne.pl"
     },
     {
       "id": "5e9b131e83ea016e700ddc2d",
@@ -20,7 +34,33 @@
       "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YQUJkbzY2Z01JRE5NMHNXSW9VUExHTE95dUNHamVGOTZiemQyQUlxLXRtRlNzMFB3TEJzQmozaW1VZG5sNHM3eVd6UXlla0hfRmJLbkJCUWpFbVQzUUIw?oc=5",
       "published": "2026-12-23T11:46:32+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Kazahsztán elindítja az eTIR-rendszert a nemzetközi közúti árufuvarozásban – Trend hírügynökség"
+    },
+    {
+      "id": "55c80e01a55a974dd0d9bc3e",
+      "title": "Month-long town road closure to be split into phases in warning to motorists - Fakenham Times",
+      "summary": "Month-long town road closure to be split into phases in warning to motorists Fakenham Times",
+      "country": "Írország",
+      "category": "Útlezárás",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTENhNDhkN3FwRWVEUF9nX1o3Xy12VEdrVjk0bXNaVnY2RVlrSTdVZEpVRHNwcWl2QTNQV0VZM3NuZV9vM3RvVHBSU3pzYnQtdTd2V0VfN2dablo1M3I2aGFTc21SNnFyMlRmVFo0cVlxRGlOR19XUXFCWmxYekh6cWhLQnBtYzY3TTRKLWdXWkI2c1NLNkNB?oc=5",
+      "published": "2026-12-23T10:07:00+00:00",
+      "urgent": false,
+      "title_hu": "A városi út egy hónapos lezárását szakaszokra osztják, hogy figyelmeztessék az autósokat – Fakenham Times",
+      "summary_hu": "A városi út egy hónapos lezárását szakaszokra bontják, figyelmeztetve az autósokat – Fakenham Times"
+    },
+    {
+      "id": "ce6d592b77753d88fde2c391",
+      "title": "Poland opens bus and truck traffic via Kuźnica checkpoint - Позірк",
+      "summary": "Poland opens bus and truck traffic via Kuźnica checkpoint Позірк",
+      "country": "Lengyelország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9IZFZOUGY3SnNkWkFScFRPREMtcDNuT0pQN0tjbHQzeFd2SUl0aVhuRVliQzJ5b0loaGhKWnkzNXZLc1hLVjNOQ2w3SW81Zw?oc=5",
+      "published": "2026-12-23T08:37:01+00:00",
+      "urgent": false,
+      "title_hu": "Lengyelország megnyitja a busz- és tehergépkocsi-forgalmat a Kuźnica határátkelőn – Позірк"
     },
     {
       "id": "dcf66c2a052ab3378f245c58",
@@ -31,7 +71,8 @@
       "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYzhhN1hTUlpZODFIc1YtWXJGVEpSRm45YVpDaGc3WWQwTXpUd3BjaURUOXQ2bDRJRXI4cDU4V1p6YmZvQVZoQlY3VllsU0wtMEs4Yzd0U09UZ1lDLWRNbWdxeXROSE43VElkN1hpWThIYnZBWGFaeGM0Z0VpOXNFZnYtYVBPSDdyRm9wSlpfTkJRLWJaRzJJNkhQaUVZQm5wSGlnZjRuLThFdng0WUE?oc=5",
       "published": "2026-12-23T07:29:26+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Ideiglenes forgalmi korlátozások a nehéz tehergépjárművekre az ünnepek alatt – БНР Новини"
     },
     {
       "id": "8388f8a5c4a9998e9b4a00fc",
@@ -42,7 +83,8 @@
       "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HQ1NoQkY5cU5UTlJLTmlqSFltS1VlRGNFY016M0J6TmZSRmVldVJMY2sxUkhyeFhnbVFLdXpQUzhvcHBfZjFUQ0N1Yi1CSjkwU0hNZ3EwNEdfanM0SG0zSm5zVEw0d2ZJYzJ3b05EMzNlS3hZUmdZYW53?oc=5",
       "published": "2026-12-23T07:29:26+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Tisztázásra kerültek a CO₂-alapú tehergépjármű-útdíjra vonatkozó szabályok – HGV Ireland"
     },
     {
       "id": "6cb36987920a5528b0d66a0f",
@@ -238,7 +280,9 @@
       "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTWFaMEdvWm14dFZRZUE3dEczUUxvR1NCVWJmNDZHbXF6STYwQk9ld3lzSk9EamFsU3JMRXVOdEtOMXkxOTZkUlgxSjhkX0paV2pVSTBwM0xRLVpyUlZJenp1QXByekNnN0NoS0JleDRpcHpfeGNxOWV0b0dCT2ZVcjVEZ2RCLUQ4WTJmUGhDRU1neHB6clBxYjZBa2ZDd0hnaWI4dE4yT2VPTUxlcWw1ZXNqbWhBMGM?oc=5",
       "published": "2026-12-21T15:50:05+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Franciaország elutasítja az Egyesült Királyságból érkező teherautónyi bárányhúst az állati testek állítólagos szennyezettsége miatt – Irish Farmers Journal",
+      "summary_hu": "Franciaország elutasítja az Egyesült Királyságból érkező, bárányhússal megrakott teherautókat az állati testek állítólagos szennyezettsége miatt Irish Farmers Journal"
     },
     {
       "id": "423d0ef6b8521fee066e9e8c",
@@ -293,9 +337,9 @@
       "id": "5f52b6a39976bc52b4bae2d7",
       "title": "Heavy truck traffic reported at border with Turkey - БНР Новини",
       "summary": "Heavy truck traffic reported at border with Turkey БНР Новини",
-      "country": "Bulgária",
+      "country": "Románia",
       "category": "Határ",
-      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcTlLQTVGU0lmaDlqZ1MtVDV5QVh5RTdtY2JqYnhkRlY1ZWhFTU9URm1aNk8xeVN3ZWpkbHI3cjNVWXpMWDJCQlQ3clhDNUE1cDd0NUFSaHFreERwUzBJd2VLWUxabklNLU1lbHh1cmMyOUYtc0dydy1pVlNFb2VManhaclkzZDJNc0VTbw?oc=5",
       "published": "2026-12-21T07:46:22+00:00",
       "urgent": false,
@@ -525,9 +569,9 @@
       "id": "7134cc19d1ec1cae1adcbcb4",
       "title": "Jackknifed transport truck shuts down Highway 400 - CTV News",
       "summary": "Jackknifed transport truck shuts down Highway 400 CTV News",
-      "country": "Németország",
+      "country": "Svédország",
       "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOFJlYWM4U2lkRTRaMFpDRzJUVVo3alJLdkQyNjVMTnRlbm9RYi1sMEpnZmxyUklVMFc1Z1h4WURlSXFKZ2NsRzFTWDAtSmpLMVZodlh4NlVraTMxdnk1c1lvNWVfWEcxVzdDc2NObElKWmlrQXQ2Zks0d0xoUVUtbTNYMnpRZGE5eVlzLWgyY1NJZw?oc=5",
       "published": "2026-12-19T02:21:00+00:00",
       "urgent": false,
@@ -602,7 +646,7 @@
       "summary": "Geodis and Sennder expand Castrol’s Belgium-Germany electric truck corridor electrive.com",
       "country": "EU",
       "category": "Egyéb",
-      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOODRJeVNQQW1idmtQRnpZUWlzUnpuWXk5VGc1dXVGbVI5UXF0VU9iLXF1czBZZnRrU09VWk9qRnU4dGdnUVpvVWNTdDJGMi05T094a1ZzV1pBNGlQMTV5OU9yR1JNYVo2TGlSdTZMVVVHa3gxVDdBTjVMNzVSQm9FMHdjd3pGS0RXRzQzcFdBQTdOeW5MTTFPb1I2aWwzSEN4ODRCR0hXa2tRUVZsS2tfbHh3?oc=5",
       "published": "2026-12-18T14:30:00+00:00",
       "urgent": false,
@@ -773,9 +817,9 @@
       "id": "d433333ebd44341b45c0dcd3",
       "title": "Moldova and EU plan to extend road freight liberalisation until 2029 - logos-pres",
       "summary": "Moldova and EU plan to extend road freight liberalisation until 2029 logos-pres",
-      "country": "Olaszország",
+      "country": "Svédország",
       "category": "Egyéb",
-      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNSjFLaUVHTFpTREZaMm0wdDlua3BKbEVnMGxKUmhYSVlqU0NSdEFVVXBxTWlZeFdkeVJTTGZaUTFsMktHcHgtLXNic0FFcGV0OWlKYW1rcHdqb2xJM3kyLXUxNEVNVVZoOXh4Z2hMY0Zab3AwUElCWUxBLV9aUy1iUi1lLWk4enNjNHlfbS1DZ192WFQ0cG1Samk5OUVwbnhCVS02N1Bkd20xV0FHQjBtdlgxNS04QnhoQkNpNWNiNlpmcXpURmFZdzk1eE1fT1JWSUtFT0JvWi1ac0xCVHJHVExXNFlKV0xTODFv?oc=5",
       "published": "2026-12-17T14:28:46+00:00",
       "urgent": false,
@@ -797,9 +841,9 @@
       "id": "42cd96273f996078baba9a34",
       "title": "European road freight rates hit record highs as diesel costs rise 27% - Hortidaily",
       "summary": "European road freight rates hit record highs as diesel costs rise 27% Hortidaily",
-      "country": "Franciaország",
+      "country": "Németország",
       "category": "Üzemanyag",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTDdweWZQWlV4RG9haTcyRzhuUFRBU3BVbmdGNTFuVnl0ZW5JUjMzb0IxZmVmNmxld28zZTFBUHFDZjcyMzB1WXpxU3FGemJSYi1qcnVsM2REMThHZElhNVZtekR4bkhIaFFpdHZNTXEwaGFlZ1AtbGJMOHVHeC04OEx0U0F1clR6NWNYeDctck5oRXdGTm5vclVxLTZ5SzdsMTdvNFN1ak1xSTFyeXcwTVhR?oc=5",
       "published": "2026-12-17T13:26:15+00:00",
       "urgent": false,
@@ -834,9 +878,9 @@
       "id": "b44593c5d9b4d0a1ecb7475d",
       "title": "GEODIS and sennder Launch Electric Truck Corridor for Castrol - The EV Report",
       "summary": "GEODIS and sennder Launch Electric Truck Corridor for Castrol The EV Report",
-      "country": "Belgium",
+      "country": "Németország",
       "category": "Egyéb",
-      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORzN5YWJVX3N1azFQbjVBM1dBakRLWEc4SC1SR3ZlLUFFR2VadmRFdEcwamFkOXg3dkd1aFNGdU51T2ZUUjVBRTI3R0tKQ3VHRkRzbkJUbG5TdDMzU1Y5VXBRTkVCNzdycW1NQW9WUkE0VTdBOXhBQU5WZ2ktOEtvSjVhWGtWQlBIMjJqaGhOcw?oc=5",
       "published": "2026-12-17T11:46:14+00:00",
       "urgent": false,
@@ -1005,9 +1049,9 @@
       "id": "85400643ede567bfd6ac38f5",
       "title": "GEODIS and sennder launch an electric truck corridor in Europe - India Shipping News",
       "summary": "GEODIS and sennder launch an electric truck corridor in Europe India Shipping News",
-      "country": "Belgium",
+      "country": "Németország",
       "category": "Egyéb",
-      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWHIzc3lHUnNfUDNsZTRsenRwTHUtYlNILW1JWUtTX1dhMEwzOFgtTDEwTVVLRWM0NVpTWGd3YzhXc2hCeVdkRU10S2lHMDJCTDdBTGd6TGRYeGNLNXlhZnE3V3pJWnpMdjZ4MjNFeVZ1SzhyU3RMR0puMm1PZ1FsYjBDejEtc0F4T285aVQ4bkJuQ1RkY05IdEJJZGdMQ0JpRHpqTERRMTRkejNwdmNPaG95Tmt1U3M?oc=5",
       "published": "2026-12-17T03:32:00+00:00",
       "urgent": false,
@@ -1310,9 +1354,9 @@
       "id": "c4dc6958cd64b772c231eea1",
       "title": "From horse and cart to multimodal logistics: 120 years of Ewals - IRU | World Road Transport Organisation",
       "summary": "From horse and cart to multimodal logistics: 120 years of Ewals IRU | World Road Transport Organisation",
-      "country": "Hollandia",
+      "country": "Románia",
       "category": "Egyéb",
-      "source": "Google News RSS – Hollandia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU2xnSVlTSGM3RmFMNmtEczFHNS1SZUVxZW0ySWFwVEpEOU1HSGJPaWIySFZNU290SmhpallhRkJZY1BmN0FRNERESlhKc1JDLUxvT3NPVWRUWVBmSzlETkFKRUJlLS1tTVQ3bDY4WDZKSHJoaXZMVEdSNmxybUpCa1lHeEpyem85WHVSc1Vsa3g0TXVBZGFYdkVkYw?oc=5",
       "published": "2026-12-15T12:58:52+00:00",
       "urgent": false,
@@ -1462,9 +1506,9 @@
       "id": "e51a2125816c49c720403714",
       "title": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - БНР Новини",
       "summary": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings БНР Новини",
-      "country": "Görögország",
+      "country": "Románia",
       "category": "Határ",
-      "source": "Google News RSS – Görögország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUZUekZ3dXJjTjZUVEJGbFpVYkdhcS1aM19EcjhCbGdlUmNrbm1adjNJYkRqNnZjeWZxc3lrcXp3UXY0TFlLVW41SVNpS29CdkpYMFlXc21iR2tqWjBxS0JCbUhOZk43eEFRbnhuY041QlpZM3lOY2N6STg0UXdtRFZwZ1VmdnV0WnBPNDE4WVBGblFURk9JWkliSm4zVlY2TlR3?oc=5",
       "published": "2026-12-15T07:27:06+00:00",
       "urgent": false,
@@ -1506,18 +1550,6 @@
       "urgent": false,
       "title_hu": "A kínai logisztikai cég, a Grand Horizon csatlakozik az IRU-hoz | IRU | Közúti Közlekedés Világszervezete – IRU | Közúti Közlekedés Világszervezete",
       "summary_hu": "A kínai logisztikai cég, a Grand Horizon csatlakozik az IRU-hoz | IRU | IRU, a Közúti Szállítmányozás Nemzetközi Szervezete | Közúti Szállítmányozás Nemzetközi Szervezete"
-    },
-    {
-      "id": "9fadc99761a2d4e92168364d",
-      "title": "Mega Truck festival, Den Bosch, the Netherlands - Team-BHP",
-      "summary": "Mega Truck festival, Den Bosch, the Netherlands Team-BHP",
-      "country": "Hollandia",
-      "category": "Egyéb",
-      "source": "Google News RSS – Hollandia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYXpkaGFqamdBQUpDU0J3RFRzRGd5V0owT2VoUlFnbTBSZnRNNFY0NVloZ2RoZlVweGdQeEhqY0lEUFo3ZjlPM3VZYnhpTGRkdDNHVDZSZVdsVTZlbTEzcGVXcWtCeDRoanlKdjgxZTNhUGdwOFo4cmdLc19MSGNBb1o2U3NSS29hZ1FWbjFBNk9xMzVkVlFZWEFUQnAyYVEyamFsNjI4aw?oc=5",
-      "published": "2026-12-14T13:58:59+00:00",
-      "urgent": false,
-      "title_hu": "Mega Truck fesztivál, Den Bosch, Hollandia – Team-BHP"
     },
     {
       "id": "8a295cb4cf935f10e772b73b",
@@ -1631,6 +1663,18 @@
       "summary_hu": "Üzbegisztán és Fehéroroszország 2027 júliusáig elindítja a közúti árufuvarozásra vonatkozó elektronikus engedélyekre irányuló kísérleti programot Trend hírügynökség"
     },
     {
+      "id": "9fadc99761a2d4e92168364d",
+      "title": "Mega Truck festival, Den Bosch, the Netherlands - Team-BHP",
+      "summary": "Mega Truck festival, Den Bosch, the Netherlands Team-BHP",
+      "country": "Hollandia",
+      "category": "Egyéb",
+      "source": "Google News RSS – Hollandia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYXpkaGFqamdBQUpDU0J3RFRzRGd5V0owT2VoUlFnbTBSZnRNNFY0NVloZ2RoZlVweGdQeEhqY0lEUFo3ZjlPM3VZYnhpTGRkdDNHVDZSZVdsVTZlbTEzcGVXcWtCeDRoanlKdjgxZTNhUGdwOFo4cmdLc19MSGNBb1o2U3NSS29hZ1FWbjFBNk9xMzVkVlFZWEFUQnAyYVEyamFsNjI4aw?oc=5",
+      "published": "2026-12-14T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Mega Truck fesztivál, Den Bosch, Hollandia – Team-BHP"
+    },
+    {
       "id": "4002c57de8c2256ac8b2c249",
       "title": "ESTA ups campaign against escort vehicle tachograph rules - Heavy Lift & Project Forwarding International",
       "summary": "ESTA ups campaign against escort vehicle tachograph rules Heavy Lift & Project Forwarding International",
@@ -1671,9 +1715,9 @@
       "id": "99e229d70d3ac913984f10c6",
       "title": "Border police found 16 migrants hiding in a truck at Calafat-Vidin - Informat.ro",
       "summary": "Border police found 16 migrants hiding in a truck at Calafat-Vidin Informat.ro",
-      "country": "Ausztria",
+      "country": "Románia",
       "category": "Határ",
-      "source": "Google News RSS – Ausztria fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZy1vRDlidVljWGVlM0EyYzhUb1RmQWgtS0UtN2tYenRlQVdNN0oxNmpVM3QtOGMwQXQ1U1g3OEFiSWZEQmFudDRzUk5wYTQzc1h4U3VNbThfTEdfVGRxZnBjT2dDU3hVMzZrYmlROHplYzZuX19TVVExODFIX29EQ0JEWm1IdHEwZ0dxajJCRnNiY2kyaWhOaThKMTluZWM?oc=5",
       "published": "2026-12-13T10:18:28+00:00",
       "urgent": false,
@@ -1958,7 +2002,7 @@
       "summary": "Off-Road Diesel Rebate Explained: Germany, France, the UK and the US Compared globaloilshock.com",
       "country": "EU",
       "category": "Üzemanyag",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE50TFlqUUw3R3NramJRMHlLdGt5Vm15S0pBU0ZrZy1kM1V3SE1WY2I5OHZKeWR1cHo0YVotNHFJSmFHalY0YWUxZUQtTm5nRGJjUHlxcG9fWXQwVm9xX3FMQzFiaTU5Y25QMkNXd1A1TQ?oc=5",
       "published": "2026-12-11T08:00:00+00:00",
       "urgent": false,
@@ -3660,55 +3704,11 @@
       "published": "2026-12-01T18:07:21+00:00",
       "urgent": false,
       "title_hu": "Törökország és Bulgária megállapodtak egy kizárólag teherforgalom számára fenntartott határátkelőhely megnyitásában a torlódások enyhítése érdekében – TRT World"
-    },
-    {
-      "id": "9753e4bd6caa20345bd7f9e3",
-      "title": "Türkiye, Bulgaria agree to open new freight border crossing to ease congestion - A News",
-      "summary": "Türkiye, Bulgaria agree to open new freight border crossing to ease congestion A News",
-      "country": "Bulgária",
-      "category": "Határ",
-      "source": "Google News RSS – Görögország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQb1k0dTdNZFkxLWZCUU9velNESEJpeWN5THZEOWFXbXBPUERYN05Nb2xlWTFPZjlxYnlxVFZpQXlZcWFBM3E4YUZfQVJOVmRUUHJJSGwybk1xUUJ6TmVGNVFOcENPOWlGb3lvem03QmFCSVlUb2U5UjhYRGhISUwwc2puRHZIVG5VUzlHa0VWRkU2Y0p1ZFZhSElJZFVUV0tFc004UlZxZHNFWDBqYlQtdFNUeDR2cWJtcHBudA?oc=5",
-      "published": "2026-12-01T18:00:49+00:00",
-      "urgent": false,
-      "title_hu": "Törökország és Bulgária megállapodott egy új határátkelőhely megnyitásában a torlódások enyhítése érdekében – A News"
-    },
-    {
-      "id": "dfaf3a05b2d1fd512ee9688d",
-      "title": "ONLOGIST adds Truck Transport to Spain - RUSSPAIN.com",
-      "summary": "ONLOGIST adds Truck Transport to Spain RUSSPAIN.com",
-      "country": "Spanyolország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zLURqT3gwQXRnNDgzZ21YcFhVXzM3eW01bVV3d1dZd1VoQnlDSGdzMmZxTlNNbFBId0ZYUnh1eTk0dzhnSHUyZkZXeThSOGY1STRjWjdGZU51cWlmbG9IVU9aWWladjhwQTFLN1pIUS1wU2tJU3J0SkJRa0o?oc=5",
-      "published": "2026-12-01T16:16:02+00:00",
-      "urgent": false,
-      "title_hu": "Az ONLOGIST kiterjeszti a tehergépjármű-szállítást Spanyolországra – RUSSPAIN.com"
-    },
-    {
-      "id": "aa14db96c3dfd9a3851315d8",
-      "title": "HGV drivers asked to share views on working conditions in five-language survey - HGV Ireland",
-      "summary": "HGV drivers asked to share views on working conditions in five-language survey HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVFhkRkExOU9hSHlaNlBoVGNUOFhEaW5BTG8ybWxobVpkWkZkM2hsa2p6SFpZSGJqNmxlOU1BQkRRSUFhbTZoQkxXTGJYLUtlMHlFam1PM2M1M2RGVkhTQ3doVjYxRjRCV1dLdGpkMmRjTmNuOFF6ZFNRa0FJUk9CSm9jNUxOdXVGRFJBMXJYZjBfTFN3UDRKQVV0X3A4SmRja18tWHFtSXduZw?oc=5",
-      "published": "2026-12-01T14:07:06+00:00",
-      "urgent": false,
-      "title_hu": "A tehergépjármű-vezetők véleményét kérik a munkakörülményekről egy öt nyelven elérhető felmérésben – HGV Ireland",
-      "summary_hu": "A nehéz tehergépjárművek vezetőit arra kérték, hogy osszák meg véleményüket a munkakörülményekről egy öt nyelven elérhető felmérésben – Nehéz tehergépjárművek Írország"
     }
   ],
-  "updated_at": "2026-12-23T15:52:11.000716+00:00",
-  "sources_ok": 28,
+  "updated_at": "2026-12-23T21:24:07.602488+00:00",
+  "sources_ok": 34,
   "sources_total": 34,
-  "sources_failed": [
-    "Google News RSS – Csehország fuvarozás",
-    "Google News RSS – Lettország fuvarozás",
-    "Google News RSS – Németország fuvarozás",
-    "Google News RSS – Románia fuvarozás",
-    "Google News RSS – Svédország fuvarozás",
-    "Google News RSS – Szlovénia fuvarozás"
-  ],
+  "sources_failed": [],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
