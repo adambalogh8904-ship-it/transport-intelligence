@@ -1034,18 +1034,6 @@
       "title_hu": "A DX megvásárolja a Countrywide Freight Groupot, ami a 2026-os év harmadik felvásárlása – HGV Ireland"
     },
     {
-      "id": "5cd9609c483d7dd554abf85d",
-      "title": "Poland to limit Ukraine road freight permits - The New Voice of Ukraine",
-      "summary": "Poland to limit Ukraine road freight permits The New Voice of Ukraine",
-      "country": "Lengyelország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbkh6YXRNVllfNERocEVaV1cxdHQ1VjRtMWtxX3dWNDhycXFDazFmSHZkZVFEeFRLdDJTYnBWLS1DUnFna0ZfZmc0SUpNdHFEY0xuRGxEQzdKQ2hBY3VzSWcwX1RtSEN5cDNiVlA4YXNmWFFUZ1otalE0Qnk4YkJkRGl3d0hYZFF1T0JYbl83WDN0b0t6ZjM3RjdPXzktUdIBmgFBVV95cUxPQS15U0E3RXVEcXdXcllwQXZ0T0dSa1lnNFlnaG5TLVZCaUJSN1pJdHZacGhIQkFxek1BUWhDaWZpZHZxcjU3U0pYXzNZalVxTlZRMF9TOFJBb1lyMjZWWG1YaWlleXJGSHI0TzB4aU1YMnVzaFdtMGFrdEZPZWNfdEFwQk1xSWdrUkVBbXNkNk9DU3BXODNOcmJn?oc=5",
-      "published": "2026-12-17T08:48:00+00:00",
-      "urgent": false,
-      "title_hu": "Lengyelország korlátozza az ukrán közúti árufuvarozási engedélyeket – The New Voice of Ukraine"
-    },
-    {
       "id": "587c9fe83fdc0e6e398cdc31",
       "title": "European Clean Truck Alliance welcomes breakthrough on truck weight limits - HGV Ireland",
       "summary": "European Clean Truck Alliance welcomes breakthrough on truck weight limits HGV Ireland",
@@ -1279,6 +1267,18 @@
       "published": "2026-12-16T08:16:17+00:00",
       "urgent": false,
       "title_hu": "Az STL Logistics 22 Volvo FH Aero teherautóval bővíti flottáját – HGV Ireland"
+    },
+    {
+      "id": "5cd9609c483d7dd554abf85d",
+      "title": "Poland to limit Ukraine road freight permits - The New Voice of Ukraine",
+      "summary": "Poland to limit Ukraine road freight permits The New Voice of Ukraine",
+      "country": "Lengyelország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbkh6YXRNVllfNERocEVaV1cxdHQ1VjRtMWtxX3dWNDhycXFDazFmSHZkZVFEeFRLdDJTYnBWLS1DUnFna0ZfZmc0SUpNdHFEY0xuRGxEQzdKQ2hBY3VzSWcwX1RtSEN5cDNiVlA4YXNmWFFUZ1otalE0Qnk4YkJkRGl3d0hYZFF1T0JYbl83WDN0b0t6ZjM3RjdPXzktUdIBmgFBVV95cUxPQS15U0E3RXVEcXdXcllwQXZ0T0dSa1lnNFlnaG5TLVZCaUJSN1pJdHZacGhIQkFxek1BUWhDaWZpZHZxcjU3U0pYXzNZalVxTlZRMF9TOFJBb1lyMjZWWG1YaWlleXJGSHI0TzB4aU1YMnVzaFdtMGFrdEZPZWNfdEFwQk1xSWdrUkVBbXNkNk9DU3BXODNOcmJn?oc=5",
+      "published": "2026-12-16T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Lengyelország korlátozza az ukrán közúti árufuvarozási engedélyeket – The New Voice of Ukraine"
     },
     {
       "id": "0cd55ce1aee652316d7f3ca3",
@@ -3706,7 +3706,7 @@
       "summary_hu": "Uganda a következő pénzügyi évben megkezdi a régóta késleltetett, 1,5 milliárd dolláros fizetős út építését Reuters"
     }
   ],
-  "updated_at": "2026-12-24T17:49:55.792003+00:00",
+  "updated_at": "2026-12-24T23:04:32.329378+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
