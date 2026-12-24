@@ -1,6 +1,17 @@
 {
   "items": [
     {
+      "id": "c9c3a6b7afffc962430c5a0b",
+      "title": "Alps Christmas Storm: 3 Feet of Snow and Road Closure Risk - https://deeparrival.com/",
+      "summary": "Alps Christmas Storm: 3 Feet of Snow and Road Closure Risk https://deeparrival.com/",
+      "country": "Ausztria",
+      "category": "Útlezárás",
+      "source": "Google News RSS – Ausztria fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQ1FLbkVxeXdyZzJoaFVORjlUNmdxVEs3MWUyYnA1QTdJNlU5S2NrUjNyLWtXbTJNT2tUakk0cW02WnlCdkprN2ZjckNFaE8ySUFrYVJvZjZZcDgtLWstRUVEeTNWb2NCWUZiN3RGdm9MMXlqN3dPb19RQXNaTno0ZmF3VVYwZVlRLVF6VzBxXzM5ejNwTlMzX1JUakZHQUxp?oc=5",
+      "published": "2026-12-23T22:47:49+00:00",
+      "urgent": false
+    },
+    {
       "id": "369d9899b4b093d8eddd98a2",
       "title": "T Nolan’s marks 50 years in business with special edition Scania V8 - HGV Ireland",
       "summary": "T Nolan’s marks 50 years in business with special edition Scania V8 HGV Ireland",
@@ -8,7 +19,7 @@
       "category": "Egyéb",
       "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPT0ZDQk03NGFSZ2diVWJ0eVVaUUFXTlBPV1JPdzlrSk5RRkJLcGNFd21NOVd1anpVM01oUDY4Z0lReFp4MWVSZnFmUHZETzAwcnZZN3RJS2FRMGQxUlh4SzV0NGJjM29rYm1zdTFTS0ZkTWxURHVZSWU2UEdOdWNsSTNKc0d0U2NwNWFMTU1EUWJrT3VzbW5ET0Zn?oc=5",
-      "published": "2026-12-23T17:48:45+00:00",
+      "published": "2026-12-23T18:06:10+00:00",
       "urgent": false,
       "title_hu": "A T Nolan 50 éves üzleti tevékenységét egy különleges kiadású Scania V8-assal ünnepli – HGV Ireland"
     },
@@ -41,9 +52,9 @@
       "id": "55c80e01a55a974dd0d9bc3e",
       "title": "Month-long town road closure to be split into phases in warning to motorists - Fakenham Times",
       "summary": "Month-long town road closure to be split into phases in warning to motorists Fakenham Times",
-      "country": "Írország",
+      "country": "Görögország",
       "category": "Útlezárás",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Görögország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTENhNDhkN3FwRWVEUF9nX1o3Xy12VEdrVjk0bXNaVnY2RVlrSTdVZEpVRHNwcWl2QTNQV0VZM3NuZV9vM3RvVHBSU3pzYnQtdTd2V0VfN2dablo1M3I2aGFTc21SNnFyMlRmVFo0cVlxRGlOR19XUXFCWmxYekh6cWhLQnBtYzY3TTRKLWdXWkI2c1NLNkNB?oc=5",
       "published": "2026-12-23T10:07:00+00:00",
       "urgent": false,
@@ -1506,9 +1517,9 @@
       "id": "e51a2125816c49c720403714",
       "title": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - БНР Новини",
       "summary": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings БНР Новини",
-      "country": "Románia",
+      "country": "Görögország",
       "category": "Határ",
-      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Görögország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUZUekZ3dXJjTjZUVEJGbFpVYkdhcS1aM19EcjhCbGdlUmNrbm1adjNJYkRqNnZjeWZxc3lrcXp3UXY0TFlLVW41SVNpS29CdkpYMFlXc21iR2tqWjBxS0JCbUhOZk43eEFRbnhuY041QlpZM3lOY2N6STg0UXdtRFZwZ1VmdnV0WnBPNDE4WVBGblFURk9JWkliSm4zVlY2TlR3?oc=5",
       "published": "2026-12-15T07:27:06+00:00",
       "urgent": false,
@@ -3692,21 +3703,9 @@
       "published": "2026-12-01T19:31:20+00:00",
       "urgent": false,
       "title_hu": "Ír tehergépjármű-vezetők Európa kontinentális részén: ellenőrzőlista az eSIM-kártyával, a roaminggal és a hotspotokkal kapcsolatban – HGV Ireland"
-    },
-    {
-      "id": "fd2940bfaaee3d8c2c5701db",
-      "title": "Türkiye, Bulgaria agree to open freight-only border crossing to ease congestion - TRT World",
-      "summary": "Türkiye, Bulgaria agree to open freight-only border crossing to ease congestion TRT World",
-      "country": "Bulgária",
-      "category": "Határ",
-      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGVENZX1UtcFY1a2hldVl1M1hnZldBX25saXRjdDkwMWN6RE56d1BVWGd5X3B3MnhiV3lJZDUwcF9Td0dvclB4LXFaN0hRWmZxd1FjRkRIVEk?oc=5",
-      "published": "2026-12-01T18:07:21+00:00",
-      "urgent": false,
-      "title_hu": "Törökország és Bulgária megállapodtak egy kizárólag teherforgalom számára fenntartott határátkelőhely megnyitásában a torlódások enyhítése érdekében – TRT World"
     }
   ],
-  "updated_at": "2026-12-23T21:24:07.602488+00:00",
+  "updated_at": "2026-12-24T02:45:24.193804+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
