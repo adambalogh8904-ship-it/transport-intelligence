@@ -52,18 +52,6 @@
       "summary_hu": "Visszatérhetnek az üzemanyaggal kapcsolatos tiltakozások 2027-ben, amikor a kormány 32 centtel emeli a gázolaj árát? HGV Ireland"
     },
     {
-      "id": "0b0cf1470cbab8d798a6ba75",
-      "title": "Happy Christmas from the HGVIreland.com team - HGV Ireland",
-      "summary": "Happy Christmas from the HGVIreland.com team HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9zbV9KcVk5bURHeGlEdFhrWlY2WTQ0SEhvalEwWUgyQmZXaGZiUTlCNkNweVVwclg0QjRpaWR5Z1N5ZDROT3V2MU1UYzJ4UDJWbHdyRXQ1RGRLWmdtMkxLSmZycWZvT1o4ZlFDc1UtOUZjSzM1R194Rzd2LXE?oc=5",
-      "published": "2026-12-25T07:27:22+00:00",
-      "urgent": false,
-      "title_hu": "Boldog karácsonyt kíván a HGVIreland.com csapata – HGV Ireland"
-    },
-    {
       "id": "351e99a4513dafdcb217f271",
       "title": "RTSS faces potential €55 million underspend as hauliers brace for 2027 fuel hikes - HGV Ireland",
       "summary": "RTSS faces potential €55 million underspend as hauliers brace for 2027 fuel hikes HGV Ireland",
@@ -75,6 +63,18 @@
       "urgent": false,
       "title_hu": "Az RTSS-nek potenciálisan 55 millió euróval kevesebbet kell elköltenie, mivel a fuvarozók felkészülnek a 2027-es üzemanyagár-emelkedésre – HGV Ireland",
       "summary_hu": "Az RTSS-nek potenciálisan 55 millió euróval kevesebbet kell költenie, mivel a fuvarozók felkészülnek a 2027-es üzemanyagár-emelésekre HGV Ireland"
+    },
+    {
+      "id": "0b0cf1470cbab8d798a6ba75",
+      "title": "Happy Christmas from the HGVIreland.com team - HGV Ireland",
+      "summary": "Happy Christmas from the HGVIreland.com team HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9zbV9KcVk5bURHeGlEdFhrWlY2WTQ0SEhvalEwWUgyQmZXaGZiUTlCNkNweVVwclg0QjRpaWR5Z1N5ZDROT3V2MU1UYzJ4UDJWbHdyRXQ1RGRLWmdtMkxLSmZycWZvT1o4ZlFDc1UtOUZjSzM1R194Rzd2LXE?oc=5",
+      "published": "2026-12-25T07:27:22+00:00",
+      "urgent": false,
+      "title_hu": "Boldog karácsonyt kíván a HGVIreland.com csapata – HGV Ireland"
     },
     {
       "id": "26bf1f7efe43b84e0f08cda4",
@@ -903,9 +903,9 @@
       "id": "f1f6d16d2553d14d64e619c6",
       "title": "Truck traffic from Kyrgyzstan into China has been temporarily suspended at the Irkeshtam road checkpoint. - open.kg",
       "summary": "Truck traffic from Kyrgyzstan into China has been temporarily suspended at the Irkeshtam road checkpoint. open.kg",
-      "country": "Franciaország",
+      "country": "Fehéroroszország",
       "category": "Egyéb",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRlB6R19jUDFIMEpDYUJKMVduZFR3QWVVNVdmaS1HVTZybU0wdGZfZElQWnotNXVsWEFjaEFvZkhxbXNyZG90bGlXS3lsTExUTWlGOUpaNENRV3dBLVdZT000NWdSN1RGVE5ib05CZ1cyVG5Lcl9NVWl6YkpqdlJzbU1PandDbFkzUGgzbFFjM0t4bUY5R3ZoNEJjazZydUxRMGZ4V05UXzBWSW9kcW50bkRQRXh4Sng4cDU3VnpjdnZYTWxFV2xadmlfSDAzWndOUWM2RGdwaktKeDJmYi1jQWJwUHFpeUp1d19sTk5zSDY?oc=5",
       "published": "2026-12-18T05:27:04+00:00",
       "urgent": false,
@@ -1161,9 +1161,9 @@
       "id": "f2d94eb7c2b8e897bb9ad33f",
       "title": "Supply Chain Market Update: Transpacific Ocean Eases Off Peak As Record Diesel And A Historic Rhine Low Keep Trucking Tight - Legal 500",
       "summary": "Supply Chain Market Update: Transpacific Ocean Eases Off Peak As Record Diesel And A Historic Rhine Low Keep Trucking Tight Legal 500",
-      "country": "Egyesült Királyság",
+      "country": "Németország",
       "category": "Üzemanyag",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQVzFMb2l5YnMwSEpIbWx1SG1lRjJCZkVTUDlaR2xBbWhnOEthSm9MbFB0X1plSkV1cDlmOTVGZWlUMGZ2NFpXVGJDMnFxYUJXTlAwX3pGVzRJUnd1SWJaeldmT0txS1ZuM1owZGFWamFScWt4UnMzN0M3U2Z4Vm5XN3RWWHMxQURueUZHTkVSMFdaN3hCQ2FPSkM3RXAxZE95NVFJVktNaE9IdHZXMkFFMHFTbUFTaFFJZzV6RGlpREZIeVl1UzVvWlRHT0tzdWVSUVU3QmpfbVYxNG5PTnM1TzZZbzA1cFNTYzl0S0dXUUx3RXVKQlk2dlN1dUZFTkt3cWIyNC0zZTJTZTVnZS1ZeEVB?oc=5",
       "published": "2026-12-17T08:00:00+00:00",
       "urgent": false,
@@ -1433,9 +1433,9 @@
       "id": "947d41dd40f256a4a1304ccf",
       "title": "Beyond electric buses: Alsa's journey to net-zero - IRU | World Road Transport Organisation",
       "summary": "Beyond electric buses: Alsa's journey to net-zero IRU | World Road Transport Organisation",
-      "country": "Egyesült Királyság",
+      "country": "Spanyolország",
       "category": "Egyéb",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeFQ2bkl5TlYyakVmeHV3V2xBVXp3WU42QVFPY2wzTW9sZXo4QnUwYWZsNnNwdjg2ZjMwcE9XVTdQTUZaZmpBcnFGZHAtaEU2NC1YbzNuZzQ5Y3BZVF93ejZBbHl0RnJFLVBteWNXSkVoWVJSbnVyc1ljdDhYcnZBaUV5THZZZ1hmeG1PbXRwQ3BVUQ?oc=5",
       "published": "2026-12-15T18:42:46+00:00",
       "urgent": false,
@@ -3707,12 +3707,9 @@
       "summary_hu": "Bunev: A BDZ Freight Transport nem tehető felelőssé a kisiklásokért ᐉ Hírek a Fakti.bg-ről – Bulgária Fakti.bg"
     }
   ],
-  "updated_at": "2026-12-25T17:51:09.962447+00:00",
-  "sources_ok": 32,
+  "updated_at": "2026-12-25T23:03:13.026551+00:00",
+  "sources_ok": 34,
   "sources_total": 34,
-  "sources_failed": [
-    "Google News RSS – Málta fuvarozás",
-    "Google News RSS – Fehéroroszország fuvarozás"
-  ],
+  "sources_failed": [],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
