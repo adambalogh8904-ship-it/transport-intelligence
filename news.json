@@ -1451,19 +1451,6 @@
       "summary_hu": "Az ESTA fokozza a kísérőjárművek tachográfjára vonatkozó szabályok elleni kampányát Heavy Lift & Project Forwarding International"
     },
     {
-      "id": "749355a1feb013687438eeec",
-      "title": "FleetInspect adds transport planning and customs checks to tachograph platform - HGV Ireland",
-      "summary": "FleetInspect adds transport planning and customs checks to tachograph platform HGV Ireland",
-      "country": "Írország",
-      "category": "Határ",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeXRFMVUyUXNlblFTQnlQOUc5NXdlRWU1am9TZlNEcUMyckx2Y2JFNFl3dnNLYVFmV19DdUI4Q3hMVF9PNGpYZm13WVNrOFNodUUzLWVEQ1lrbXBFV29UTzZ5VGVmZHhweGJwRkJGSFQ4bGRXSFU4a0wxc05wSUtKYVJxV1AtWkRWUVBSX1pGVjEtVVB5QjF1Y3NyS21jcGdEc3FXb0lacHdUdw?oc=5",
-      "published": "2026-12-15T11:03:49+00:00",
-      "urgent": false,
-      "title_hu": "A FleetInspect kiegészíti a tachográfplatformot a szállítástervezéssel és a vámellenőrzésekkel – HGV Ireland",
-      "summary_hu": "A FleetInspect kiegészíti a HGV Ireland tachográfplatformot a szállítástervezéssel és a vámellenőrzésekkel"
-    },
-    {
       "id": "cc06e24967d843824ca37fdb",
       "title": "EU employers and unions push for a common approach to recruiting non-EU drivers - HGV Ireland",
       "summary": "EU employers and unions push for a common approach to recruiting non-EU drivers HGV Ireland",
@@ -1550,6 +1537,19 @@
       "urgent": false,
       "title_hu": "Egy nő meghalt, miután elütötte egy 18 kerekű teherautó a Hardy Toll Roadon, mondja el Harris megye 4. körzetének rendőre – KHOU",
       "summary_hu": "Egy nő meghalt, miután elütötte egy 18 kerekű teherautó a Hardy Toll Roadon – mondja el a KHOU-nak Harris megye 4. körzetének rendőre"
+    },
+    {
+      "id": "749355a1feb013687438eeec",
+      "title": "FleetInspect adds transport planning and customs checks to tachograph platform - HGV Ireland",
+      "summary": "FleetInspect adds transport planning and customs checks to tachograph platform HGV Ireland",
+      "country": "Írország",
+      "category": "Határ",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeXRFMVUyUXNlblFTQnlQOUc5NXdlRWU1am9TZlNEcUMyckx2Y2JFNFl3dnNLYVFmV19DdUI4Q3hMVF9PNGpYZm13WVNrOFNodUUzLWVEQ1lrbXBFV29UTzZ5VGVmZHhweGJwRkJGSFQ4bGRXSFU4a0wxc05wSUtKYVJxV1AtWkRWUVBSX1pGVjEtVVB5QjF1Y3NyS21jcGdEc3FXb0lacHdUdw?oc=5",
+      "published": "2026-12-15T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "A FleetInspect kiegészíti a tachográfplatformot a szállítástervezéssel és a vámellenőrzésekkel – HGV Ireland",
+      "summary_hu": "A FleetInspect kiegészíti a HGV Ireland tachográfplatformot a szállítástervezéssel és a vámellenőrzésekkel"
     },
     {
       "id": "5dd298ba2f37dc0467476ef0",
@@ -1935,18 +1935,6 @@
       "title_hu": "Iskolabusz-baleset miatt lezárták az utat Denver délkeleti részén – Rolling Out"
     },
     {
-      "id": "cf9722fbf0cd1a13b33a1f39",
-      "title": "N-121-A Pamplona to France Road Closed at Almandoz Tunnel Cracks - deeparrival.com",
-      "summary": "N-121-A Pamplona to France Road Closed at Almandoz Tunnel Cracks deeparrival.com",
-      "country": "Franciaország",
-      "category": "Útlezárás",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQzF0dEpxOURnUmZ5ZkNmNTlLSlVDN1pVTk9PRkE3WHBleE1NWVhjMHpCenFHUjRDSDYtSmh4UmNDa1A5aFlLM1pQWTJvbG5yWHlIMkN6Ukg5cU5PMTI0WkxMSWZORkltVzdacEhDVmktbEozVlNHVnRFTGhXeTRSZmtTN0o0ajhGNXpuYTFlSTIyRVhLYWpXT2I2ZTY?oc=5",
-      "published": "2026-12-11T20:44:01+00:00",
-      "urgent": false,
-      "title_hu": "N-121-A Pamplona–Franciaország út lezárva az Almandoz-alagútnál Repedések – deeparrival.com"
-    },
-    {
       "id": "1048b109df96e3970fa8d20c",
       "title": "Sweden embedded coils under a 1.65-km stretch of public road; a 40-ton truck received up to 100 kW at spe - The Times of India",
       "summary": "Sweden embedded coils under a 1.65-km stretch of public road; a 40-ton truck received up to 100 kW at spe The Times of India",
@@ -2046,6 +2034,18 @@
       "title_hu": "A hamburgi kikötőben tesztelik a tehergépkocsik fékezési energiáját villamos energiává alakító technológiát – Breakbulk.News"
     },
     {
+      "id": "470948425d3327695c27989e",
+      "title": "When a customer refuses a delivery: A practical guide for Irish hauliers - HGV Ireland",
+      "summary": "When a customer refuses a delivery: A practical guide for Irish hauliers HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSFFHQWtubGxZVldyOHpSVUQya2k3dkRwVklMSF9WaXc5ejNYLU4tQnpSYXE5X1hDQThsNXlVVjJxVUNTRnozaHVUWVpvdUdVUDNxaVN4b1NiazYtQ1YxbUVpeHozaDBMSFBYR1NITFozc0F1WGJ0UWNRRWEwa1puVTV5Szh5UE9FcDQ0TUY1eWpVY1NjTHRKOHh0NXlzR0pH?oc=5",
+      "published": "2026-12-11T08:20:11+00:00",
+      "urgent": false,
+      "title_hu": "Amikor egy ügyfél elutasít egy szállítmányt: Gyakorlati útmutató ír fuvarozók számára – HGV Ireland"
+    },
+    {
       "id": "d29a465529fa78b2b3ca8107",
       "title": "Irish hauliers operating over Christmas face HGV travel restrictions in Europe - HGV Ireland",
       "summary": "Irish hauliers operating over Christmas face HGV travel restrictions in Europe HGV Ireland",
@@ -2059,18 +2059,6 @@
       "summary_hu": "Azok az ír fuvarozók, akik karácsonykor is dolgoznak, nehéz tehergépjárművekre vonatkozó közlekedési korlátozásokkal szembesülnek Európában Nehéz tehergépjárművek Írország"
     },
     {
-      "id": "470948425d3327695c27989e",
-      "title": "When a customer refuses a delivery: A practical guide for Irish hauliers - HGV Ireland",
-      "summary": "When a customer refuses a delivery: A practical guide for Irish hauliers HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSFFHQWtubGxZVldyOHpSVUQya2k3dkRwVklMSF9WaXc5ejNYLU4tQnpSYXE5X1hDQThsNXlVVjJxVUNTRnozaHVUWVpvdUdVUDNxaVN4b1NiazYtQ1YxbUVpeHozaDBMSFBYR1NITFozc0F1WGJ0UWNRRWEwa1puVTV5Szh5UE9FcDQ0TUY1eWpVY1NjTHRKOHh0NXlzR0pH?oc=5",
-      "published": "2026-12-11T08:20:11+00:00",
-      "urgent": false,
-      "title_hu": "Amikor egy ügyfél elutasít egy szállítmányt: Gyakorlati útmutató ír fuvarozók számára – HGV Ireland"
-    },
-    {
       "id": "2fcad758c8c5ce46e328ad78",
       "title": "Off-Road Diesel Rebate Explained: Germany, France, the UK and the US Compared - globaloilshock.com",
       "summary": "Off-Road Diesel Rebate Explained: Germany, France, the UK and the US Compared globaloilshock.com",
@@ -2082,6 +2070,18 @@
       "urgent": false,
       "title_hu": "A terepjáró dízelüzemanyag után járó visszatérítés ismertetése: Németország, Franciaország, az Egyesült Királyság és az Egyesült Államok összehasonlítása – globaloilshock.com",
       "summary_hu": "A nem közúti dízelre vonatkozó visszatérítés ismertetése: Németország, Franciaország, az Egyesült Királyság és az Egyesült Államok összehasonlítása globaloilshock.com"
+    },
+    {
+      "id": "cf9722fbf0cd1a13b33a1f39",
+      "title": "N-121-A Pamplona to France Road Closed at Almandoz Tunnel Cracks - deeparrival.com",
+      "summary": "N-121-A Pamplona to France Road Closed at Almandoz Tunnel Cracks deeparrival.com",
+      "country": "Franciaország",
+      "category": "Útlezárás",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQzF0dEpxOURnUmZ5ZkNmNTlLSlVDN1pVTk9PRkE3WHBleE1NWVhjMHpCenFHUjRDSDYtSmh4UmNDa1A5aFlLM1pQWTJvbG5yWHlIMkN6Ukg5cU5PMTI0WkxMSWZORkltVzdacEhDVmktbEozVlNHVnRFTGhXeTRSZmtTN0o0ajhGNXpuYTFlSTIyRVhLYWpXT2I2ZTY?oc=5",
+      "published": "2026-12-11T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "N-121-A Pamplona–Franciaország út lezárva az Almandoz-alagútnál Repedések – deeparrival.com"
     },
     {
       "id": "4f193c63da19b58e2e496db3",
@@ -3706,7 +3706,7 @@
       "summary_hu": "Uganda a következő pénzügyi évben megkezdi a régóta késleltetett, 1,5 milliárd dolláros fizetős út építését Reuters"
     }
   ],
-  "updated_at": "2026-12-24T23:04:32.329378+00:00",
+  "updated_at": "2026-12-25T03:13:00.871851+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
