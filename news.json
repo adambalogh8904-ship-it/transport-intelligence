@@ -1,6 +1,32 @@
 {
   "items": [
     {
+      "id": "29d8df0d62837327d6195967",
+      "title": "‘We’ve turned it around’: Police credit tougher enforcement for falling road toll - The Press",
+      "summary": "‘We’ve turned it around’: Police credit tougher enforcement for falling road toll The Press",
+      "country": "Svédország",
+      "category": "Útdíj",
+      "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUEtsZV9Dd3RhOUc3WXhBVFdqSGdwQi1pYnp0bDItOExyNmRRbDVwNmZWZGR4UWMzMGNTTkdsQmV5VzRkNk1GdGhtYVZNekVGLXl2VWx5QmJzVUxycTdlekRQVGZsbS1SUzNHWTBCdW9QSlRPeEZHZ093WGZ4YmpfeER0OEw3UmRlNlB3RU5FR0tNRHBPMUdrQ3FQcnFzbXJtbEJPZ2RYcEZiN2k4LUNtdWNjWlVTLUlVV3c?oc=5",
+      "published": "2026-12-25T15:00:00+00:00",
+      "urgent": false,
+      "title_hu": "„Megfordítottuk a tendenciát”: A rendőrség a szigorúbb szabályozásnak tulajdonítja a közúti halálesetek számának csökkenését – The Press",
+      "summary_hu": "„Megfordítottuk a tendenciát”: A rendőrség a szigorúbb szabályozásnak tulajdonítja a közúti halálesetek számának csökkenését The Press"
+    },
+    {
+      "id": "5e1f1886ca0096910f63a9a0",
+      "title": "Truck crossing fully restored at the Poland border checkpoint 'Yahodyn — Dorohusk' - Судово-юридична газета",
+      "summary": "Truck crossing fully restored at the Poland border checkpoint 'Yahodyn — Dorohusk' Судово-юридична газета",
+      "country": "Lengyelország",
+      "category": "Határ",
+      "source": "Google News RSS – Litvánia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV0JwUzVwZEkzVE9JdEs1a0pSQXF5ZlZUYUdnbm8tZnIyd2VGcG5jNHQ5MlBWamhmQ25KSXV4Vjh0VVh2cjR5LVNZak5EcU40TFpURko2NlFsMTFkRGgxTkdyRHlnTE1zWmZMNlJGSnF0UU1mZHlMR01OZmR4eklkb2o3dkdZY2dmYXM0ZkRienJjNEZtVnpDblBtNDFxQWliU0dEekdsUC00Tlg0aC05ankza1lrYkU0TmplX0FuWS1XN3FMMjN3U0J4UQ?oc=5",
+      "published": "2026-12-25T13:32:00+00:00",
+      "urgent": false,
+      "title_hu": "Teljesen helyreállt a tehergépkocsiforgalom a „Jahodin–Dorohuszk” lengyel határátkelőhelyen – Судово-юридична газета",
+      "summary_hu": "Teljesen helyreállt a tehergépkocsiforgalom a „Jahodin–Dorohuszka” lengyel határátkelőhelyen Судово-юридична газета"
+    },
+    {
       "id": "80a195c0aec35e51925d7cae",
       "title": "Heavy lorry traffic at Turkish border; other crossings operating normally - БНР Новини",
       "summary": "Heavy lorry traffic at Turkish border; other crossings operating normally БНР Новини",
@@ -339,7 +365,7 @@
       "summary": "EES, Schengen 90/180 and UK ETA: 2027 guide for Irish hauliers HGV Ireland",
       "country": "EU",
       "category": "Egyéb",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMDh2Yk5OSmh3aTdPdnc4T3BoM19ZSElDNVJkYV81UHlRTllqeFFnNlNMYTVoVWpCZE1jVmtvM09DbnhKSTlZbUpsWlFTRF9oZVJFckhWcGJCSlBWR2IzSUYxNmNzSnZpY0t1anFJeTRqOEgtZUNlblhUbGktM2x4SldPNEFFeVFVd1YzR29MMXJ6QQ?oc=5",
       "published": "2026-12-22T07:58:46+00:00",
       "urgent": false,
@@ -877,9 +903,9 @@
       "id": "f1f6d16d2553d14d64e619c6",
       "title": "Truck traffic from Kyrgyzstan into China has been temporarily suspended at the Irkeshtam road checkpoint. - open.kg",
       "summary": "Truck traffic from Kyrgyzstan into China has been temporarily suspended at the Irkeshtam road checkpoint. open.kg",
-      "country": "Fehéroroszország",
+      "country": "Franciaország",
       "category": "Egyéb",
-      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRlB6R19jUDFIMEpDYUJKMVduZFR3QWVVNVdmaS1HVTZybU0wdGZfZElQWnotNXVsWEFjaEFvZkhxbXNyZG90bGlXS3lsTExUTWlGOUpaNENRV3dBLVdZT000NWdSN1RGVE5ib05CZ1cyVG5Lcl9NVWl6YkpqdlJzbU1PandDbFkzUGgzbFFjM0t4bUY5R3ZoNEJjazZydUxRMGZ4V05UXzBWSW9kcW50bkRQRXh4Sng4cDU3VnpjdnZYTWxFV2xadmlfSDAzWndOUWM2RGdwaktKeDJmYi1jQWJwUHFpeUp1d19sTk5zSDY?oc=5",
       "published": "2026-12-18T05:27:04+00:00",
       "urgent": false,
@@ -1407,9 +1433,9 @@
       "id": "947d41dd40f256a4a1304ccf",
       "title": "Beyond electric buses: Alsa's journey to net-zero - IRU | World Road Transport Organisation",
       "summary": "Beyond electric buses: Alsa's journey to net-zero IRU | World Road Transport Organisation",
-      "country": "Spanyolország",
+      "country": "Egyesült Királyság",
       "category": "Egyéb",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeFQ2bkl5TlYyakVmeHV3V2xBVXp3WU42QVFPY2wzTW9sZXo4QnUwYWZsNnNwdjg2ZjMwcE9XVTdQTUZaZmpBcnFGZHAtaEU2NC1YbzNuZzQ5Y3BZVF93ejZBbHl0RnJFLVBteWNXSkVoWVJSbnVyc1ljdDhYcnZBaUV5THZZZ1hmeG1PbXRwQ3BVUQ?oc=5",
       "published": "2026-12-15T18:42:46+00:00",
       "urgent": false,
@@ -1848,6 +1874,18 @@
       "title_hu": "50 millió euró RTSS-kifizetés várható ezen a héten – HGV Ireland"
     },
     {
+      "id": "99e229d70d3ac913984f10c6",
+      "title": "Border police found 16 migrants hiding in a truck at Calafat-Vidin - Informat.ro",
+      "summary": "Border police found 16 migrants hiding in a truck at Calafat-Vidin Informat.ro",
+      "country": "Románia",
+      "category": "Határ",
+      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZy1vRDlidVljWGVlM0EyYzhUb1RmQWgtS0UtN2tYenRlQVdNN0oxNmpVM3QtOGMwQXQ1U1g3OEFiSWZEQmFudDRzUk5wYTQzc1h4U3VNbThfTEdfVGRxZnBjT2dDU3hVMzZrYmlROHplYzZuX19TVVExODFIX29EQ0JEWm1IdHEwZ0dxajJCRnNiY2kyaWhOaThKMTluZWM?oc=5",
+      "published": "2026-12-13T10:18:28+00:00",
+      "urgent": false,
+      "title_hu": "A határrendészet 16 migránst talált egy teherautóban megbújva a Calafat–Vidin határátkelőnél – Informat.ro"
+    },
+    {
       "id": "e0efea4448aca36428866a71",
       "title": "Hauliers reminded that diesel excise rises from 28 February - HGV Ireland",
       "summary": "Hauliers reminded that diesel excise rises from 28 February HGV Ireland",
@@ -1858,18 +1896,6 @@
       "published": "2026-12-13T09:23:39+00:00",
       "urgent": false,
       "title_hu": "A fuvarozókat emlékeztették, hogy február 28-tól emelkedik a gázolaj jövedéki adója – HGV Ireland"
-    },
-    {
-      "id": "99e229d70d3ac913984f10c6",
-      "title": "Border police found 16 migrants hiding in a truck at Calafat-Vidin - Informat.ro",
-      "summary": "Border police found 16 migrants hiding in a truck at Calafat-Vidin Informat.ro",
-      "country": "Románia",
-      "category": "Határ",
-      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZy1vRDlidVljWGVlM0EyYzhUb1RmQWgtS0UtN2tYenRlQVdNN0oxNmpVM3QtOGMwQXQ1U1g3OEFiSWZEQmFudDRzUk5wYTQzc1h4U3VNbThfTEdfVGRxZnBjT2dDU3hVMzZrYmlROHplYzZuX19TVVExODFIX29EQ0JEWm1IdHEwZ0dxajJCRnNiY2kyaWhOaThKMTluZWM?oc=5",
-      "published": "2026-12-13T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A határrendészet 16 migránst talált egy teherautóban megbújva a Calafat–Vidin határátkelőnél – Informat.ro"
     },
     {
       "id": "969fc56f2325d349de89f89c",
@@ -3679,36 +3705,14 @@
       "urgent": false,
       "title_hu": "Bunev: A BDZ Freight Transport nem tehető felelőssé a kisiklásokért ᐉ Hírek a Fakti.bg-ről – Bulgária – Fakti.bg",
       "summary_hu": "Bunev: A BDZ Freight Transport nem tehető felelőssé a kisiklásokért ᐉ Hírek a Fakti.bg-ről – Bulgária Fakti.bg"
-    },
-    {
-      "id": "172c7071ae3554dea9f1324e",
-      "title": "Electric trucks cheaper to operate than diesel for almost half of trucks sold in EU - new analysis - Transport & Environment",
-      "summary": "Electric trucks cheaper to operate than diesel for almost half of trucks sold in EU - new analysis Transport & Environment",
-      "country": "Németország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMk5sZ3ZCYzlieGNaV0lTMkNmWTBKQldXdGZDc2lZSWFaY3NCdFRvUFFwbVcwSWJfSkpXMmVQNkZjM1FKcWc0Sk9nbWUxRDkzTGFYN1FyUDlBMmZWdGZKTmRPZEtpRXJyTlE4dDk2cXFiU0hwQTdFUzdtcU1WN0ZqM1MzMWQ2NmplTWxzMlRGQWZuVnA2MDNFTzRJeGZKazA0Qk9hTENuQm11b2p1RC1fYkM3Y0FINzd1dnMyeE8yYkdyNUNXV1hVcVYwRmlERmRNQXpicTY0cFRJUQ?oc=5",
-      "published": "2026-12-03T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Az új elemzés szerint az EU-ban értékesített teherautók közel felének esetében olcsóbb az elektromos teherautók üzemeltetése, mint a dízelüzeműeké – Transport & Environment",
-      "summary_hu": "Az EU-ban értékesített teherautók közel felénél olcsóbb az elektromos teherautók üzemeltetése, mint a dízelüzeműeké – új elemzés a Transport & Environment-től"
-    },
-    {
-      "id": "89e2cdf64f7f233547c1db34",
-      "title": "Motorcyclist killed in crash with tow truck at Kulai toll plaza - NST Online",
-      "summary": "Motorcyclist killed in crash with tow truck at Kulai toll plaza NST Online",
-      "country": "Szerbia",
-      "category": "Útdíj",
-      "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcnhENFhXbUFFQ2R0TVYxbkxHaUFzWEhiX1RJMHV6ZmtkYU4xXzlmUnkzMkhqSnVKakVfWmlmeFpMZTk5SkVLcXFZUG1RWk8wRkl6MXFzNjRXSTF4VkFSVzcxZjlqeHp3cHloY0RnOE1UNlo1anhwWUNlZWdIdjF1Sjd0dWJsR0hfdXJOUS1SYVFMS1BkdkdIRDFVRVFyMzl0eWJBUVJrZGnSAa4BQVVfeXFMT3VUTDJubWpIeDhCNTh4T2JRNDZQQWNmcUdJMXZIQmNnemN6cTdwcmpmNXJ4VmpfdDFJdUdINEQ5X1phXy1ZSDFPODM1WTk0SUtnckVGRENqRWY5NXNIT1hxc1dYYm5ISzdFMWVBNWlCbk85M0FnVGV2SHFIWFlBUExHWVF5Mzlwc18yZ2tMeXNMZTRJYnU5cTFjMEx3QU5hV1pSdDJxZ2VpSGJrTlNR?oc=5",
-      "published": "2026-12-03T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Motorkerékpáros halt meg egy vontatóval történt ütközésben a kulai útdíj-fizetési ponton – NST Online"
     }
   ],
-  "updated_at": "2026-12-25T10:48:25.745478+00:00",
-  "sources_ok": 34,
+  "updated_at": "2026-12-25T17:51:09.962447+00:00",
+  "sources_ok": 32,
   "sources_total": 34,
-  "sources_failed": [],
+  "sources_failed": [
+    "Google News RSS – Málta fuvarozás",
+    "Google News RSS – Fehéroroszország fuvarozás"
+  ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
