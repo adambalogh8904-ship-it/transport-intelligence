@@ -1,6 +1,68 @@
 {
   "items": [
     {
+      "id": "80a195c0aec35e51925d7cae",
+      "title": "Heavy lorry traffic at Turkish border; other crossings operating normally - БНР Новини",
+      "summary": "Heavy lorry traffic at Turkish border; other crossings operating normally БНР Новини",
+      "country": "Bulgária",
+      "category": "Határ",
+      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb1kyYThiMms5ZTB4VFhwcHZFWnJqZi1QSzRfVVFSNlkwU0hnQjctbTdpVXRESlZsRUpQTU8yMEdSV3dIaUJwRVFiZXhwOTNyUEVyTndYR1hCRnJMS3dlbEVqTFg3b2VSWEk5dDlVYkJEeFJJOUZPOW41RGhMcXkzYVZfcDZqY041OFNMVzJDb2ZHWUhtRU1VU1MtSHhpQmEwRjA1bV93ck1jZw?oc=5",
+      "published": "2026-12-25T09:04:39+00:00",
+      "urgent": false,
+      "title_hu": "Nagy tehergépjármű-forgalom a török határon; a többi határátkelőhelyen normálisan zajlik a forgalom – БНР Новини"
+    },
+    {
+      "id": "48ac0cbb68cb1af7a26ea932",
+      "title": "Could fuel protests return in 2027 as Government adds 32 cent to cost of diesel? - HGV Ireland",
+      "summary": "Could fuel protests return in 2027 as Government adds 32 cent to cost of diesel? HGV Ireland",
+      "country": "Írország",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWXhPaDcxa3N6cWZOODFDSG1sRmhiMkpTTDZjSmViREJPUjVqaFlZcEhWclc5d0VPaGNJWmlGZjIyWFpZbmRHVW92TXN0XzBON0FjUnlBd3FRMTd3dThNNnl2aGtyYkxGbkNtMnlReWZIcTNDVUt0WExOcVdvSW8wTXo4QlhScW9fcFBaUXhfWlZ4YjdqTFBtOXJjN0ZZSkJKbWlmV2xDVFFwVDg?oc=5",
+      "published": "2026-12-25T07:27:22+00:00",
+      "urgent": false,
+      "title_hu": "Visszatérhetnek az üzemanyaggal kapcsolatos tiltakozások 2027-ben, amikor a kormány 32 centtel emeli a gázolaj árát? – HGV Ireland",
+      "summary_hu": "Visszatérhetnek az üzemanyaggal kapcsolatos tiltakozások 2027-ben, amikor a kormány 32 centtel emeli a gázolaj árát? HGV Ireland"
+    },
+    {
+      "id": "0b0cf1470cbab8d798a6ba75",
+      "title": "Happy Christmas from the HGVIreland.com team - HGV Ireland",
+      "summary": "Happy Christmas from the HGVIreland.com team HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9zbV9KcVk5bURHeGlEdFhrWlY2WTQ0SEhvalEwWUgyQmZXaGZiUTlCNkNweVVwclg0QjRpaWR5Z1N5ZDROT3V2MU1UYzJ4UDJWbHdyRXQ1RGRLWmdtMkxLSmZycWZvT1o4ZlFDc1UtOUZjSzM1R194Rzd2LXE?oc=5",
+      "published": "2026-12-25T07:27:22+00:00",
+      "urgent": false,
+      "title_hu": "Boldog karácsonyt kíván a HGVIreland.com csapata – HGV Ireland"
+    },
+    {
+      "id": "351e99a4513dafdcb217f271",
+      "title": "RTSS faces potential €55 million underspend as hauliers brace for 2027 fuel hikes - HGV Ireland",
+      "summary": "RTSS faces potential €55 million underspend as hauliers brace for 2027 fuel hikes HGV Ireland",
+      "country": "Írország",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZTcyOFBHYlZaOVVsRmVuS2VVSWVrSldqekFHREUxcDFnMTFrSlJqaF84MDg5YVNfTlp0YkFRV1lqVmNITlEwVEllSjlhQVIzUk5mVl8zMEg4ZFNYc2kxdWNlaTFKUVF3clpSZTVPcnRVOGxLWjNyNDJmM2tSbGFQRWQ1QUN5M1dOSm9VemM0ZDVTT0hObHQweDdlM09OY1o0dzNGZ0MteUVXajRwbUE?oc=5",
+      "published": "2026-12-25T07:27:22+00:00",
+      "urgent": false,
+      "title_hu": "Az RTSS-nek potenciálisan 55 millió euróval kevesebbet kell elköltenie, mivel a fuvarozók felkészülnek a 2027-es üzemanyagár-emelkedésre – HGV Ireland",
+      "summary_hu": "Az RTSS-nek potenciálisan 55 millió euróval kevesebbet kell költenie, mivel a fuvarozók felkészülnek a 2027-es üzemanyagár-emelésekre HGV Ireland"
+    },
+    {
+      "id": "26bf1f7efe43b84e0f08cda4",
+      "title": "Truck traffic at border points with Serbia will be suspended from this Monday - Bota Sot",
+      "summary": "Truck traffic at border points with Serbia will be suspended from this Monday Bota Sot",
+      "country": "Szerbia",
+      "category": "Határ",
+      "source": "Google News RSS – Albánia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQdTFPVXBHTnVfc1NDaDdKQzZwc1R5TmZjVDc2UzF5d2hhdjJDUlExWG9QelZ0ZUQzcEtzX1ctRk5WUUlDMUhqVE1OaHBJWGUzN1ZITUxzSGxCdzNYaVRmMHlCZEFJdm1TT0tvZDVuY3kyVjhIVjNkaE1OUTNOVkgtRGNCUjVvNktPZFctWV8zWk9pdVNpc1pTXzlaVk9jU0lfRURScVBkeV9uWlJ6dUVURlJzQWtUVXJhT2NWcjlLaU1rb040aTNj?oc=5",
+      "published": "2026-12-24T20:17:05+00:00",
+      "urgent": false,
+      "title_hu": "Hétfőtől felfüggesztik a tehergépkocsiforgalmat a szerb határátkelőhelyeken – Bota Sot"
+    },
+    {
       "id": "7c4d3df2af81065c1088f56f",
       "title": "A YouTuber Revived a 40-Year-Old Ligier With a 5-HP Diesel, Then Hit the Road - Yahoo Autos",
       "summary": "A YouTuber Revived a 40-Year-Old Ligier With a 5-HP Diesel, Then Hit the Road Yahoo Autos",
@@ -430,6 +492,18 @@
       "published": "2026-12-21T04:55:17+00:00",
       "urgent": false,
       "title_hu": "Franciaország és Spanyolország vezeti a használt teherautókra vonatkozó érdeklődéseket 40,5%-kal – Trans.INFO"
+    },
+    {
+      "id": "5f4d70344134d4ecaf301e03",
+      "title": "France and Spain lead used-truck enquiries with 40.5% - Trans.INFO",
+      "summary": "France and Spain lead used-truck enquiries with 40.5% Trans.INFO",
+      "country": "EU",
+      "category": "Egyéb",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JWkhQSHNQTnlTemhyS21laWgwUDZtay1fRlZMUG81ZGlsYXpuczEtX2FtelUwVmtKVE8xMWJkVUNnc2NYOHBOMnkzaldMZzdYMmJtNnBqeVJROGVKeVZZX01PS0NVclBtdkw4cERHLW14V1dKa0E?oc=5",
+      "published": "2026-12-21T04:54:07+00:00",
+      "urgent": false,
+      "title_hu": "Franciaország és Spanyolország vezeti a használt teherautók iránti érdeklődést 40,5%-kal – Trans.INFO"
     },
     {
       "id": "71e44ac9d4410d0a66e0671d",
@@ -866,9 +940,9 @@
       "id": "58f0dbd1db25bb31cd2136b0",
       "title": "Ukraine-EU trucking agreement renewed for two years as Black Sea remains blocked - The Kyiv Independent",
       "summary": "Ukraine-EU trucking agreement renewed for two years as Black Sea remains blocked The Kyiv Independent",
-      "country": "Oroszország",
+      "country": "Lengyelország",
       "category": "Egyéb",
-      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNEdEU1c3S0Q3dUVSb2R0MTRrcnBiMTBsZnZBbXViWVd4QzN0ZF9rNmctckRYcXZKay1UN3NTRGZ5bnZyajliVzhILU01Y19ZY29PU2NtMlN1a0FOc0VIakxkWkZmM3VneDJpT1dfaU9iVnVYUkJuMjJmUXpqUTIwTVNoRlUzc19EYy1tcDFkTkJoMmN4RlFRQnhGQlZibGN3YlFqMEFSRC1xRjZEakE?oc=5",
       "published": "2026-12-17T16:02:16+00:00",
       "urgent": false,
@@ -964,9 +1038,9 @@
       "id": "06f3752ba7f5638244d9429d",
       "title": "Christmas truck driving bans – up to 79 consecutive hours without a break - trafficban.com",
       "summary": "Christmas truck driving bans – up to 79 consecutive hours without a break trafficban.com",
-      "country": "Ausztria",
+      "country": "Szlovákia",
       "category": "Egyéb",
-      "source": "Google News RSS – Ausztria fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Szlovákia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pWHZEd2xZV3JJYlZWSnRCblVqNHcyQXZSbkdMUEpIRXJ6MXV6N1ZSaUd5dzlxc1Rvb3FYT2NRYkJVMkdPa2EtREptWlFxQQ?oc=5",
       "published": "2026-12-17T10:41:02+00:00",
       "urgent": false,
@@ -1182,19 +1256,6 @@
       "summary_hu": "A dízel- és a szállítási árak az egekbe szöknek, ami térdre kényszeríti a szardíniai kamionsofőröket: „Minden kamion esetében évi 9000 euróval nőnek a költségek.” L'Unione Sarda"
     },
     {
-      "id": "fb6fbd5818244112b94f52d8",
-      "title": "Historic EU deal to boost transport efficiency, strengthen internal market - IRU | World Road Transport Organisation",
-      "summary": "Historic EU deal to boost transport efficiency, strengthen internal market IRU | World Road Transport Organisation",
-      "country": "Románia",
-      "category": "Egyéb",
-      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORnROSVNlYkY3bmtSTmlCbGxjaElGdjkwYm9pRlNlOUVtc25pRG5QOXNqVElkSGpPWkdGWEpLb3g1Nm14eWtVSkxtSk9TekNnakNZLU5RYy04NkNPNWwzemh5bm1qdUh2bWp5V0JSeFJ3RUZnTXdhbHVZUkh3MlpOR2p1RWxwNGxGOEJ1ODBHMW5KcVpTQVF5SDJvN2lZWm14blhDeWlOLUVTR1NmQnlQWS1GNlQ?oc=5",
-      "published": "2026-12-16T14:06:36+00:00",
-      "urgent": false,
-      "title_hu": "Történelmi uniós megállapodás a közlekedés hatékonyságának növelése és a belső piac megerősítése érdekében – IRU | Nemzetközi Közúti Szállítmányozási Szervezet",
-      "summary_hu": "Történelmi uniós megállapodás a közlekedés hatékonyságának növelése és a belső piac megerősítése érdekében IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
-    },
-    {
       "id": "920154b4bc4b53e267148639",
       "title": "Safer Truck turns an articulated lorry into a mobile training centre - HGV Ireland",
       "summary": "Safer Truck turns an articulated lorry into a mobile training centre HGV Ireland",
@@ -1279,6 +1340,19 @@
       "published": "2026-12-16T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Lengyelország korlátozza az ukrán közúti árufuvarozási engedélyeket – The New Voice of Ukraine"
+    },
+    {
+      "id": "fb6fbd5818244112b94f52d8",
+      "title": "Historic EU deal to boost transport efficiency, strengthen internal market - IRU | World Road Transport Organisation",
+      "summary": "Historic EU deal to boost transport efficiency, strengthen internal market IRU | World Road Transport Organisation",
+      "country": "Románia",
+      "category": "Egyéb",
+      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORnROSVNlYkY3bmtSTmlCbGxjaElGdjkwYm9pRlNlOUVtc25pRG5QOXNqVElkSGpPWkdGWEpLb3g1Nm14eWtVSkxtSk9TekNnakNZLU5RYy04NkNPNWwzemh5bm1qdUh2bWp5V0JSeFJ3RUZnTXdhbHVZUkh3MlpOR2p1RWxwNGxGOEJ1ODBHMW5KcVpTQVF5SDJvN2lZWm14blhDeWlOLUVTR1NmQnlQWS1GNlQ?oc=5",
+      "published": "2026-12-16T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Történelmi uniós megállapodás a közlekedés hatékonyságának növelése és a belső piac megerősítése érdekében – IRU | Nemzetközi Közúti Szállítmányozási Szervezet",
+      "summary_hu": "Történelmi uniós megállapodás a közlekedés hatékonyságának növelése és a belső piac megerősítése érdekében IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
     },
     {
       "id": "0cd55ce1aee652316d7f3ca3",
@@ -1774,18 +1848,6 @@
       "title_hu": "50 millió euró RTSS-kifizetés várható ezen a héten – HGV Ireland"
     },
     {
-      "id": "99e229d70d3ac913984f10c6",
-      "title": "Border police found 16 migrants hiding in a truck at Calafat-Vidin - Informat.ro",
-      "summary": "Border police found 16 migrants hiding in a truck at Calafat-Vidin Informat.ro",
-      "country": "Románia",
-      "category": "Határ",
-      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZy1vRDlidVljWGVlM0EyYzhUb1RmQWgtS0UtN2tYenRlQVdNN0oxNmpVM3QtOGMwQXQ1U1g3OEFiSWZEQmFudDRzUk5wYTQzc1h4U3VNbThfTEdfVGRxZnBjT2dDU3hVMzZrYmlROHplYzZuX19TVVExODFIX29EQ0JEWm1IdHEwZ0dxajJCRnNiY2kyaWhOaThKMTluZWM?oc=5",
-      "published": "2026-12-13T10:18:28+00:00",
-      "urgent": false,
-      "title_hu": "A határrendészet 16 migránst talált egy teherautóban megbújva a Calafat–Vidin határátkelőnél – Informat.ro"
-    },
-    {
       "id": "e0efea4448aca36428866a71",
       "title": "Hauliers reminded that diesel excise rises from 28 February - HGV Ireland",
       "summary": "Hauliers reminded that diesel excise rises from 28 February HGV Ireland",
@@ -1796,6 +1858,18 @@
       "published": "2026-12-13T09:23:39+00:00",
       "urgent": false,
       "title_hu": "A fuvarozókat emlékeztették, hogy február 28-tól emelkedik a gázolaj jövedéki adója – HGV Ireland"
+    },
+    {
+      "id": "99e229d70d3ac913984f10c6",
+      "title": "Border police found 16 migrants hiding in a truck at Calafat-Vidin - Informat.ro",
+      "summary": "Border police found 16 migrants hiding in a truck at Calafat-Vidin Informat.ro",
+      "country": "Románia",
+      "category": "Határ",
+      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZy1vRDlidVljWGVlM0EyYzhUb1RmQWgtS0UtN2tYenRlQVdNN0oxNmpVM3QtOGMwQXQ1U1g3OEFiSWZEQmFudDRzUk5wYTQzc1h4U3VNbThfTEdfVGRxZnBjT2dDU3hVMzZrYmlROHplYzZuX19TVVExODFIX29EQ0JEWm1IdHEwZ0dxajJCRnNiY2kyaWhOaThKMTluZWM?oc=5",
+      "published": "2026-12-13T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "A határrendészet 16 migránst talált egy teherautóban megbújva a Calafat–Vidin határátkelőnél – Informat.ro"
     },
     {
       "id": "969fc56f2325d349de89f89c",
@@ -3630,83 +3704,9 @@
       "published": "2026-12-03T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Motorkerékpáros halt meg egy vontatóval történt ütközésben a kulai útdíj-fizetési ponton – NST Online"
-    },
-    {
-      "id": "7ac68f030fe5f2d2bf6809a5",
-      "title": "IRHA urges hauliers to check tachographs before international runs - HGV Ireland",
-      "summary": "IRHA urges hauliers to check tachographs before international runs HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZmxLb0JBa3FKRUswYTF2bTZfZk9MLXpCRlBVdlJfNElteFViZ1FoV1Z3X0tCZk9iTy1wNDBiOEFjRlpRci1FZ0xhaDlLNlNybmNKemtGb1p0UkxmcTN2dWRIYk5qNUVDTFdnMnpwS05UejUxaWo3LVFrZGwtSFoyOTZCbjFWVERiM3BxeFV5aUNPd2QzNm9TN3Nn?oc=5",
-      "published": "2026-12-02T16:53:18+00:00",
-      "urgent": false,
-      "title_hu": "Az IRHA arra kéri a fuvarozókat, hogy a nemzetközi fuvarok előtt ellenőrizzék a tachográfokat – HGV Ireland"
-    },
-    {
-      "id": "c5c5c6015cf4287b6bc91a56",
-      "title": "Freight backlog and road closure cause tailbacks leaving Gib - Gibraltar Chronicle",
-      "summary": "Freight backlog and road closure cause tailbacks leaving Gib Gibraltar Chronicle",
-      "country": "Spanyolország",
-      "category": "Útlezárás",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOT215MGpSUWNOOHJ6WXI4cTdVN1gtMWVQc2pZeDZHUFpkS2RCcThFQkVoVlFQQ2ZNdUx5d3hvQnYtdmE3QnM0T3JMb3ZHaDFxWDFYRFVfVXU1X1g3RGpQa0NZUTc1eUVlOW1odndxODJtVnNIYWYxZG5WeGJKRVFXZHhfYWRTcDVnUFNaMnFQZw?oc=5",
-      "published": "2026-12-02T15:10:12+00:00",
-      "urgent": false,
-      "title_hu": "A teherforgalmi torlódások és az útlezárások miatt hosszú sorok alakulnak ki Gibraltár elhagyásakor – Gibraltar Chronicle"
-    },
-    {
-      "id": "dc25807fa528875c1b79789c",
-      "title": "Moroccan Transport Minister Raises Unresolved Truck Driver Visa Problems With EU Ambassador - SchengenVisaInfo",
-      "summary": "Moroccan Transport Minister Raises Unresolved Truck Driver Visa Problems With EU Ambassador SchengenVisaInfo",
-      "country": "Lengyelország",
-      "category": "Vízum",
-      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRVl5VzJuYTdCQ3hidmNsenhuWFdzM3E1VjItb0xaQmlsWWVtNURNc1pGZmFwZkhpM3FSSUFsRzlQbHNGbGJHYm1rQWIxeVBNeVNaU2VvRjFlVWxnUUFwN0J3MV9lV1ZIcHRpZWZ4dENkX0I1Vl9DSXQzd1RZSmw5MHp5a0xkaFZnNzVJaGNDYmxXdjFnb0RvajVSUm5LQnc1UVpqZVlhVFZDeVlNcGZBdTdTa3Q1OGllbDRZOEI4SkpaQlBJ?oc=5",
-      "published": "2026-12-02T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Marokkó közlekedési minisztere felvetette a tehergépkocsi-vezetők megoldatlan vízumproblémáit az EU nagyköveténél – SchengenVisaInfo",
-      "summary_hu": "Marokkó közlekedési minisztere felvetette az EU nagykövetének a tehergépkocsi-vezetők vízumával kapcsolatos megoldatlan problémákat SchengenVisaInfo"
-    },
-    {
-      "id": "1e509b88c3b03736f1fc09c5",
-      "title": "Task force looks at truck and trailer rear underrun protection - HGV Ireland",
-      "summary": "Task force looks at truck and trailer rear underrun protection HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNd1JEdE5GME95UDMxZGdnZVk0RmFqbG02UmdXQTNXTDlSbjUwSlVZSWxndGlvMW9Nb052S05qT1pnTlhDWHdxSWsxblA5Z1R3c3pQeGRqNmstdTdKNXFMOUpHS1BwTi15WmdHVVZwR1BJWHhwZzM0QklLRzFKS1dWSzR3ZmdmM0NFempGU25LTDd4blY4?oc=5",
-      "published": "2026-12-02T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A munkacsoport a tehergépjárművek és pótkocsik hátsó aláfutásgátlóit vizsgálja – HGV Ireland"
-    },
-    {
-      "id": "7949fa2d40cd3594fe224fef",
-      "title": "ETSC focuses on Megatrucks and Roadworthiness - HGV Ireland",
-      "summary": "ETSC focuses on Megatrucks and Roadworthiness HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Ba2E2aUhaUUVWcjZjRlE5WXJ6TGM1SV9OdnJVMWNuX1VYLUtpaGp0QlVxTUVWTWVQY2pRaWMzUzczN2pxOGdka3d5b2JvMXVmTE1hU08tQjlZR1VQZVlQVkZRT0pJelFuSGUwZWlJSnZsVVJDRlU0aGNqMHFzUQ?oc=5",
-      "published": "2026-12-02T06:58:13+00:00",
-      "urgent": false,
-      "title_hu": "Az ETSC a megatruckokra és a műszaki alkalmasságra összpontosít – HGV Ireland"
-    },
-    {
-      "id": "3b45c7ae836353f51bfc8f08",
-      "title": "Uganda to begin work on long-delayed $1.5 billion toll road in the next financial year - Reuters",
-      "summary": "Uganda to begin work on long-delayed $1.5 billion toll road in the next financial year Reuters",
-      "country": "Egyesült Királyság",
-      "category": "Útdíj",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVHk4dm1VTkU3VDYyWmVoeWdPWDdSWm04MlEtSFFCSkRfWU13NmZQSkY5OFdISXN1SXdqeHE5dm5YdF9UcHh0cEg1VFhZWU52NnhLSjN3NmtVRGRuUFQ3TWVVX3FVOFJhZnlZb1AyV0RsQkZCVGNMc0k1YlNPcGxtVzcza0xKbjd0ZGtZOS1ROVZ0dERObVh0bUZlTVg1a3dsT3lJaGtEckg1Q2FGWTg3alFOaEpMemREY2tMVw?oc=5",
-      "published": "2026-12-02T05:36:00+00:00",
-      "urgent": false,
-      "title_hu": "Uganda a következő pénzügyi évben megkezdi a régóta késleltetett, 1,5 milliárd dolláros útdíjas út építését – Reuters",
-      "summary_hu": "Uganda a következő pénzügyi évben megkezdi a régóta késleltetett, 1,5 milliárd dolláros fizetős út építését Reuters"
     }
   ],
-  "updated_at": "2026-12-25T03:13:00.871851+00:00",
+  "updated_at": "2026-12-25T10:48:25.745478+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
