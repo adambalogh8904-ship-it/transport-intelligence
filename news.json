@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "id": "35eeef29c39d9c8f9595effb",
+      "title": "The road vignette becomes more expensive starting January 1, 2027, for all vehicle categories - Informat.ro",
+      "summary": "The road vignette becomes more expensive starting January 1, 2027, for all vehicle categories Informat.ro",
+      "country": "Románia",
+      "category": "Útdíj",
+      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV09IMkFCTlFnOUcza3lfc0F6bXNPQUVqUDZROEZGT0tiM1FyV0pXaC1tXzl4eU01N2t1ZkdpMGRPQnpGSHlaSHN4QlVOSmtVQUF1YU5nWEZfRmNJUUtZWWFtSzM4UGN2MGxLRVhja1duNExrMzdQcFQ0Q2FLaXdwMFpSd2VNWGd3SU9raVNYMGczb0xCaFQ1LVdNRGQtZ1hUMTBSbHk1bTY4X2M?oc=5",
+      "published": "2026-12-26T13:22:23+00:00",
+      "urgent": false,
+      "title_hu": "2027. január 1-jétől drágul az autópálya-matricák ára minden járműkategóriában – Informat.ro",
+      "summary_hu": "2027. január 1-jétől drágul az autópálya-matrica minden járműkategória számára Informat.ro"
+    },
+    {
       "id": "8cdecc97393ec21bc0329283",
       "title": "Is HVO the forgotten solution to reducing truck emissions? - HGV Ireland",
       "summary": "Is HVO the forgotten solution to reducing truck emissions? HGV Ireland",
@@ -9,7 +22,8 @@
       "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX3BQaUdPRjg3dm82UEpudzBEUUNBczFWQzhSVHBuRkt3NER1aUtNQUdqeHl3ejRyamsySjFSSFVQRWJfU1hqZ2NvUTB1bE1uM3hDazFCeDNRbFlNS3dGYzZVdnY1TXI3NGhQempyeWt3ZHp6dHhMYWluN0VMMVgzQkloVGlkZUtkVUlrRk53?oc=5",
       "published": "2026-12-26T06:13:54+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "A HVO a teherautók kibocsátásának csökkentésére szolgáló megfeledkezett megoldás? – HGV Ireland"
     },
     {
       "id": "909f6a95c0781bb0f3e5a5dd",
@@ -20,18 +34,32 @@
       "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNd01EVlF0aWFvYUwtVmdxbHhfT0lnelZqZ1RYVWNIa2RSQlo2cC11WkRTVkNJdmhIUlhJTm56NHNOQXBuTlg3WW4ybzFMOENDODJKaWxCYWI4aVBQX1F0TG4wUktsT2tqa1BJOGpBWmlEbzN0UzhibE1YQ1o5RlkxQTZPT3VERUwwNGtZ?oc=5",
       "published": "2026-12-26T06:08:53+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "A kormány adóztatja ki az ír fuvarozókat az üzleti életből? – HGV Ireland"
+    },
+    {
+      "id": "ad49123514ca5ce783e1903f",
+      "title": "Kazakhstan, China plan to boost cross-border freight transport - Report.az",
+      "summary": "Kazakhstan, China plan to boost cross-border freight transport Report.az",
+      "country": "Oroszország",
+      "category": "Határ",
+      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPakFoWVFHY25Ddkpfcm5WTEE0Z3BHQkg0ejR1YnE2cExZMXV4NV91OFl0amY3TEFhc1ZxNkNsOXhTUEhBM0FnNEt3Ukx4a0dKc2FzU2ZYa2xFVFBPTHVYdGM0N1Y1OTFaZ1RoRUtMbUU5SjVfc1JxV1hsUXAxRDYyeHhIczRMaTBwV015a2w3SnVoRjg?oc=5",
+      "published": "2026-12-26T05:44:23+00:00",
+      "urgent": false,
+      "title_hu": "Kazahsztán és Kína a határokon átnyúló árufuvarozás fellendítését tervezi – Report.az"
     },
     {
       "id": "4a4eb3643491b04dbc4dc6eb",
       "title": "Kazakhstan, China sign road freight transport agreement - Trend News Agency",
       "summary": "Kazakhstan, China sign road freight transport agreement Trend News Agency",
-      "country": "Oroszország",
+      "country": "Szlovénia",
       "category": "Egyéb",
-      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Szlovénia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lWkR5MjgwUVJ2N25zR0xaNGpxbmlPdzlyTURuSlh4ZTF6TUFSLUpNbGdxRXdPX2FuVGp4MFBFdlVsNGdiYVRLOHpJMWlDOGxwLWpqQXloekdxSUIzdVh3?oc=5",
       "published": "2026-12-26T05:38:00+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Kazahsztán és Kína közúti árufuvarozási megállapodást írt alá – Trend hírügynökség"
     },
     {
       "id": "8ebfa09362c9bf80a53a5825",
@@ -42,7 +70,9 @@
       "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNaUo4anhzdVA2SkRfUURvbnFBR0VlOU12YTFzaGRrUlpPaWxxOFlLQWNjTEl2WjR1LXRldWRzOE55czJpYWt5cEVEXzEwaHZVaW1mRHhMeWN1MHBpUnZvZWFxM3Q4bHNNOUJJNlZ2bnp5TU5iVnNMSDZZN2pvNFl0SVpkd0dta3BJNS1kMDhOQkhpeDY0MkZqcnYydlZrMmxWclRNM293a3R0QWQzWU9iZHZVeTJ3YjV5bWVLR0FDOE1ld2QzMy1EaTRCaDY?oc=5",
       "published": "2026-12-26T05:19:50+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "A biztonság az első: A Wi-Fi HaLow figyelmezteti az útépítőket a New York állambeli fizetős utakon közlekedő, a pályát elhagyó járművekre – Wi-Fi NOW Global",
+      "summary_hu": "A biztonság az első: A Wi-Fi HaLow figyelmezteti az útépítőket a New York állambeli fizetős utakon közlekedő, a pályáról letérő járművekre Wi-Fi NOW Global"
     },
     {
       "id": "48dabc68b6c0f4b10ccbc009",
@@ -471,7 +501,7 @@
       "summary": "EES, Schengen 90/180 and UK ETA: 2027 guide for Irish hauliers HGV Ireland",
       "country": "EU",
       "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMDh2Yk5OSmh3aTdPdnc4T3BoM19ZSElDNVJkYV81UHlRTllqeFFnNlNMYTVoVWpCZE1jVmtvM09DbnhKSTlZbUpsWlFTRF9oZVJFckhWcGJCSlBWR2IzSUYxNmNzSnZpY0t1anFJeTRqOEgtZUNlblhUbGktM2x4SldPNEFFeVFVd1YzR29MMXJ6QQ?oc=5",
       "published": "2026-12-22T07:58:46+00:00",
       "urgent": false,
@@ -1072,9 +1102,9 @@
       "id": "58f0dbd1db25bb31cd2136b0",
       "title": "Ukraine-EU trucking agreement renewed for two years as Black Sea remains blocked - The Kyiv Independent",
       "summary": "Ukraine-EU trucking agreement renewed for two years as Black Sea remains blocked The Kyiv Independent",
-      "country": "Lengyelország",
+      "country": "Oroszország",
       "category": "Egyéb",
-      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNEdEU1c3S0Q3dUVSb2R0MTRrcnBiMTBsZnZBbXViWVd4QzN0ZF9rNmctckRYcXZKay1UN3NTRGZ5bnZyajliVzhILU01Y19ZY29PU2NtMlN1a0FOc0VIakxkWkZmM3VneDJpT1dfaU9iVnVYUkJuMjJmUXpqUTIwTVNoRlUzc19EYy1tcDFkTkJoMmN4RlFRQnhGQlZibGN3YlFqMEFSRC1xRjZEakE?oc=5",
       "published": "2026-12-17T16:02:16+00:00",
       "urgent": false,
@@ -1473,19 +1503,6 @@
       "title_hu": "Lengyelország korlátozza az ukrán közúti árufuvarozási engedélyeket – The New Voice of Ukraine"
     },
     {
-      "id": "0c5b2478ec0992439b009cbc",
-      "title": "Mexico Adjusts Labor Rules for Freight Transport as 40-Hour Workweek Approaches - International Business Times",
-      "summary": "Mexico Adjusts Labor Rules for Freight Transport as 40-Hour Workweek Approaches International Business Times",
-      "country": "Egyesült Királyság",
-      "category": "Egyéb",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83eGJFOUpDbF9wdzJQSHgzNVlXUktieFNlSEM0VGFqV1RLREhDWUFzVWtGQU9QdmhEYmhnOVoxWFVnbllmREJRdTdDYlYzYVduaUh1TDJIMUg5cWxWY1h6ckp6S1Bfeno0RkNTeUswbEViQQ?oc=5",
-      "published": "2026-12-16T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Mexikó módosítja a teherfuvarozásra vonatkozó munkajogi szabályokat, ahogy közeledik a 40 órás munkahét bevezetése – International Business Times",
-      "summary_hu": "Mexikó módosítja az árufuvarozásra vonatkozó munkajogi szabályokat, mivel a 40 órás munkahét közeledik International Business Times"
-    },
-    {
       "id": "fb6fbd5818244112b94f52d8",
       "title": "Historic EU deal to boost transport efficiency, strengthen internal market - IRU | World Road Transport Organisation",
       "summary": "Historic EU deal to boost transport efficiency, strengthen internal market IRU | World Road Transport Organisation",
@@ -1497,6 +1514,19 @@
       "urgent": false,
       "title_hu": "Történelmi uniós megállapodás a közlekedés hatékonyságának növelése és a belső piac megerősítése érdekében – IRU | Nemzetközi Közúti Szállítmányozási Szervezet",
       "summary_hu": "Történelmi uniós megállapodás a közlekedés hatékonyságának növelése és a belső piac megerősítése érdekében IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
+    },
+    {
+      "id": "0c5b2478ec0992439b009cbc",
+      "title": "Mexico Adjusts Labor Rules for Freight Transport as 40-Hour Workweek Approaches - International Business Times",
+      "summary": "Mexico Adjusts Labor Rules for Freight Transport as 40-Hour Workweek Approaches International Business Times",
+      "country": "Egyesült Királyság",
+      "category": "Egyéb",
+      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83eGJFOUpDbF9wdzJQSHgzNVlXUktieFNlSEM0VGFqV1RLREhDWUFzVWtGQU9QdmhEYmhnOVoxWFVnbllmREJRdTdDYlYzYVduaUh1TDJIMUg5cWxWY1h6ckp6S1Bfeno0RkNTeUswbEViQQ?oc=5",
+      "published": "2026-12-16T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Mexikó módosítja a teherfuvarozásra vonatkozó munkajogi szabályokat, ahogy közeledik a 40 órás munkahét bevezetése – International Business Times",
+      "summary_hu": "Mexikó módosítja az árufuvarozásra vonatkozó munkajogi szabályokat, mivel a 40 órás munkahét közeledik International Business Times"
     },
     {
       "id": "41066463df00e132f1858305",
@@ -1786,9 +1816,9 @@
       "id": "e51a2125816c49c720403714",
       "title": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - БНР Новини",
       "summary": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings БНР Новини",
-      "country": "Szerbia",
+      "country": "Románia",
       "category": "Határ",
-      "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUZUekZ3dXJjTjZUVEJGbFpVYkdhcS1aM19EcjhCbGdlUmNrbm1adjNJYkRqNnZjeWZxc3lrcXp3UXY0TFlLVW41SVNpS29CdkpYMFlXc21iR2tqWjBxS0JCbUhOZk43eEFRbnhuY041QlpZM3lOY2N6STg0UXdtRFZwZ1VmdnV0WnBPNDE4WVBGblFURk9JWkliSm4zVlY2TlR3?oc=5",
       "published": "2026-12-15T07:27:06+00:00",
       "urgent": false,
@@ -1835,9 +1865,9 @@
       "id": "8a295cb4cf935f10e772b73b",
       "title": "European road freight rates hit record highs as diesel costs rise 27% - FloralDaily",
       "summary": "European road freight rates hit record highs as diesel costs rise 27% FloralDaily",
-      "country": "Franciaország",
+      "country": "Spanyolország",
       "category": "Üzemanyag",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdE1sSkprbWQyNExRTnRtb1VQZDFuQVoweTIxLWh0SnM3clBKdVcydm1MMzNiSTE0WHVqWkJWTksxcXlielZYdHJoZlo0bkdleXJBWE1hZmF2RUxGTE1EVWtxakhaWXRqVHA5bDQyZkxCdnpXMUhQMVdkcEIwNEJLd1NhaVR2QVgtVnFSaDRaZ1ZLM3lIZVhnTjM5Qi1hTWpFczJYanFHNG9VRWlDa2NBOTBLZw?oc=5",
       "published": "2026-12-14T13:40:40+00:00",
       "urgent": false,
@@ -3674,37 +3704,14 @@
       "urgent": false,
       "title_hu": "„Egyre jobban csökkenti a nyereséget”: Kína elektromos teherautó-boomja ütközik a biztosítási falba – South China Morning Post",
       "summary_hu": "„Egyre jobban csökkenti a nyereséget”: Kína elektromos teherautó-boomja ütközik a biztosítási falba South China Morning Post"
-    },
-    {
-      "id": "3b4a0412ebaaf22783556357",
-      "title": "Nationwide Tugboat Strike Starts in France to Defend Cabotage Regulation - The Maritime Executive",
-      "summary": "Nationwide Tugboat Strike Starts in France to Defend Cabotage Regulation The Maritime Executive",
-      "country": "Franciaország",
-      "category": "Jogszabály",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOLVRhR2JVYU0tdGpCejJuZDJUZVVSODZOMWtnVWJRc2lSNlI0a0YwSWpCN1l4SEhaWDFycGc3c3BRQ1NqbkQzbF9vRTNRcnFFNng3S3ZQZ0lFRDh3SXJxNU9TcFZWUWR6RG5scXd5TENLV0NaV2NUMU5aWHE0ODZHZ2I3Y2p1Rm91Wmh0czFzT25WQ2MtRHMtQ1R6TzNjOS12YWJjcklEcV9adG5VeTc2SQ?oc=5",
-      "published": "2026-12-03T23:15:22+00:00",
-      "urgent": false,
-      "title_hu": "Országos vontatóhajó-sztrájk kezdődik Franciaországban a kabotázsszabályozás védelmében – The Maritime Executive",
-      "summary_hu": "Országos vontatóhajó-sztrájk kezdődik Franciaországban a kabotázsszabályozás védelmében The Maritime Executive"
-    },
-    {
-      "id": "ea196c62c1be458a7ba8d28a",
-      "title": "Turkmenistan's expanding freight transport towards Iran and opportunities for Uzbekistan - Eurasianet",
-      "summary": "Turkmenistan's expanding freight transport towards Iran and opportunities for Uzbekistan Eurasianet",
-      "country": "Egyesült Királyság",
-      "category": "Egyéb",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdFlROVduRWE1Tk9ONXAtNnhOYXF6VHc3cU41bU1xV2JhSTFwa05reEExb3Q3Z2llU1BNWlVxRk5ZZWwxUm1yV01zalRqZUd1YTM4YlA3b3FsdEV5Q3BCYjd4MlltWml0SkEzVjIwREg5VWxiVHFnNTlLVnlSNzJMOWZaS2FzcWhNZExBb0w4cXF3Zm5uUjYyVWN4RG9DTW5sY1g5a0pLVFhPNEpBWEpv?oc=5",
-      "published": "2026-12-03T15:18:07+00:00",
-      "urgent": false,
-      "title_hu": "Türkmenisztán növekvő árufuvarozása Irán felé és az Üzbegisztán számára kínálkozó lehetőségek – Eurasianet",
-      "summary_hu": "Türkmenisztán növekvő árufuvarozása Irán felé és Üzbegisztán lehetőségei – Eurasianet"
     }
   ],
-  "updated_at": "2026-12-26T10:17:09.957363+00:00",
-  "sources_ok": 34,
+  "updated_at": "2026-12-26T16:31:09.071558+00:00",
+  "sources_ok": 32,
   "sources_total": 34,
-  "sources_failed": [],
+  "sources_failed": [
+    "Google News RSS – Hollandia fuvarozás",
+    "Google News RSS – Montenegró fuvarozás"
+  ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
