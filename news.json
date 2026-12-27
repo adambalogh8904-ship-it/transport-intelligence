@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "29e3d6b61ffcde77818ea018",
+      "title": "Kazakhstan and China Sign Road Transport Agreement as Freight Volumes Rise - UrduPoint",
+      "summary": "Kazakhstan and China Sign Road Transport Agreement as Freight Volumes Rise UrduPoint",
+      "country": "Szerbia",
+      "category": "Egyéb",
+      "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUUkyc2VIVHlQaFVSZFhfVngweTBLRnNaNnBnaEZGbElBYTBDSEVmd2h5bWMzTUhja2NJNWk5RmI2QWU5a09SZHJhZkwxLUhqTko5QU5tbEFVemdVdTZubDdSajFQX1d2RHJZdTJHaG95anhuQ2pZVWduN1FPU0cyS3ZnWjUyeUF1b3EtaXhFX2ZmdmtITG9F?oc=5",
+      "published": "2026-12-27T11:55:32+00:00",
+      "urgent": false,
+      "title_hu": "Kazahsztán és Kína közúti közlekedési megállapodást írt alá a teherszállítási mennyiség növekedése miatt – UrduPoint"
+    },
+    {
       "id": "4f5877094e6b0702bc832281",
       "title": "Kazakhstan and China Sign Road Transport Cooperation Agreement - News and Statistics - IndexBox",
       "summary": "Kazakhstan and China Sign Road Transport Cooperation Agreement - News and Statistics IndexBox",
@@ -115,9 +127,9 @@
       "id": "4a4eb3643491b04dbc4dc6eb",
       "title": "Kazakhstan, China sign road freight transport agreement - Trend News Agency",
       "summary": "Kazakhstan, China sign road freight transport agreement Trend News Agency",
-      "country": "Szlovénia",
+      "country": "Románia",
       "category": "Egyéb",
-      "source": "Google News RSS – Szlovénia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lWkR5MjgwUVJ2N25zR0xaNGpxbmlPdzlyTURuSlh4ZTF6TUFSLUpNbGdxRXdPX2FuVGp4MFBFdlVsNGdiYVRLOHpJMWlDOGxwLWpqQXloekdxSUIzdVh3?oc=5",
       "published": "2026-12-26T05:38:00+00:00",
       "urgent": false,
@@ -162,6 +174,19 @@
       "title_hu": "Lengyelország 2027. január 1-jétől emeli az e-TOLL útdíjakat a fuvarozók számára – CEO Magazyn"
     },
     {
+      "id": "29d8df0d62837327d6195967",
+      "title": "‘We’ve turned it around’: Police credit tougher enforcement for falling road toll - The Press",
+      "summary": "‘We’ve turned it around’: Police credit tougher enforcement for falling road toll The Press",
+      "country": "Írország",
+      "category": "Útdíj",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUEtsZV9Dd3RhOUc3WXhBVFdqSGdwQi1pYnp0bDItOExyNmRRbDVwNmZWZGR4UWMzMGNTTkdsQmV5VzRkNk1GdGhtYVZNekVGLXl2VWx5QmJzVUxycTdlekRQVGZsbS1SUzNHWTBCdW9QSlRPeEZHZ093WGZ4YmpfeER0OEw3UmRlNlB3RU5FR0tNRHBPMUdrQ3FQcnFzbXJtbEJPZ2RYcEZiN2k4LUNtdWNjWlVTLUlVV3c?oc=5",
+      "published": "2026-12-25T15:00:00+00:00",
+      "urgent": false,
+      "title_hu": "„Megfordítottuk a tendenciát”: A rendőrség a szigorúbb szabályozásnak tulajdonítja a közúti halálesetek számának csökkenését – The Press",
+      "summary_hu": "„Megfordítottuk a tendenciát”: A rendőrség a szigorúbb szabályozásnak tulajdonítja a közúti halálesetek számának csökkenését The Press"
+    },
+    {
       "id": "76a2738bf07f396f64972134",
       "title": "‘We’ve turned it around’: Police credit tougher enforcement for falling road toll - Waikato Times",
       "summary": "‘We’ve turned it around’: Police credit tougher enforcement for falling road toll Waikato Times",
@@ -173,19 +198,6 @@
       "urgent": false,
       "title_hu": "„Megfordítottuk a tendenciát”: A rendőrség a szigorúbb szabályozásnak tulajdonítja a közúti halálesetek számának csökkenését – Waikato Times",
       "summary_hu": "„Megfordítottuk a tendenciát”: A rendőrség a szigorúbb szabályozásnak tulajdonítja a közúti balesetek számának csökkenését Waikato Times"
-    },
-    {
-      "id": "29d8df0d62837327d6195967",
-      "title": "‘We’ve turned it around’: Police credit tougher enforcement for falling road toll - The Press",
-      "summary": "‘We’ve turned it around’: Police credit tougher enforcement for falling road toll The Press",
-      "country": "Svédország",
-      "category": "Útdíj",
-      "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUEtsZV9Dd3RhOUc3WXhBVFdqSGdwQi1pYnp0bDItOExyNmRRbDVwNmZWZGR4UWMzMGNTTkdsQmV5VzRkNk1GdGhtYVZNekVGLXl2VWx5QmJzVUxycTdlekRQVGZsbS1SUzNHWTBCdW9QSlRPeEZHZ093WGZ4YmpfeER0OEw3UmRlNlB3RU5FR0tNRHBPMUdrQ3FQcnFzbXJtbEJPZ2RYcEZiN2k4LUNtdWNjWlVTLUlVV3c?oc=5",
-      "published": "2026-12-25T15:00:00+00:00",
-      "urgent": false,
-      "title_hu": "„Megfordítottuk a tendenciát”: A rendőrség a szigorúbb szabályozásnak tulajdonítja a közúti halálesetek számának csökkenését – The Press",
-      "summary_hu": "„Megfordítottuk a tendenciát”: A rendőrség a szigorúbb szabályozásnak tulajdonítja a közúti halálesetek számának csökkenését The Press"
     },
     {
       "id": "5e1f1886ca0096910f63a9a0",
@@ -374,6 +386,18 @@
       "title_hu": "Kazahsztán elindítja az eTIR-rendszert a nemzetközi közúti árufuvarozásban – Trend hírügynökség"
     },
     {
+      "id": "d1528c66b6b83cdadb16d888",
+      "title": "Truck driver sentenced to 11 years for trafficking cocaine across Windsor border - CTV News",
+      "summary": "Truck driver sentenced to 11 years for trafficking cocaine across Windsor border CTV News",
+      "country": "Szerbia",
+      "category": "Határ",
+      "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSzhTcVVFZGNEeDNWb2E2ZUtSR3ZNN0V6bEVjTzZMRy1vWTJnTWpodTdXQ1ZkVHBTMW92NTRPd1dsWkdVeXBqaTc2QWdrNWtPZUlvQm93VnNkc3Rxbl9Gbl91ZFZYM0hXaWZvbmxPVzRaMmxfbmMyVTE1TUI3YlpXUkcwZVJWYWIxSGhRODZBOWQ1T3hWUjQ2ZHIybVQ3Y2RKcmo5NWRFU29jaUh0YXBZalN1LTEtMGxrb2Jrdg?oc=5",
+      "published": "2026-12-23T11:44:01+00:00",
+      "urgent": false,
+      "title_hu": "Egy kamionsofőrt 11 évre ítéltek, amiért kokaint csempészett a windsori határon keresztül – CTV News"
+    },
+    {
       "id": "55c80e01a55a974dd0d9bc3e",
       "title": "Month-long town road closure to be split into phases in warning to motorists - Fakenham Times",
       "summary": "Month-long town road closure to be split into phases in warning to motorists Fakenham Times",
@@ -460,18 +484,6 @@
       "title_hu": "MAN eTGL elektromos teherautó: megkezdődtek az első kiszállítások Németországban – KarloBag.eu"
     },
     {
-      "id": "d1528c66b6b83cdadb16d888",
-      "title": "Truck driver sentenced to 11 years for trafficking cocaine across Windsor border - CTV News",
-      "summary": "Truck driver sentenced to 11 years for trafficking cocaine across Windsor border CTV News",
-      "country": "Németország",
-      "category": "Határ",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSzhTcVVFZGNEeDNWb2E2ZUtSR3ZNN0V6bEVjTzZMRy1vWTJnTWpodTdXQ1ZkVHBTMW92NTRPd1dsWkdVeXBqaTc2QWdrNWtPZUlvQm93VnNkc3Rxbl9Gbl91ZFZYM0hXaWZvbmxPVzRaMmxfbmMyVTE1TUI3YlpXUkcwZVJWYWIxSGhRODZBOWQ1T3hWUjQ2ZHIybVQ3Y2RKcmo5NWRFU29jaUh0YXBZalN1LTEtMGxrb2Jrdg?oc=5",
-      "published": "2026-12-22T22:36:26+00:00",
-      "urgent": false,
-      "title_hu": "Egy kamionsofőrt 11 évre ítéltek, amiért kokaint csempészett a windsori határon keresztül – CTV News"
-    },
-    {
       "id": "861e8c948f27ab2f0f59f4e4",
       "title": "Is the M62 closed? Shut both ways between Rainhill and Burtonwood after a pedestrian was hit by a lorry - Nacionale",
       "summary": "Is the M62 closed? Shut both ways between Rainhill and Burtonwood after a pedestrian was hit by a lorry Nacionale",
@@ -524,9 +536,9 @@
       "id": "609143d46ab03cca678356ae",
       "title": "2026 review of European road freight transport - Upply Market Insights",
       "summary": "2026 review of European road freight transport Upply Market Insights",
-      "country": "Németország",
+      "country": "Spanyolország",
       "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fTi1sQTZCTk9oMW9TRDZWT3FacDRKY0NFal9udk9FSEpIaEZtbjI3SjNTOEhqdEZmRzNCSzNCdjRqZG11Z0VxSEp4M1MxWTB5QUdCOElEbzh6ZUx6WUVxT1JVdmFiTjEzTklaTUNzelk5QWlQR2dMR1RkZm4?oc=5",
       "published": "2026-12-22T10:16:45+00:00",
       "urgent": false,
@@ -576,7 +588,7 @@
       "summary": "EES, Schengen 90/180 and UK ETA: 2027 guide for Irish hauliers HGV Ireland",
       "country": "EU",
       "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMDh2Yk5OSmh3aTdPdnc4T3BoM19ZSElDNVJkYV81UHlRTllqeFFnNlNMYTVoVWpCZE1jVmtvM09DbnhKSTlZbUpsWlFTRF9oZVJFckhWcGJCSlBWR2IzSUYxNmNzSnZpY0t1anFJeTRqOEgtZUNlblhUbGktM2x4SldPNEFFeVFVd1YzR29MMXJ6QQ?oc=5",
       "published": "2026-12-22T07:58:46+00:00",
       "urgent": false,
@@ -588,7 +600,7 @@
       "summary": "CLdN doubles Santander–Liverpool freight departures with direct trailer sailing HGV Ireland",
       "country": "Írország",
       "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdWJxYTFaM2NLV1gzcE5zaG9IeW5QRElkVW1ySFMtMGFOdHhpekh0SzRQY0ZIZU1KZEhGRHBrQmhFTzhUbDgwR3E4ZGVBT3EzcHlQeThRbndWSUx6dnVBcTNpemlxeTVNVkZnczBtZUladnVMTWt4WV9sYjkyRE0wOWZxRmV5MXB5R2JYNGRwMVZDdC1DU2cxb09xd1ExdE5hWmFTNG91UTBlM2c?oc=5",
       "published": "2026-12-22T07:58:46+00:00",
       "urgent": false,
@@ -748,7 +760,7 @@
       "summary": "France and Spain lead used-truck enquiries with 40.5% Trans.INFO",
       "country": "EU",
       "category": "Egyéb",
-      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JWkhQSHNQTnlTemhyS21laWgwUDZtay1fRlZMUG81ZGlsYXpuczEtX2FtelUwVmtKVE8xMWJkVUNnc2NYOHBOMnkzaldMZzdYMmJtNnBqeVJROGVKeVZZX01PS0NVclBtdkw4cERHLW14V1dKa0E?oc=5",
       "published": "2026-12-21T04:54:07+00:00",
       "urgent": false,
@@ -1043,7 +1055,7 @@
       "summary": "Geodis and Sennder expand Castrol’s Belgium-Germany electric truck corridor electrive.com",
       "country": "EU",
       "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOODRJeVNQQW1idmtQRnpZUWlzUnpuWXk5VGc1dXVGbVI5UXF0VU9iLXF1czBZZnRrU09VWk9qRnU4dGdnUVpvVWNTdDJGMi05T094a1ZzV1pBNGlQMTV5OU9yR1JNYVo2TGlSdTZMVVVHa3gxVDdBTjVMNzVSQm9FMHdjd3pGS0RXRzQzcFdBQTdOeW5MTTFPb1I2aWwzSEN4ODRCR0hXa2tRUVZsS2tfbHh3?oc=5",
       "published": "2026-12-18T14:30:00+00:00",
       "urgent": false,
@@ -1262,9 +1274,9 @@
       "id": "b44593c5d9b4d0a1ecb7475d",
       "title": "GEODIS and sennder Launch Electric Truck Corridor for Castrol - The EV Report",
       "summary": "GEODIS and sennder Launch Electric Truck Corridor for Castrol The EV Report",
-      "country": "Németország",
+      "country": "Belgium",
       "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORzN5YWJVX3N1azFQbjVBM1dBakRLWEc4SC1SR3ZlLUFFR2VadmRFdEcwamFkOXg3dkd1aFNGdU51T2ZUUjVBRTI3R0tKQ3VHRkRzbkJUbG5TdDMzU1Y5VXBRTkVCNzdycW1NQW9WUkE0VTdBOXhBQU5WZ2ktOEtvSjVhWGtWQlBIMjJqaGhOcw?oc=5",
       "published": "2026-12-17T11:46:14+00:00",
       "urgent": false,
@@ -1434,9 +1446,9 @@
       "id": "85400643ede567bfd6ac38f5",
       "title": "GEODIS and sennder launch an electric truck corridor in Europe - India Shipping News",
       "summary": "GEODIS and sennder launch an electric truck corridor in Europe India Shipping News",
-      "country": "Németország",
+      "country": "Belgium",
       "category": "Egyéb",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Belgium fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWHIzc3lHUnNfUDNsZTRsenRwTHUtYlNILW1JWUtTX1dhMEwzOFgtTDEwTVVLRWM0NVpTWGd3YzhXc2hCeVdkRU10S2lHMDJCTDdBTGd6TGRYeGNLNXlhZnE3V3pJWnpMdjZ4MjNFeVZ1SzhyU3RMR0puMm1PZ1FsYjBDejEtc0F4T285aVQ4bkJuQ1RkY05IdEJJZGdMQ0JpRHpqTERRMTRkejNwdmNPaG95Tmt1U3M?oc=5",
       "published": "2026-12-17T03:32:00+00:00",
       "urgent": false,
@@ -1453,6 +1465,19 @@
       "published": "2026-12-17T01:12:33+00:00",
       "urgent": false,
       "title_hu": "Rosenbauer RT: az elektromos tűzoltóautó teszteredményeinek ismertetése – KarloBag.eu"
+    },
+    {
+      "id": "11e87a1c4d960ac8f7ffb7a6",
+      "title": "Road Infrastructure Agency Pays EUR 55 Mln in Aid to Support Competitiveness of Heavy Goods Transport Operators - БТА",
+      "summary": "Road Infrastructure Agency Pays EUR 55 Mln in Aid to Support Competitiveness of Heavy Goods Transport Operators БТА",
+      "country": "Bulgária",
+      "category": "Egyéb",
+      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd3gzSWlCaVlCd0ljRW9ZSE15UGtuWnBxcEg1WlUwWVVhQUxMR21YV1gxUC0ybTVheUZ3VFJraVdhNmdfODg5ZmpWMExPMk9DN1MyNEhpR0Q4M2xKS1R0aDdjVVhkWmpfODRnZmJpekNDZ1R4UzNnbzZyUnNwcXhreFpnbWtaQ0djc0lhQUVtMEVzUlZRVDlwdURzQWltWExEYmo2clNfYnA0Q2hsMm9XbmpMLXI0Zw?oc=5",
+      "published": "2026-12-16T22:19:17+00:00",
+      "urgent": false,
+      "title_hu": "A Közúti Infrastruktúra Ügynökség 55 millió euró támogatást fizet a nehéz tehergépjármű-szállítók versenyképességének támogatására – БТА",
+      "summary_hu": "A Közúti Infrastruktúra Ügynökség 55 millió euró támogatást fizet ki a nehéztehergépjármű-szállítók versenyképességének támogatására БТА"
     },
     {
       "id": "e9f5988ce9d13e002a743970",
@@ -1811,19 +1836,6 @@
       "summary_hu": "A Közúti Infrastruktúra Ügynökség 55 millió euró támogatást fizet ki a nehéztehergépjármű-szállítók versenyképességének támogatására БТА"
     },
     {
-      "id": "11e87a1c4d960ac8f7ffb7a6",
-      "title": "Road Infrastructure Agency Pays EUR 55 Mln in Aid to Support Competitiveness of Heavy Goods Transport Operators - БТА",
-      "summary": "Road Infrastructure Agency Pays EUR 55 Mln in Aid to Support Competitiveness of Heavy Goods Transport Operators БТА",
-      "country": "Bulgária",
-      "category": "Egyéb",
-      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQd3gzSWlCaVlCd0ljRW9ZSE15UGtuWnBxcEg1WlUwWVVhQUxMR21YV1gxUC0ybTVheUZ3VFJraVdhNmdfODg5ZmpWMExPMk9DN1MyNEhpR0Q4M2xKS1R0aDdjVVhkWmpfODRnZmJpekNDZ1R4UzNnbzZyUnNwcXhreFpnbWtaQ0djc0lhQUVtMEVzUlZRVDlwdURzQWltWExEYmo2clNfYnA0Q2hsMm9XbmpMLXI0Zw?oc=5",
-      "published": "2026-12-15T10:00:00+00:00",
-      "urgent": false,
-      "title_hu": "A Közúti Infrastruktúra Ügynökség 55 millió euró támogatást fizet a nehéz tehergépjármű-szállítók versenyképességének támogatására – БТА",
-      "summary_hu": "A Közúti Infrastruktúra Ügynökség 55 millió euró támogatást fizet ki a nehéztehergépjármű-szállítók versenyképességének támogatására БТА"
-    },
-    {
       "id": "41e317e3a4e1d346fbb92e61",
       "title": "Enhanced Diesel Rebate ends on 31 December—what happens next? - HGV Ireland",
       "summary": "Enhanced Diesel Rebate ends on 31 December—what happens next? HGV Ireland",
@@ -1952,9 +1964,9 @@
       "id": "8a295cb4cf935f10e772b73b",
       "title": "European road freight rates hit record highs as diesel costs rise 27% - FloralDaily",
       "summary": "European road freight rates hit record highs as diesel costs rise 27% FloralDaily",
-      "country": "Lengyelország",
+      "country": "Spanyolország",
       "category": "Üzemanyag",
-      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdE1sSkprbWQyNExRTnRtb1VQZDFuQVoweTIxLWh0SnM3clBKdVcydm1MMzNiSTE0WHVqWkJWTksxcXlielZYdHJoZlo0bkdleXJBWE1hZmF2RUxGTE1EVWtxakhaWXRqVHA5bDQyZkxCdnpXMUhQMVdkcEIwNEJLd1NhaVR2QVgtVnFSaDRaZ1ZLM3lIZVhnTjM5Qi1hTWpFczJYanFHNG9VRWlDa2NBOTBLZw?oc=5",
       "published": "2026-12-14T13:40:40+00:00",
       "urgent": false,
@@ -3693,27 +3705,20 @@
       "published": "2026-12-04T08:00:00+00:00",
       "urgent": false,
       "title_hu": "A franciaországi autósok bírósági eljárást indítanak az autópályadíjak 2,5%-os emelése ellen – connexionfrance"
-    },
-    {
-      "id": "c96390cceb7f86f2a0263313",
-      "title": "The Netherlands remains outside METSAF; transport sector must tackle diesel prices with excise duty cuts and tax relief - TTM.nl",
-      "summary": "The Netherlands remains outside METSAF; transport sector must tackle diesel prices with excise duty cuts and tax relief TTM.nl",
-      "country": "Hollandia",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Hollandia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOVVVQS0tTekpxUzhDU082V0M3TXlzZnIwNXktUndXQ205d3JuMExTVUx4UFZFYzZFdlJJV3J6MUhZalc0T3VZZWd6czhuaURzVmpPamJ1UWdPTXkzUi1Fd2xBMlpfWXR1eXRZZFFoMTI2a1F4UEVnWFllcXp4bV9nSFdkcmxMa3lreUtFcHVMRHc5dGJoNTZxWVVRWUVWUTNKektULUs2cmFkQ1Q3aUZNSEFhVTRuQzBWYmpHT2doMVI1eTRTWFFxcWZjWU1YaU1WWkxZeWlsd2x4b0hBOFpMUWpjQmt3emUzRG5xZjdSNXVPcVRyRVJR?oc=5",
-      "published": "2026-12-04T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Hollandia továbbra sem tagja a METSAF-nak; a közlekedési ágazatnak a jövedéki adó csökkentésével és adókedvezményekkel kell kezelnie a gázolajárak kérdését – TTM.nl",
-      "summary_hu": "Hollandia továbbra sem tagja a METSAF-nak; a közlekedési ágazatnak a jövedéki adó csökkentésével és adókedvezményekkel kell kezelnie a gázolajárak kérdését TTM.nl"
     }
   ],
-  "updated_at": "2026-12-27T15:27:19.047440+00:00",
-  "sources_ok": 32,
+  "updated_at": "2026-12-27T20:46:15.840379+00:00",
+  "sources_ok": 26,
   "sources_total": 34,
   "sources_failed": [
-    "Google News RSS – Luxemburg fuvarozás",
-    "Google News RSS – Spanyolország fuvarozás"
+    "Google News RSS – Ciprus fuvarozás",
+    "Google News RSS – Horvátország fuvarozás",
+    "Google News RSS – Magyarország fuvarozás",
+    "Google News RSS – Németország fuvarozás",
+    "Google News RSS – Portugália fuvarozás",
+    "Google News RSS – Svédország fuvarozás",
+    "Google News RSS – Szlovénia fuvarozás",
+    "Google News RSS – Montenegró fuvarozás"
   ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
