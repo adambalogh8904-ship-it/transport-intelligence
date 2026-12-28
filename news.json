@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "cbc8081ec2e64d155613c194",
+      "title": "Quarterhill completes $70-million acquisition of Conduent tolling business - Truck News",
+      "summary": "Quarterhill completes $70-million acquisition of Conduent tolling business Truck News",
+      "country": "Egyesült Királyság",
+      "category": "Egyéb",
+      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS215RG5Vcm9Ud3dOZlNldjNUTGJlc2F6RHhkTnRaSWlmT2Uzci1Ba1NPcE1Kd0FmaVdmWXBKY2ZvQWVCVlF2UENwVUdmRWIxZC1qWjNDZmd3RHlVSlQtYkV5bmZRcGpLZnRPZVM4NDc0YjQxQTdIc2JwLTYta3MtSExOaEFEZVN0ZTItaTdiUFMyNWNMZGgzVmFwWnotenBxblRVaVJLZUM4eDBucXVsNmxrZUZRVGtKNHdJX2Q1V0l0bHdq?oc=5",
+      "published": "2026-12-28T19:48:49+00:00",
+      "urgent": false,
+      "title_hu": "A Quarterhill befejezte a Conduent útdíjbeszedési üzletágának 70 millió dolláros felvásárlását – Truck News"
+    },
+    {
       "id": "8eae49224c901b723284054c",
       "title": "NHIBF seeks higher WPI linking factor for highway toll revisions, flags project impact - The Economic Times",
       "summary": "NHIBF seeks higher WPI linking factor for highway toll revisions, flags project impact The Economic Times",
@@ -9,7 +21,9 @@
       "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNc3lCT3d5Tm12Qm16NlU0SmJoZ1VxWktuVzEwSURWMXh6WHlFd2JBSjlUZDZDa3Z1WFRvRDR6WmRZYXVpMmlQTDZGVHcwZGJyalYxdGRjTUdBLS1WZzJUS2tLLU5mT0JQdkZqSWU1QkRsRVM3c1dIWVV5NEwwRDk5NGl1cEE1RjNIZGxSeDBST05QLS01TTdNdk96MDMwQTZmS2hxWHk5QTh4aDlwbElVMEVrMFd4LW9sU1Y0ZFZ4RG5XVlJTYmJpUXo1TW5VQ2lxZzY4LWFUcWF2Z2tueEp2bUx3THJtTk9wN0FuN2NveExHRk5hZjY3NnJsYVl0ZXVXVklSVDJtM2Q4N1FER0p0ag?oc=5",
       "published": "2026-12-28T09:04:09+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Az NHIBF magasabb termelői árindexhez (WPI) kapcsolódó tényezőt szeretne az autópályadíjak felülvizsgálatához, és felhívja a figyelmet a projekt hatására – The Economic Times",
+      "summary_hu": "Az NHIBF magasabb nagykereskedelmi árindexhez (WPI) kapcsolódó tényezőt szeretne az autópályadíjak felülvizsgálatához, és felhívja a figyelmet a projekt hatására The Economic Times"
     },
     {
       "id": "b04f9202d487442655fcac27",
@@ -20,7 +34,8 @@
       "source": "Google News RSS – Litvánia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNk1BeXE1TmNXWm5WZmhPVWxGUFpLTWhBVEI0cWlDYll6UlRtQnlsZ3RFZlQ4ZnJ0eW9KUzJ0dm1FYm9OYTU0MkRyb1ZRU01JaWZkM2x3WE1oWkdGWVAzc0JSQ0d3c280ZkEzamszNzdwaF81Wm9aZElLa05OSG1VRmExcks2M29jTEJjcmZlTkVGUkZobW9UNkFWT0plaXdWSVhuQVMxcGxNbTJD0gGyAUFVX3lxTE1RSVY2T3Zub05FZlk0UFc2OHhqMlZlSHFUUnJFZF8tb1JRV3ZMaW1mbnZVU1hicXJkcEhrTzB2eDkyWl94cjZzRzE5Wk02bHFYeFJCNDFXeExxclRiaTQyQk13SENKeUczaW84UkFPYy1jVWJoVmlKX1F3LWJCQ2NJS1hsZmliMFh1OEVndk1TLU1HSzQ2dkRFd3VuOEYzMUJqd3F4eHlrNUFMbWI4SXU2TkE?oc=5",
       "published": "2026-12-28T06:48:44+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Tehergépjárművekre vonatkozó korlátozások az autópályákon és sűrű köd ma, december 28-án – BurgasMedia"
     },
     {
       "id": "77aa5ff09746ec697a9cf6fb",
@@ -31,7 +46,21 @@
       "source": "Google News RSS – Portugália fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMUIxb3VfZjRndmhWNVBCNmp6Y2VLNzBoakg3MlNySFlqM3dqSFc5VEVIX2Zjd2VKNTdSU21TUGdDVXRGZERYcXZfRkl0NUhrRGxIWkk3cjcxbEdteUxIZEFnS1c4cTBKNnVIYXBYd0pZRUhpUW9Ua0ZNLVRrS2ptbE9CZC01YUt4RjdjR2dWVmt3Y2V4VWFlNGFNb0lxZXdSN01XTmJXdzA3NUg4XzNwdFR3VUdmTWNsdEYwWmd3MFZOTHctTGVtYk9n?oc=5",
       "published": "2026-12-28T06:47:20+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Kazahsztán közúti közlekedési megállapodást írt alá, és turisztikai vonatokat, valamint új járatokat vizsgál – Travel And Tour World",
+      "summary_hu": "Kazahsztán közúti közlekedési megállapodást írt alá, és turisztikai vonatokat, valamint új járatokat vizsgál ki – Travel And Tour World"
+    },
+    {
+      "id": "1666c207b9a08d6365863910",
+      "title": "Brenner 2027: Lueg Bridge ban days and Kufstein truck metering - Trans.INFO",
+      "summary": "Brenner 2027: Lueg Bridge ban days and Kufstein truck metering Trans.INFO",
+      "country": "Németország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS3hnU0hFbEl4ODVYR3h4TVllUkxRM0p0aTNjNGJYNjJHYldiWDJ2XzdFNnliWFo4OThYY1NQSzl2VkNZYlk3TmExbVZlN2hYUTdLS0JVOEZVUTZPTnpJREY2ckdYRG9jYnEwTS12Q3ZrUjZMVHdScXNFRE9ZWGhOdVBCZUFxN1NDWjY2eXpRYw?oc=5",
+      "published": "2026-12-28T05:07:17+00:00",
+      "urgent": false,
+      "title_hu": "Brenner 2027: A Lueg-hídra vonatkozó tilalmi napok és a kufsteini tehergépkocsi-szabályozás – Trans.INFO"
     },
     {
       "id": "7feba61f9756157aaa0f33c5",
@@ -42,7 +71,8 @@
       "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMzJSOTVKNnlTQmowc3RtQ2ZVM2IyUWlRZi1TelBRTjAtdlBWSFNmOG93cE51MU05M3N5cUV0OEl2U0RVRVFvNmRoWDdUNi1tTXl3TjdDWGMtVWlUckpaZDJYNWtvZGE1YXlRN01zdHV5YS1Na2RIdjRidnc4dXVJZmJlRFZyUkxHNkNF?oc=5",
       "published": "2026-12-28T05:07:16+00:00",
-      "urgent": false
+      "urgent": false,
+      "title_hu": "Brenner 2027: A Lueg-hídra vonatkozó tilalmi napok és a kufsteini tehergépkocsi-szabályozás – Trans.INFO"
     },
     {
       "id": "29e3d6b61ffcde77818ea018",
@@ -224,7 +254,7 @@
       "summary": "Poland raises e-TOLL road charges for hauliers from 1 January 2027 CEO Magazyn",
       "country": "Lengyelország",
       "category": "Útdíj",
-      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Svédország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9VN3A4YWNSV01qbG0yWllJV084N2lIY0EwWXc0VGxSWmlYb3laY0VzSDhyOFNLUnBrbTN4QjVQWVdOTnQxZXJ1VlpIYXdLUHBQRm10UHBsLVNJdEk?oc=5",
       "published": "2026-12-25T23:35:58+00:00",
       "urgent": false,
@@ -657,7 +687,7 @@
       "summary": "CLdN doubles Santander–Liverpool freight departures with direct trailer sailing HGV Ireland",
       "country": "Írország",
       "category": "Egyéb",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdWJxYTFaM2NLV1gzcE5zaG9IeW5QRElkVW1ySFMtMGFOdHhpekh0SzRQY0ZIZU1KZEhGRHBrQmhFTzhUbDgwR3E4ZGVBT3EzcHlQeThRbndWSUx6dnVBcTNpemlxeTVNVkZnczBtZUladnVMTWt4WV9sYjkyRE0wOWZxRmV5MXB5R2JYNGRwMVZDdC1DU2cxb09xd1ExdE5hWmFTNG91UTBlM2c?oc=5",
       "published": "2026-12-22T07:58:46+00:00",
       "urgent": false,
@@ -1195,9 +1225,9 @@
       "id": "f1f6d16d2553d14d64e619c6",
       "title": "Truck traffic from Kyrgyzstan into China has been temporarily suspended at the Irkeshtam road checkpoint. - open.kg",
       "summary": "Truck traffic from Kyrgyzstan into China has been temporarily suspended at the Irkeshtam road checkpoint. open.kg",
-      "country": "Franciaország",
+      "country": "Fehéroroszország",
       "category": "Egyéb",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRlB6R19jUDFIMEpDYUJKMVduZFR3QWVVNVdmaS1HVTZybU0wdGZfZElQWnotNXVsWEFjaEFvZkhxbXNyZG90bGlXS3lsTExUTWlGOUpaNENRV3dBLVdZT000NWdSN1RGVE5ib05CZ1cyVG5Lcl9NVWl6YkpqdlJzbU1PandDbFkzUGgzbFFjM0t4bUY5R3ZoNEJjazZydUxRMGZ4V05UXzBWSW9kcW50bkRQRXh4Sng4cDU3VnpjdnZYTWxFV2xadmlfSDAzWndOUWM2RGdwaktKeDJmYi1jQWJwUHFpeUp1d19sTk5zSDY?oc=5",
       "published": "2026-12-18T05:27:04+00:00",
       "urgent": false,
@@ -1574,18 +1604,6 @@
       "summary_hu": "A dízel- és a szállítási árak az egekbe szöknek, ami térdre kényszeríti a szardíniai kamionsofőröket: „Minden kamion esetében évi 9000 euróval nőnek a költségek.” L'Unione Sarda"
     },
     {
-      "id": "920154b4bc4b53e267148639",
-      "title": "Safer Truck turns an articulated lorry into a mobile training centre - HGV Ireland",
-      "summary": "Safer Truck turns an articulated lorry into a mobile training centre HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1dCM3RNdEI3MFI3Y2ZadVUtc0VpVmNmQXd3V3BzRWNNOTJDSVhVSDVjNjZsSVlSM1F3LUg2Uk03cVkwYlFXal9TWm5kMVgxZFJydG44ME9qZGV0a3p3cUt1VG5mQlpPQ1A2N0xMTVFWNFFiUzk1RU9ld2ktdElOSDc5RGkycFB0LW5Vb2M0OGlMbU5JMXZiSzRleGQ?oc=5",
-      "published": "2026-12-16T11:42:27+00:00",
-      "urgent": false,
-      "title_hu": "A Safer Truck egy csuklós teherautót mobil képzési központtá alakít – HGV Ireland"
-    },
-    {
       "id": "cc18d192b956eb04e55d4ee9",
       "title": "A.W.Shortt chooses Volvo - HGV Ireland",
       "summary": "A.W.Shortt chooses Volvo HGV Ireland",
@@ -1596,6 +1614,18 @@
       "published": "2026-12-16T11:42:27+00:00",
       "urgent": false,
       "title_hu": "Az A.W. Shortt a Volvót választja – HGV Ireland"
+    },
+    {
+      "id": "920154b4bc4b53e267148639",
+      "title": "Safer Truck turns an articulated lorry into a mobile training centre - HGV Ireland",
+      "summary": "Safer Truck turns an articulated lorry into a mobile training centre HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN1dCM3RNdEI3MFI3Y2ZadVUtc0VpVmNmQXd3V3BzRWNNOTJDSVhVSDVjNjZsSVlSM1F3LUg2Uk03cVkwYlFXal9TWm5kMVgxZFJydG44ME9qZGV0a3p3cUt1VG5mQlpPQ1A2N0xMTVFWNFFiUzk1RU9ld2ktdElOSDc5RGkycFB0LW5Vb2M0OGlMbU5JMXZiSzRleGQ?oc=5",
+      "published": "2026-12-16T11:42:27+00:00",
+      "urgent": false,
+      "title_hu": "A Safer Truck egy csuklós teherautót mobil képzési központtá alakít – HGV Ireland"
     },
     {
       "id": "d7bfe508dc5303279b105f96",
@@ -1672,19 +1702,6 @@
       "title_hu": "Lengyelország korlátozza az ukrán közúti árufuvarozási engedélyeket – The New Voice of Ukraine"
     },
     {
-      "id": "0c5b2478ec0992439b009cbc",
-      "title": "Mexico Adjusts Labor Rules for Freight Transport as 40-Hour Workweek Approaches - International Business Times",
-      "summary": "Mexico Adjusts Labor Rules for Freight Transport as 40-Hour Workweek Approaches International Business Times",
-      "country": "Egyesült Királyság",
-      "category": "Egyéb",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83eGJFOUpDbF9wdzJQSHgzNVlXUktieFNlSEM0VGFqV1RLREhDWUFzVWtGQU9QdmhEYmhnOVoxWFVnbllmREJRdTdDYlYzYVduaUh1TDJIMUg5cWxWY1h6ckp6S1Bfeno0RkNTeUswbEViQQ?oc=5",
-      "published": "2026-12-16T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Mexikó módosítja a teherfuvarozásra vonatkozó munkajogi szabályokat, ahogy közeledik a 40 órás munkahét bevezetése – International Business Times",
-      "summary_hu": "Mexikó módosítja az árufuvarozásra vonatkozó munkajogi szabályokat, mivel a 40 órás munkahét közeledik International Business Times"
-    },
-    {
       "id": "fb6fbd5818244112b94f52d8",
       "title": "Historic EU deal to boost transport efficiency, strengthen internal market - IRU | World Road Transport Organisation",
       "summary": "Historic EU deal to boost transport efficiency, strengthen internal market IRU | World Road Transport Organisation",
@@ -1696,6 +1713,19 @@
       "urgent": false,
       "title_hu": "Történelmi uniós megállapodás a közlekedés hatékonyságának növelése és a belső piac megerősítése érdekében – IRU | Nemzetközi Közúti Szállítmányozási Szervezet",
       "summary_hu": "Történelmi uniós megállapodás a közlekedés hatékonyságának növelése és a belső piac megerősítése érdekében IRU | Nemzetközi Közúti Szállítmányozási Szervezet"
+    },
+    {
+      "id": "0c5b2478ec0992439b009cbc",
+      "title": "Mexico Adjusts Labor Rules for Freight Transport as 40-Hour Workweek Approaches - International Business Times",
+      "summary": "Mexico Adjusts Labor Rules for Freight Transport as 40-Hour Workweek Approaches International Business Times",
+      "country": "Egyesült Királyság",
+      "category": "Egyéb",
+      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83eGJFOUpDbF9wdzJQSHgzNVlXUktieFNlSEM0VGFqV1RLREhDWUFzVWtGQU9QdmhEYmhnOVoxWFVnbllmREJRdTdDYlYzYVduaUh1TDJIMUg5cWxWY1h6ckp6S1Bfeno0RkNTeUswbEViQQ?oc=5",
+      "published": "2026-12-16T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Mexikó módosítja a teherfuvarozásra vonatkozó munkajogi szabályokat, ahogy közeledik a 40 órás munkahét bevezetése – International Business Times",
+      "summary_hu": "Mexikó módosítja az árufuvarozásra vonatkozó munkajogi szabályokat, mivel a 40 órás munkahét közeledik International Business Times"
     },
     {
       "id": "41066463df00e132f1858305",
@@ -1892,6 +1922,18 @@
       "title_hu": "A megnövelt dízelvisszatérítés december 31-én véget ér – mi történik ezután? – HGV Írország"
     },
     {
+      "id": "e51a2125816c49c720403714",
+      "title": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - БНР Новини",
+      "summary": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings БНР Новини",
+      "country": "Szerbia",
+      "category": "Határ",
+      "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUZUekZ3dXJjTjZUVEJGbFpVYkdhcS1aM19EcjhCbGdlUmNrbm1adjNJYkRqNnZjeWZxc3lrcXp3UXY0TFlLVW41SVNpS29CdkpYMFlXc21iR2tqWjBxS0JCbUhOZk43eEFRbnhuY041QlpZM3lOY2N6STg0UXdtRFZwZ1VmdnV0WnBPNDE4WVBGblFURk9JWkliSm4zVlY2TlR3?oc=5",
+      "published": "2026-12-15T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Nagy tehergépjármű-forgalom a kapitan andreevói és a leszovói határátkelőhelyeken – БНР Новини"
+    },
+    {
       "id": "8eaf38ec50a5d6e640f9f3de",
       "title": "Woman dies after being hit by 18-wheeler on Hardy Toll Road, Harris County Pct. 4 constable says - KHOU",
       "summary": "Woman dies after being hit by 18-wheeler on Hardy Toll Road, Harris County Pct. 4 constable says KHOU",
@@ -1967,18 +2009,6 @@
       "urgent": false,
       "title_hu": "Az Amazon több mint 50 Mercedes-Benz eActros 600 elektromos teherautót kap Németországban – Daimler Truck",
       "summary_hu": "Az Amazon több mint 50 Mercedes-Benz eActros 600 elektromos teherautót kap Németországban Daimler Truck"
-    },
-    {
-      "id": "e51a2125816c49c720403714",
-      "title": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings - БНР Новини",
-      "summary": "Heavy truck traffic at Kapitan Andreevo and Lesovo border crossings БНР Новини",
-      "country": "Szerbia",
-      "category": "Határ",
-      "source": "Google News RSS – Szerbia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMUZUekZ3dXJjTjZUVEJGbFpVYkdhcS1aM19EcjhCbGdlUmNrbm1adjNJYkRqNnZjeWZxc3lrcXp3UXY0TFlLVW41SVNpS29CdkpYMFlXc21iR2tqWjBxS0JCbUhOZk43eEFRbnhuY041QlpZM3lOY2N6STg0UXdtRFZwZ1VmdnV0WnBPNDE4WVBGblFURk9JWkliSm4zVlY2TlR3?oc=5",
-      "published": "2026-12-15T07:27:06+00:00",
-      "urgent": false,
-      "title_hu": "Nagy tehergépjármű-forgalom a kapitan andreevói és a leszovói határátkelőhelyeken – БНР Новини"
     },
     {
       "id": "002731497c589400694df2b1",
@@ -3675,34 +3705,9 @@
       "published": "2026-12-04T15:51:00+00:00",
       "urgent": false,
       "title_hu": "A chatterisi vállalkozások attól tartanak, hogy veszteségeket szenvednek az út 10 hetes lezárása miatt – Cambs Times"
-    },
-    {
-      "id": "6ea9c175bac7a3a0b059cf02",
-      "title": "A road closure was in place following the incident - Facebook",
-      "summary": "A road closure was in place following the incident Facebook",
-      "country": "Egyesült Királyság",
-      "category": "Útlezárás",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQM0JNTGFjd05UdWQwOXl5QlFkNl9nZTcyMFEzUHl1amV2Ym91MzBab2E1YVVUcG5SdEpoWGVCRFQ1WVdLOGxiSFNnQ3UwMDZPaEtPZVY3dGdPS0FYQWxGYzdwc01xLVNwbzc2N1ZXa1dGYUNkMFQ2SmxubWJPNm1Wd1M4THo2bmlWMU9XUHNpQ19IR3JUZTA1WUFyMG5EWWoyWlBXUUJmc3R1S2lyNlpSa1BqLVYzNTA?oc=5",
-      "published": "2026-12-04T10:40:35+00:00",
-      "urgent": false,
-      "title_hu": "Az incidens után lezárták az utat – Facebook"
-    },
-    {
-      "id": "0af36042234d4a07a53c218e",
-      "title": "MAN Lion's Coach E Makes its Premiere in France - Automotive / Trucking / RV - MAN Group - NewswireToday",
-      "summary": "MAN Lion's Coach E Makes its Premiere in France - Automotive / Trucking / RV - MAN Group NewswireToday",
-      "country": "Franciaország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcWt0aUF4WTRuM09LbVY5cnlBWE15dklha2NGMGhTNFhLU3puVUN5VnZQeDFXa3htNlBUamdMNnNqNk1oeTVxb2prZlRDb0RRNmg4SW1MV2Y3aEp0VFRkRGVyakp5ZkRHYlJRQTlzN2czUlpldm9RNHBoYlJYN25RRFFSR3VCWFZsRXlCb3ktc1ZGQXc?oc=5",
-      "published": "2026-12-04T10:32:17+00:00",
-      "urgent": false,
-      "title_hu": "A MAN Lion’s Coach E bemutatkozása Franciaországban – Gépjárműipar/Teherfuvarozás/Lakóautók – MAN-csoport – NewswireToday",
-      "summary_hu": "A MAN Lion's Coach E bemutatkozik Franciaországban – Autóipar / Tehergépkocsi-ipar / Lakókocsi-ipar – MAN Csoport Hírügynökség Ma"
     }
   ],
-  "updated_at": "2026-12-28T09:57:28.863073+00:00",
+  "updated_at": "2026-12-28T20:54:33.937434+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
