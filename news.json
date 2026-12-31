@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "f0a3b3bf94b88998539e2ee8",
+      "title": "Mercedes-Benz completes 750,000km hydrogen truck trials - Motor Transport",
+      "summary": "Mercedes-Benz completes 750,000km hydrogen truck trials Motor Transport",
+      "country": "Németország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaEwxa0JLZktTaEEyUGhFM1A4VFBXU29oM2ZhMTBvWkZRb1gzYThTaVB3UERRRjZseW5VeFNncklWT2VhQTR3di0xTmxhbml0dWxzTnNjWEd5eXQ3WFU5anowV3BKT05JQ01fam50UjE5SldfNDdtUks3UFhGUFI2TW11aTNrN3kzZTdnZ1ZwSVhocGMxdGZuU0tWc2w2SHdDVG5kYU1iXzJUYUJlS2tsaQ?oc=5",
+      "published": "2026-12-31T00:15:58+00:00",
+      "urgent": false,
+      "title_hu": "A Mercedes-Benz befejezte a 750 000 km-es hidrogénes teherautó-tesztelést – Motor Transport"
+    },
+    {
       "id": "3fa597006a7ce36521ef3f74",
       "title": "What Irish hauliers need to know as the New Year begins - HGV Ireland",
       "summary": "What Irish hauliers need to know as the New Year begins HGV Ireland",
@@ -30,9 +42,21 @@
       "summary": "Spain: truck restrictions on the N-230 and C-28 on New Year’s Eve trafficban.com",
       "country": "Spanyolország",
       "category": "Egyéb",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1PbVVhV3BMVFRrR3BuX29JWXZYTXh3RUtQa0VQMGk1N3F0bDlWeWF4ajNvRFNydmR4QzBlTE5RMEFWNUhzVVlXMjVyd2tDOWpWOGc?oc=5",
-      "published": "2026-12-30T11:09:45+00:00",
+      "published": "2026-12-30T11:09:07+00:00",
+      "urgent": false,
+      "title_hu": "Spanyolország: Tehergépjármű-forgalmi korlátozások az N-230-as és a C-28-as úton szilveszterkor – trafficban.com"
+    },
+    {
+      "id": "f0d25882be89d56ad20c39ea",
+      "title": "Spain: truck restrictions on the N-230 and C-28 on New Year’s Eve - trafficban.com",
+      "summary": "Spain: truck restrictions on the N-230 and C-28 on New Year’s Eve trafficban.com",
+      "country": "Spanyolország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAyY1B4Q3hBRVFlTjRtenFpWFN3dEl4cjZBd0hPSHJqZVU3TFhCYjdtX3lZNnpfWDBqUjVNVEV5eDdxVVdpM0QyYjdFZGFMdw?oc=5",
+      "published": "2026-12-30T11:09:07+00:00",
       "urgent": false,
       "title_hu": "Spanyolország: Tehergépjármű-forgalmi korlátozások az N-230-as és a C-28-as úton szilveszterkor – trafficban.com"
     },
@@ -386,9 +410,9 @@
       "id": "7feba61f9756157aaa0f33c5",
       "title": "Brenner 2027: Lueg Bridge ban days and Kufstein truck metering - Trans.INFO",
       "summary": "Brenner 2027: Lueg Bridge ban days and Kufstein truck metering Trans.INFO",
-      "country": "Olaszország",
+      "country": "Németország",
       "category": "Egyéb",
-      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMzJSOTVKNnlTQmowc3RtQ2ZVM2IyUWlRZi1TelBRTjAtdlBWSFNmOG93cE51MU05M3N5cUV0OEl2U0RVRVFvNmRoWDdUNi1tTXl3TjdDWGMtVWlUckpaZDJYNWtvZGE1YXlRN01zdHV5YS1Na2RIdjRidnc4dXVJZmJlRFZyUkxHNkNF?oc=5",
       "published": "2026-12-28T05:07:16+00:00",
       "urgent": false,
@@ -855,18 +879,6 @@
       "title_hu": "Lengyelország megnyitja a busz- és tehergépkocsi-forgalmat a Kuźnica határátkelőn – Позірк"
     },
     {
-      "id": "dcf66c2a052ab3378f245c58",
-      "title": "Temporary traffic restrictions for heavy goods vehicles during the holidays - БНР Новини",
-      "summary": "Temporary traffic restrictions for heavy goods vehicles during the holidays БНР Новини",
-      "country": "Bulgária",
-      "category": "Egyéb",
-      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYzhhN1hTUlpZODFIc1YtWXJGVEpSRm45YVpDaGc3WWQwTXpUd3BjaURUOXQ2bDRJRXI4cDU4V1p6YmZvQVZoQlY3VllsU0wtMEs4Yzd0U09UZ1lDLWRNbWdxeXROSE43VElkN1hpWThIYnZBWGFaeGM0Z0VpOXNFZnYtYVBPSDdyRm9wSlpfTkJRLWJaRzJJNkhQaUVZQm5wSGlnZjRuLThFdng0WUE?oc=5",
-      "published": "2026-12-23T07:29:26+00:00",
-      "urgent": false,
-      "title_hu": "Ideiglenes forgalmi korlátozások a nehéz tehergépjárművekre az ünnepek alatt – БНР Новини"
-    },
-    {
       "id": "8388f8a5c4a9998e9b4a00fc",
       "title": "CO₂-based HGV toll rules clarified - HGV Ireland",
       "summary": "CO₂-based HGV toll rules clarified HGV Ireland",
@@ -877,6 +889,18 @@
       "published": "2026-12-23T07:29:26+00:00",
       "urgent": false,
       "title_hu": "Tisztázásra kerültek a CO₂-alapú tehergépjármű-útdíjra vonatkozó szabályok – HGV Ireland"
+    },
+    {
+      "id": "dcf66c2a052ab3378f245c58",
+      "title": "Temporary traffic restrictions for heavy goods vehicles during the holidays - БНР Новини",
+      "summary": "Temporary traffic restrictions for heavy goods vehicles during the holidays БНР Новини",
+      "country": "Bulgária",
+      "category": "Egyéb",
+      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPYzhhN1hTUlpZODFIc1YtWXJGVEpSRm45YVpDaGc3WWQwTXpUd3BjaURUOXQ2bDRJRXI4cDU4V1p6YmZvQVZoQlY3VllsU0wtMEs4Yzd0U09UZ1lDLWRNbWdxeXROSE43VElkN1hpWThIYnZBWGFaeGM0Z0VpOXNFZnYtYVBPSDdyRm9wSlpfTkJRLWJaRzJJNkhQaUVZQm5wSGlnZjRuLThFdng0WUE?oc=5",
+      "published": "2026-12-23T07:29:26+00:00",
+      "urgent": false,
+      "title_hu": "Ideiglenes forgalmi korlátozások a nehéz tehergépjárművekre az ünnepek alatt – БНР Новини"
     },
     {
       "id": "6cb36987920a5528b0d66a0f",
@@ -1303,7 +1327,7 @@
       "summary": "HGVs diverted following rockfall at Mont Blanc Tunnel HGV Ireland",
       "country": "Írország",
       "category": "Egyéb",
-      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVWtPeExmYlFtVEExMExvYTFzNGt2Q3RXSXk3TjZWV2ZITjFha3dCWmQwbzliLXZYRHpVZndDX2dYd2VuZkNPc0htM1ppalZGUmxaZTdLNWV0NExKSkgxTnd5aExzeVd5OVBDM2NEOUQtS205amRXWUpfQnZIQklCclMwMnhNNGZr?oc=5",
       "published": "2026-12-20T07:44:51+00:00",
       "urgent": false,
@@ -1542,6 +1566,18 @@
       "title_hu": "Közúti szállítás: a főszezon fellendítette az azonnali árakat – Upply"
     },
     {
+      "id": "06f3752ba7f5638244d9429d",
+      "title": "Christmas truck driving bans – up to 79 consecutive hours without a break - trafficban.com",
+      "summary": "Christmas truck driving bans – up to 79 consecutive hours without a break trafficban.com",
+      "country": "Magyarország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Magyarország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pWHZEd2xZV3JJYlZWSnRCblVqNHcyQXZSbkdMUEpIRXJ6MXV6N1ZSaUd5dzlxc1Rvb3FYT2NRYkJVMkdPa2EtREptWlFxQQ?oc=5",
+      "published": "2026-12-18T08:45:31+00:00",
+      "urgent": false,
+      "title_hu": "Karácsonyi teherautó-forgalmi korlátozások – akár 79 egymást követő óra szünet nélkül – trafficban.com"
+    },
+    {
       "id": "ecf1b503b7ce03ad7d2fcd6f",
       "title": "Brussels proposes new liability for haulage subcontracting - HGV Ireland",
       "summary": "Brussels proposes new liability for haulage subcontracting HGV Ireland",
@@ -1715,18 +1751,6 @@
       "title_hu": "A GEODIS és a sennder elindítja az elektromos teherautó-folyosót a Castrol számára – Az elektromos járművekről szóló jelentés"
     },
     {
-      "id": "06f3752ba7f5638244d9429d",
-      "title": "Christmas truck driving bans – up to 79 consecutive hours without a break - trafficban.com",
-      "summary": "Christmas truck driving bans – up to 79 consecutive hours without a break trafficban.com",
-      "country": "Szlovákia",
-      "category": "Egyéb",
-      "source": "Google News RSS – Szlovákia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9pWHZEd2xZV3JJYlZWSnRCblVqNHcyQXZSbkdMUEpIRXJ6MXV6N1ZSaUd5dzlxc1Rvb3FYT2NRYkJVMkdPa2EtREptWlFxQQ?oc=5",
-      "published": "2026-12-17T10:41:02+00:00",
-      "urgent": false,
-      "title_hu": "Karácsonyi teherautó-forgalmi korlátozások – akár 79 egymást követő óra szünet nélkül – trafficban.com"
-    },
-    {
       "id": "fcc1571742800168eae219af",
       "title": "Christmas truck driving bans – up to 79 consecutive hours without a break - trafficban.com",
       "summary": "Christmas truck driving bans – up to 79 consecutive hours without a break trafficban.com",
@@ -1810,6 +1834,18 @@
       "published": "2026-12-17T08:00:03+00:00",
       "urgent": false,
       "title_hu": "A Hapag-Lloyd csökkenti a szárazföldi tehergépkocsi-szállítás üzemanyag-pótdíját Olaszországban – Container News"
+    },
+    {
+      "id": "a0edd1fe5e520c817a2bb183",
+      "title": "EU and Ukraine extend permit-free road freight deal until 31 March 2029 - Cyprus Inform",
+      "summary": "EU and Ukraine extend permit-free road freight deal until 31 March 2029 Cyprus Inform",
+      "country": "Ciprus",
+      "category": "Engedély",
+      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOb3JUb3BDSmJvQ3hTZGVBVUhGbVprdW10U3g3cDBUWHVnMVBKdS05M2VnMHl2TzNxbzNJM2plQ2Q1YkxLOVRRN0M3UEN2Q0pCbWlyRTgwNzJyUks1U2FmTi1xbWQxQm13UXlwMUQ4dkVJZFl0eUJ1eGoxSkVwTHppVnpZNWRfZjVyU1g3cTgwZFItNWZrR1lqck85WC1vX0VVMVJqanFnUlBodlU?oc=5",
+      "published": "2026-12-17T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Az EU és Ukrajna 2029. március 31-ig meghosszabbítja az engedély nélküli közúti árufuvarozási megállapodást – Cyprus Inform"
     },
     {
       "id": "f5dcb360e6965ac46184f27d",
@@ -3670,48 +3706,17 @@
       "urgent": false,
       "title_hu": "A rendőrség egy olyan kerékpárost keres, aki „ráhajtott” egy útlezárásra, és megsebesített egy rendőrt, mivel a rendőrség szerint „úgy döntött, hogy a kerékpározása fontosabb” – Road.cc",
       "summary_hu": "A rendőrség egy olyan kerékpárost keres, aki „ráhajtott” egy útlezárásra és megsebesített egy rendőrt, mivel a rendőrség szerint „úgy döntött, hogy a kerékpározása fontosabb”. Road.cc"
-    },
-    {
-      "id": "7a533eb7d680d7b0b5fbb92f",
-      "title": "Road closure faces county council challenge over ten-week disruption - Cambs Times",
-      "summary": "Road closure faces county council challenge over ten-week disruption Cambs Times",
-      "country": "Írország",
-      "category": "Útlezárás",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSUMxcXF0anJ1bDFQV1JYb05Na1dPSU5GWVpKWmJLTmFXQW9aQmRzLXdNcml4QWZlZjlfVVljdERmVkJ1T0J2MF9ab1E1NU1KMDZ1SnEyaEc2VWJBejR2TFpkaFp2SVJzOG9iWW5jNXlGSVloOERSY0xzcWItbU54WWRuTV9hYnZDUFZiRFh5Y2JQelpQN1prYzRxdTJpdTVBSDJwZg?oc=5",
-      "published": "2026-12-07T15:03:00+00:00",
-      "urgent": false,
-      "title_hu": "A megyei önkormányzat kifogást emel az útzár ellen a tízhetes forgalmi akadály miatt – Cambs Times"
-    },
-    {
-      "id": "3f4a45b59c691a343ca9d415",
-      "title": "Road closure faces county council challenge over ten-week disruption - Wisbech Standard",
-      "summary": "Road closure faces county council challenge over ten-week disruption Wisbech Standard",
-      "country": "Írország",
-      "category": "Útlezárás",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQTBlRWJYVHB2YzczQmFmcjVNVy15dGNuTkZkRVEtRlc0VlItRjVseEdEYXdNSWgyb2JSeDBpRTVIZnBJSUF3eER3VXZBc3lhaUJ6MkZMRXd6VTNyX052SS1Ua3NnbDBTZ0FqNTh4c2l2Z25mYVh4NXRieEs2QkRpUW1tMU80ZV9lV1V0NVZLbUhpMjRBNnpnZk40RFFCSk5ETmctaE5nakRCem8?oc=5",
-      "published": "2026-12-07T15:03:00+00:00",
-      "urgent": false,
-      "title_hu": "A megyei tanács kifogásolja az útzárat a tízhetes forgalmi akadály miatt – Wisbech Standard"
-    },
-    {
-      "id": "8eb92499a034f6622094b0a5",
-      "title": "Nearly 628kg of cannabis worth over €5.1m found in Polish truck at Kulata crossing - BurgasMedia",
-      "summary": "Nearly 628kg of cannabis worth over €5.1m found in Polish truck at Kulata crossing BurgasMedia",
-      "country": "Lengyelország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPT21BbW9XNy1kRjZmd0t6ZjlkdVoxX0ZmS2lzUXlzNG5aQkM4Q1VYM2o3Nzc0TnQ2LXdkc2Jydk9DVEZGd3hZOFJKdjFQc0txQlhwSWhnSlZsR2xTbktReXNKZlJYdVJQVDNGY0Z0b2d1X2ExbFc2QnVGRXRuY05oY3BNSnE5QzlNRmFmOUQ1eEdrZXhnQUFIc3lLMlZiX1pjUHBrN1dsZUfSAa4BQVVfeXFMTzd6OVFNXzNiNkJ5d2FyS09XRUFGdzdEVWp2RXpZZ3NiVHIxbUswSVJpbVhDNVA0T1lYQ2RRcUxzWk1hSkM4aWl5ejlyREtKNlBMMVRWckRISUttY2ZIY1lDdWY5SHBOejg5Z2VZYmJERUV0ZUYxMVYzNl8xMFRNWDJ0X1o3SWRyd1BSYXV0WHg1VnpFLU5ST3VfejF5MlRKUlZCbVhZcE9mV3hXWWV3?oc=5",
-      "published": "2026-12-07T13:55:37+00:00",
-      "urgent": false,
-      "title_hu": "Közel 628 kg, több mint 5,1 millió euró értékű kannabiszt találtak egy lengyel teherautóban a kulatai határátkelőn – BurgasMedia",
-      "summary_hu": "Közel 628 kg, több mint 5,1 millió euró értékű kannabiszt találtak egy lengyel teherautóban a kulatai határátkelőn – BurgasMedia"
     }
   ],
-  "updated_at": "2026-12-30T23:45:39.045308+00:00",
-  "sources_ok": 34,
+  "updated_at": "2026-12-31T06:48:09.000201+00:00",
+  "sources_ok": 29,
   "sources_total": 34,
-  "sources_failed": [],
+  "sources_failed": [
+    "Google News RSS – Olaszország fuvarozás",
+    "Google News RSS – Románia fuvarozás",
+    "Google News RSS – Fehéroroszország fuvarozás",
+    "Google News RSS – Montenegró fuvarozás",
+    "Google News RSS – Egyesült Királyság fuvarozás"
+  ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
