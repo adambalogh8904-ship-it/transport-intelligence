@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "id": "859ef08ebbc8b8c09bcfca73",
+      "title": "Poland has limited the number of permits for international road transport issued to Ukrainian companies - UA.NEWS",
+      "summary": "Poland has limited the number of permits for international road transport issued to Ukrainian companies UA.NEWS",
+      "country": "Lengyelország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Szlovákia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNTEJHWWpBX3ZZMHRxanRMcDc4UkJTZV94eUFjYklVQTF0aVotbW56WEhpdnM4M3NYM3pfaDB0bC1xams1VUFUcGQ2M1BPNVlqOHZGb3JzSkJOcGlBcUp3WnBheUtFSlRqUU5Xc0Z3TDVIazktRklvRzZLellCb0RkNUwtemh6bEVUdm9xM2pNUTF5Z1B6ampTNFdtdFpNX2VvdTNoV1Ewckt3aUNHWWlWV2pNd3RxYWJWUWZ3?oc=5",
+      "published": "2027-01-01T11:52:12+00:00",
+      "urgent": false,
+      "title_hu": "Lengyelország korlátozta az ukrán vállalatoknak kiadott nemzetközi közúti fuvarozási engedélyek számát – UA.NEWS",
+      "summary_hu": "Lengyelország korlátozta az ukrán vállalatoknak kiadott nemzetközi közúti fuvarozási engedélyek számát UA.NEWS"
+    },
+    {
       "id": "3d76a6086a2ff2d5b31f5f77",
       "title": "Smartphone instead of toll gantry: Lithuania launches a new generation of road tolling with Kapsch TrafficCom - www.marketscreener.com",
       "summary": "Smartphone instead of toll gantry: Lithuania launches a new generation of road tolling with Kapsch TrafficCom www.marketscreener.com",
@@ -26,6 +39,18 @@
       "title_hu": "Feloldották a tehergépkocsikra vonatkozó korlátozásokat a Szófia–Burgasz útvonal fő kijáratainál – BurgasMedia"
     },
     {
+      "id": "0f1da88ce7f7430de20c1205",
+      "title": "Questions remain over full EES rollout at French ferry ports - HGV Ireland",
+      "summary": "Questions remain over full EES rollout at French ferry ports HGV Ireland",
+      "country": "EU",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZEVnS3d2SzFKMVVDaWt1MlhiUkg4emdHUC1Ma2trRHo0NGRFUmdlY0xiSjMxNWx3ejRlUEhsNFVRZjNwZlhLSEQ3Q29HanJxWWtkWUZUcUVSWjhOMk9TbkduNVRBZ1NERjYyNlpacExsVDNRV2c2YUg1VC1WdmlFV09QNm9rRXNkV2lZTnItT2lpUQ?oc=5",
+      "published": "2027-01-01T07:27:42+00:00",
+      "urgent": false,
+      "title_hu": "Továbbra is kérdések merülnek fel a határregisztrációs rendszer (EES) teljes körű bevezetésével kapcsolatban a francia kompkikötőkben – HGV Ireland"
+    },
+    {
       "id": "27804f292cbde5df073431ab",
       "title": "Irish hauliers face mounting challenges as the New Year begins - HGV Ireland",
       "summary": "Irish hauliers face mounting challenges as the New Year begins HGV Ireland",
@@ -45,21 +70,21 @@
       "category": "Egyéb",
       "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5vb3Y1UElreXhNWVR3V0VqTVlDeWdSUXRjcmVIVHBuRUxTTEt0TzBKcUhRUWdEMlNpY2dEdkdCbVBDdV9rbnFMaGc5ekhWNWg5cmNFVURVQzEwYzVjeHl1S3RBZHBzc0FVb3VUQ01uN0pyN2FXbUlrT1MxTQ?oc=5",
-      "published": "2027-01-01T07:12:56+00:00",
+      "published": "2027-01-01T07:27:42+00:00",
       "urgent": false,
       "title_hu": "Az RSA emeli a nehéz tehergépjárművek vezetői vizsgájának és a szakmai alkalmassági bizonyítvány díját – HGV Ireland"
     },
     {
-      "id": "0f1da88ce7f7430de20c1205",
-      "title": "Questions remain over full EES rollout at French ferry ports - HGV Ireland",
-      "summary": "Questions remain over full EES rollout at French ferry ports HGV Ireland",
-      "country": "EU",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZEVnS3d2SzFKMVVDaWt1MlhiUkg4emdHUC1Ma2trRHo0NGRFUmdlY0xiSjMxNWx3ejRlUEhsNFVRZjNwZlhLSEQ3Q29HanJxWWtkWUZUcUVSWjhOMk9TbkduNVRBZ1NERjYyNlpacExsVDNRV2c2YUg1VC1WdmlFV09QNm9rRXNkV2lZTnItT2lpUQ?oc=5",
-      "published": "2027-01-01T07:02:56+00:00",
+      "id": "127f6add68dc1708ff5090eb",
+      "title": "Turkiye Asks Bulgaria, EU to Ease Schengen Visa Rules for Truck Drivers - БТА",
+      "summary": "Turkiye Asks Bulgaria, EU to Ease Schengen Visa Rules for Truck Drivers БТА",
+      "country": "Bulgária",
+      "category": "Vízum",
+      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vVGg4Vm9JX0JPaEpENmtQV0hhZ1BENzk4WW1TaE5aUjZjZ3BVWk5udTY3eDh1UHRCRjN4Y0FDeE5qcjM3ejNyQjNuVUtlR1JydUFNdktWZU0?oc=5",
+      "published": "2027-01-01T01:51:48+00:00",
       "urgent": false,
-      "title_hu": "Továbbra is kérdések merülnek fel a határregisztrációs rendszer (EES) teljes körű bevezetésével kapcsolatban a francia kompkikötőkben – HGV Ireland"
+      "title_hu": "Törökország arra kéri Bulgáriát és az EU-t, hogy enyhítsék a schengeni vízumra vonatkozó szabályokat a tehergépkocsi-vezetők számára – БТА"
     },
     {
       "id": "d1745c6dbfbaaf5c7231ea51",
@@ -75,6 +100,18 @@
       "summary_hu": "„Adó a munkába járásért”: A Sinn Féin bírálja a mai útdíj-emeléseket The Journal"
     },
     {
+      "id": "9e788af6353954116d4ba649",
+      "title": "Crews cleaning diesel spill after transport truck accident: N.B. government - CTV News",
+      "summary": "Crews cleaning diesel spill after transport truck accident: N.B. government CTV News",
+      "country": "Csehország",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Csehország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORWJndGNaSmJIMXB5VEF4bDV2cWt6YmpkbzlVaGYwMFhpT00wY2pWSFJjbko2U3VVcXpuZ2txVHJ5SnRBZUg5Z2hvY0pkRFVPRXdXZjdzNk0tRHJ0eWxETjluTHR0bF9rcEZ1NnZuWENuUE52UWs3OExET3doQllkUjd5WndCamg1R0QxNnY5akE1SUxQQk43aDZoelZiY3hZS3NNZnlmWFUzQ2E3SFY3QWFwaE5tNGNESW5BLXQ2S09ORHJFcnc?oc=5",
+      "published": "2026-12-31T16:14:13+00:00",
+      "urgent": false,
+      "title_hu": "Munkások tisztítják fel a kiömlött gázolajat egy teherautó-baleset után: Új-Brunswick tartományi kormány – CTV News"
+    },
+    {
       "id": "8ddcf2ff9bec9846b4266067",
       "title": "Transport minister considering 'stepping out' of motorway toll contracts in early 2030s - The Journal",
       "summary": "Transport minister considering 'stepping out' of motorway toll contracts in early 2030s The Journal",
@@ -86,6 +123,18 @@
       "urgent": false,
       "title_hu": "A közlekedési miniszter fontolgatja, hogy a 2030-as évek elején „kilép” az autópályadíj-szerződésekből – The Journal",
       "summary_hu": "A közlekedési miniszter fontolgatja, hogy a 2030-as évek elején „kilép” az autópályadíj-szerződésekből The Journal"
+    },
+    {
+      "id": "4031d3ef91909ff8c0d815bc",
+      "title": "MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven - Electrek",
+      "summary": "MONEY TALKS: this electric truck fleet is saving $35 for every 100 miles driven Electrek",
+      "country": "Lengyelország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Lengyelország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX29qbzd3Tkl6cEV2ekFzZ2NKaWlUaDJCVmlFWGxma1lRWC1xRjlqTUEyZFROczR5elBTcnVUcXdaTDZLam01cFpFbFdsdUc0YkZvNzB4Y2lsc2V2ek9vMXZrVWVURElpdHZqV0FFSG90aHVQd3VFQzh3WkRnNVZZaWZGQXFpQmpEenJ2Vi1SdTYtNXAwWVR6ZVNTdTlYNWJwVEVKdzY0ZjhCdi1WMGc?oc=5",
+      "published": "2026-12-31T13:52:00+00:00",
+      "urgent": false,
+      "title_hu": "A PÉNZ BESZÉL: ez az elektromos teherautóflotta 100 mérföldenként 35 dollárt takarít meg – Electrek"
     },
     {
       "id": "bb822c2fc754b489c01aed39",
@@ -1363,7 +1412,7 @@
       "summary": "France and Spain lead used-truck enquiries with 40.5% Trans.INFO",
       "country": "EU",
       "category": "Egyéb",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JWkhQSHNQTnlTemhyS21laWgwUDZtay1fRlZMUG81ZGlsYXpuczEtX2FtelUwVmtKVE8xMWJkVUNnc2NYOHBOMnkzaldMZzdYMmJtNnBqeVJROGVKeVZZX01PS0NVclBtdkw4cERHLW14V1dKa0E?oc=5",
       "published": "2026-12-21T04:54:07+00:00",
       "urgent": false,
@@ -1448,9 +1497,9 @@
       "id": "a3eb36c3f3b7b38352e79859",
       "title": "Jackknifed transport truck blocked Hwy. 11 in Tilden Lake - CTV News",
       "summary": "Jackknifed transport truck blocked Hwy. 11 in Tilden Lake CTV News",
-      "country": "Lettország",
+      "country": "Csehország",
       "category": "Egyéb",
-      "source": "Google News RSS – Lettország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Csehország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQnJHV04tcnRUR0NHN1lRM2k5U2FUdEpaZ2lhcnEyRnhiTXZwaDltaHFQWHBQMXdadWxjTTA0ZWh4emtyaWRwbDkzbjNCVlpvQjBLdFpZOG9DTS1JQTJWVVlLaUw5VFJTUWtiZmptaEo2dDFPS0pIZGRKY1dBR3hBU3phdmdTNnlidnd5LWVQRWtkRjlUNG16MnlpLWEteHpaVlhGWkJKOUM?oc=5",
       "published": "2026-12-20T08:00:00+00:00",
       "urgent": false,
@@ -3657,59 +3706,13 @@
       "urgent": false,
       "title_hu": "Az Egyiptomi Közúti Fuvarozási Szövetség három hónapos türelmi időt kér a teherautókra vonatkozó raksúlykorlátozások tekintetében – Város és közlekedés – Egyiptom – Ahram Online",
       "summary_hu": "Az Egyiptomi Közúti Fuvarozási Szövetség 3 hónapos türelmi időt kér a teherautókra vonatkozó terhelési korlátok tekintetében – Város és közlekedés – Egypt Ahram Online"
-    },
-    {
-      "id": "3b181969c96d165a2aca8663",
-      "title": "EU seeks hauliers’ views on secure truck parking information - HGV Ireland",
-      "summary": "EU seeks hauliers’ views on secure truck parking information HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMWI4YTQ1OHhheUhxUF8yWjFuV1Nra0M1MTFDajNPR191UU8taEFwdHM2M0ZxYkw0RkZycVZMb0lDdGhJN01MMkNLSmJ1QVFsMFdjeDY5cEg3b2l4UHkya0NDMGRINkcwckJNd1p6MGZtSGdqdEswY1VkUUl6d2pmdElGamZKNFRzQkRhM05vWXA?oc=5",
-      "published": "2026-12-08T10:56:14+00:00",
-      "urgent": false,
-      "title_hu": "Az EU kikéri a fuvarozók véleményét a biztonságos tehergépkocsi-parkolási információkról – HGV Ireland"
-    },
-    {
-      "id": "44e945c4eef7d979abc2d9a2",
-      "title": "Driver CPC reform moves onto the Commission’s political agenda - HGV Ireland",
-      "summary": "Driver CPC reform moves onto the Commission’s political agenda HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaE9MekhZR0Y0MWhvZXE3cGM1NWl2NmZCLWVadnB6SFhjZy1SdXVXanNPQ0JYODAwUWZ4Qnl6Tk1rZFNsUU42Z215ZU9FdEFNMi14V3NDZzNxbFJLSGc4enBPTmNYajZsQTRtTHAwTkhHcDFPaGpqR0ZjQXZTT0pRVDZ3QW4tb19XQlVLQUlGWllTQUE?oc=5",
-      "published": "2026-12-08T10:56:14+00:00",
-      "urgent": false,
-      "title_hu": "A gépjárművezetői szakmai alkalmassági bizonyítvány reformja felkerül a Bizottság politikai napirendjére – HGV Ireland"
-    },
-    {
-      "id": "f95247f79305402d6153aa94",
-      "title": "Europe’s road freight market nears 449 billion euro as rates hit records - Trans.INFO",
-      "summary": "Europe’s road freight market nears 449 billion euro as rates hit records Trans.INFO",
-      "country": "Hollandia",
-      "category": "Egyéb",
-      "source": "Google News RSS – Hollandia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBSbGpnRkxNVi14LUdiNHJ2TjMxVVIxYklCbEdhYldFTlc3d3hYMEtiT3BFQ1JCWjRrVFpfWVNUblp4RThFX3pUZkpwV0xacTFZd2RDTE5sSFJ3YUxBQk1YSk5NMExjczFwYmdmUkhzSXEwLXdHaDhKSkttR2E?oc=5",
-      "published": "2026-12-08T10:09:33+00:00",
-      "urgent": false,
-      "title_hu": "Az európai közúti árufuvarozási piac elérte a 448,9 milliárd eurót – Trans.INFO"
-    },
-    {
-      "id": "8403367d92135b53f8df4a03",
-      "title": "Europe road freight market hits 448.9 billion euro - Trans.INFO",
-      "summary": "Europe road freight market hits 448.9 billion euro Trans.INFO",
-      "country": "Hollandia",
-      "category": "Egyéb",
-      "source": "Google News RSS – Hollandia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4ySDlJaEtGY3dvXzdpWXY0bUZhM3d4ZDl0SlRCUElSREJKUkIzSzFkcGNCUU9mYUZyVGVyN0lSSG5SMEhyMzBCbGhRMzgzckVzR2JBZ3RzYXg0a3ZyMzlnVXROWGNlN29DY1pHSmcxM1AtYUhQYlRONg?oc=5",
-      "published": "2026-12-08T10:09:33+00:00",
-      "urgent": false,
-      "title_hu": "Az európai közúti árufuvarozási piac elérte a 448,9 milliárd eurót – Trans.INFO"
     }
   ],
-  "updated_at": "2027-01-01T11:25:02.848906+00:00",
-  "sources_ok": 34,
+  "updated_at": "2027-01-01T20:01:00.219579+00:00",
+  "sources_ok": 33,
   "sources_total": 34,
-  "sources_failed": [],
+  "sources_failed": [
+    "Google News RSS – Szerbia fuvarozás"
+  ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
