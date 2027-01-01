@@ -1,6 +1,19 @@
 {
   "items": [
     {
+      "id": "d1745c6dbfbaaf5c7231ea51",
+      "title": "'A tax on getting to work': Sinn Féin hits out at today’s road toll price hikes - The Journal",
+      "summary": "'A tax on getting to work': Sinn Féin hits out at today’s road toll price hikes The Journal",
+      "country": "Írország",
+      "category": "Útdíj",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeW42YkhhaXhuc2lTRG44bDkwX1RGd2pNRWN0YzQ2eFNWMUJCdDNoOGZDQU54OW5LZFBmQ2xKRU1jMWU4LVlER3ppWUhnYVl0NjNiSXNraFR4TnpYd2FncFd3NDdTWjhwbTBaOXBUejFTLTJrWHZkb2R0cGlSZndDZVhOYjJ5MXdNRUhSLXJjdDIyUQ?oc=5",
+      "published": "2027-01-01T00:11:00+00:00",
+      "urgent": false,
+      "title_hu": "„Adó a munkába járásért”: A Sinn Féin bírálja a mai útdíj-emeléseket – The Journal",
+      "summary_hu": "„Adó a munkába járásért”: A Sinn Féin bírálja a mai útdíj-emeléseket The Journal"
+    },
+    {
       "id": "8ddcf2ff9bec9846b4266067",
       "title": "Transport minister considering 'stepping out' of motorway toll contracts in early 2030s - The Journal",
       "summary": "Transport minister considering 'stepping out' of motorway toll contracts in early 2030s The Journal",
@@ -1248,6 +1261,18 @@
       "title_hu": "Felhívás a Stranraer útzár által érintett vállalkozások támogatására – BBC"
     },
     {
+      "id": "f5136b1c38abb71e6c5f93a8",
+      "title": "Europe paying €200 million a day diesel premium, report shows - Transport & Environment",
+      "summary": "Europe paying €200 million a day diesel premium, report shows Transport & Environment",
+      "country": "Franciaország",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbGFmSGJDNUJfcGFZS1FjcG02Sy0wMGN0N19LWk53T1RrZ1N3dUQzSTRISlV0M0RmMU4wdnhJV2pLSGRrOEU4RTJrdndZUldzZmYwX3ZLNkMzYU9rRWZUaEZRSlcwUmNCYWFsTXpBSXU1cjJwUmRyRTJ6NkFPT0s3OWVMRjhSZEVVYTc0MVhwUUl4T1R3WWJMWGxRbTNua1MyR0NEaWtRVy15YnB3?oc=5",
+      "published": "2026-12-21T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Egy jelentés szerint Európa naponta 200 millió eurót fizet dízelprémiumként – Transport & Environment"
+    },
+    {
       "id": "5f52b6a39976bc52b4bae2d7",
       "title": "Heavy truck traffic reported at border with Turkey - БНР Новини",
       "summary": "Heavy truck traffic reported at border with Turkey БНР Новини",
@@ -1627,18 +1652,6 @@
       "title_hu": "Karácsonyi teherautó-forgalmi korlátozások – akár 79 egymást követő óra szünet nélkül – trafficban.com"
     },
     {
-      "id": "ecf1b503b7ce03ad7d2fcd6f",
-      "title": "Brussels proposes new liability for haulage subcontracting - HGV Ireland",
-      "summary": "Brussels proposes new liability for haulage subcontracting HGV Ireland",
-      "country": "Írország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRURJc0tNc2RQSDhVYnc2eThwMndyZlR0dTFObVZzbjBMTkZVdjE2ajJ4S0pzaTZIa3l3SHVxRzhEUHB6R0pyMkY3XzZ2dUFMRm9DRkFOZFFwaF80eDRuUzVaSnBLei1rZHRGaDFfeHp3XzdISXVYT3RzZ3lWbG1HNGFIUTVaRkRtcnkyLWgzTQ?oc=5",
-      "published": "2026-12-18T08:15:04+00:00",
-      "urgent": false,
-      "title_hu": "Brüsszel új felelősséget javasol a fuvarozási alvállalkozás tekintetében – HGV Ireland"
-    },
-    {
       "id": "1c0fa3abd42b45ec5dc4681f",
       "title": "Crash involving truck and van closes D1 toward Brno near Domašov - Expats.cz",
       "summary": "Crash involving truck and van closes D1 toward Brno near Domašov Expats.cz",
@@ -1649,6 +1662,18 @@
       "published": "2026-12-18T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Teherautó és kisteherautó ütközése miatt lezárták a D1-es autópályát Brno irányában Domašov közelében – Expats.cz"
+    },
+    {
+      "id": "ecf1b503b7ce03ad7d2fcd6f",
+      "title": "Brussels proposes new liability for haulage subcontracting - HGV Ireland",
+      "summary": "Brussels proposes new liability for haulage subcontracting HGV Ireland",
+      "country": "Írország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRURJc0tNc2RQSDhVYnc2eThwMndyZlR0dTFObVZzbjBMTkZVdjE2ajJ4S0pzaTZIa3l3SHVxRzhEUHB6R0pyMkY3XzZ2dUFMRm9DRkFOZFFwaF80eDRuUzVaSnBLei1rZHRGaDFfeHp3XzdISXVYT3RzZ3lWbG1HNGFIUTVaRkRtcnkyLWgzTQ?oc=5",
+      "published": "2026-12-18T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Brüsszel új felelősséget javasol a fuvarozási alvállalkozás tekintetében – HGV Ireland"
     },
     {
       "id": "7134cc19d1ec1cae1adcbcb4",
@@ -3680,34 +3705,9 @@
       "published": "2026-12-08T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Meghalt egy sofőr, miután rossz irányban haladva összeütközött egy teherautóval a 401-es autópályán – CTV News"
-    },
-    {
-      "id": "a9d0e42ce7d23602620f837c",
-      "title": "Daimler Truck Survey: Many Fleet Decision-Makers Consider E-Trucks More Economical than Diesel Trucks - Daimler Truck",
-      "summary": "Daimler Truck Survey: Many Fleet Decision-Makers Consider E-Trucks More Economical than Diesel Trucks Daimler Truck",
-      "country": "Egyesült Királyság",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOSnE2SnZzYzF6TlpHZS1rYTVyR0xDZVczNWdJQ1FUZlY2Z2FRZjBub2tyMXZXSVdZLUJnZVowakx0WGp5YTd4YTZ0U2pUNGlEaExlZGY0OWdxQ2dHV1lnVXd3RjhJNnZWNk1Zel9JUUFqajFqb2dONFhtelZMTTAzamlKQlBmMW50YlRDMHhMSXJ0Wm03aDdJVk5MbnBpUjlHTENNMFJlTTQxNnZLX2E1bUxpQW5leHJYdUs4enoxaVBGVzFvR19IQ2dsejU2LWktaVFDN2NCbnktVWl6N0pEdTF3MjhRT1FjcWlYMTd3cWZHcUxlY3c?oc=5",
-      "published": "2026-12-08T08:00:00+00:00",
-      "urgent": false,
-      "title_hu": "Daimler Truck felmérés: A flottákkal kapcsolatos döntéshozók közül sokan gazdaságosabbnak tartják az elektromos teherautókat a dízel teherautóknál – Daimler Truck",
-      "summary_hu": "Daimler Truck felmérés: Számos flottakezelési döntéshozó gazdaságosabbnak tartja az elektromos teherautókat a dízel teherautóknál Daimler Truck"
-    },
-    {
-      "id": "19715a91e4010848414d302d",
-      "title": "Heavy truck traffic heading from Bulgaria into Turkey - БНР Новини",
-      "summary": "Heavy truck traffic heading from Bulgaria into Turkey БНР Новини",
-      "country": "Bulgária",
-      "category": "Egyéb",
-      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNaDJra3A4UWd4c3F0aFhpNF93Q2VZZ1E5UkIxTVAxZzV4RC0xUVhnWWZLVmxjUEVpeDEtRFZfRzJIblJDY1BTRFlWZTlmb2hvSjZERF9qYndMZEJWa2NNamRjR2xKTnczRk9Ob19Xdm5Da1JtcHNXc3h6NU5UajBaTzlITWZkY1BUSlJfYVM2Z1Q?oc=5",
-      "published": "2026-12-08T07:39:35+00:00",
-      "urgent": false,
-      "title_hu": "Nagy tehergépjármű-forgalom Bulgáriából Törökország felé – БНР Новини"
     }
   ],
-  "updated_at": "2026-12-31T21:56:45.004888+00:00",
+  "updated_at": "2027-01-01T02:51:53.491154+00:00",
   "sources_ok": 34,
   "sources_total": 34,
   "sources_failed": [],
