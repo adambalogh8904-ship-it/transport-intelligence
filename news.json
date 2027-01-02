@@ -1,6 +1,42 @@
 {
   "items": [
     {
+      "id": "9a0843252de7ed5d1dcfffd5",
+      "title": "Czechia: Truck driving ban on the route to the Jakuszyce border crossing - trafficban.com",
+      "summary": "Czechia: Truck driving ban on the route to the Jakuszyce border crossing trafficban.com",
+      "country": "Csehország",
+      "category": "Határ",
+      "source": "Google News RSS – Csehország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9adGpTWlpSTUxxZFN2b2thMUVVNzJVTUNKclRwVzRueURWbDIxOHJCSE85SXM4OUhyVlZkYmo5YlRicEphdDhNTEtYZWFxX191b1E?oc=5",
+      "published": "2027-01-01T20:44:47+00:00",
+      "urgent": false,
+      "title_hu": "Csehország: Tehergépjármű-forgalmi korlátozás a Jakuszyce határátkelőhöz vezető úton – trafficban.com"
+    },
+    {
+      "id": "193151158bda877ec1ebc678",
+      "title": "Freight transport charges in Hungary will change from 1 January 2027 - logos-pres",
+      "summary": "Freight transport charges in Hungary will change from 1 January 2027 logos-pres",
+      "country": "Magyarország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOEZUYzQ4cVdNWXIyak5XVVc2c1kzZ01DSENqQ19tSkxrSEJfLWlRNXZMZXJFbS1nSHNUSXc4UXlhYVVRNTdIVWUwdVhYRGVXWVVPY3dsTHNGRkR5ZlpuUFJlQ0xzX1k2LUg1V29wNW1wVzJueUZEY0RjZ2ZPbVVDMWlGYXJVYXUyN3Q0a0U2ODlPaHNTMmw4QU55RHp6cUdv?oc=5",
+      "published": "2027-01-01T18:08:47+00:00",
+      "urgent": false,
+      "title_hu": "2027. január 1-jétől változnak az árufuvarozási díjak Magyarországon – logos-pres.md"
+    },
+    {
+      "id": "1f0d2247ec9ed047ad357f0b",
+      "title": "Truck Queues Disappear at Belarus-Poland Border - REFORM.news",
+      "summary": "Truck Queues Disappear at Belarus-Poland Border REFORM.news",
+      "country": "EU",
+      "category": "Határ",
+      "source": "Google News RSS – Fehéroroszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5YcjZaTlowTFNsNHVjQlAzcFBaTnBBYjRaNDhXdkkzUnNRRTROdVVkb2hLTC1yel9SS2xsaEQ2MURYQmN0TVhCdGMyVmRzMXdFTGI2cTUxbGVhQ1BkTWZuQklJTGlraUYySnRsYnN3NF9HVXpqYXJoSTd5RdIBgAFBVV95cUxOZEtFVlM1SE15YkdqdjE0WWhNZkplZlJOOU9QcTRObENfajFKaTFXaDQ5UGtFZjBOalVGSFVZeGpmNEx5dm05aEhOM1NVdnJINmprSlhqeTNTaTlIV3BUY3VGZTZETm1xZVMwNzU5MUdJTmdUWWhYVDY5cklvQjZFNg?oc=5",
+      "published": "2027-01-01T14:12:30+00:00",
+      "urgent": false,
+      "title_hu": "Eltűntek a teherautó-sorok a belarusz–lengyel határon – REFORM.news"
+    },
+    {
       "id": "859ef08ebbc8b8c09bcfca73",
       "title": "Poland has limited the number of permits for international road transport issued to Ukrainian companies - UA.NEWS",
       "summary": "Poland has limited the number of permits for international road transport issued to Ukrainian companies UA.NEWS",
@@ -103,9 +139,9 @@
       "id": "9e788af6353954116d4ba649",
       "title": "Crews cleaning diesel spill after transport truck accident: N.B. government - CTV News",
       "summary": "Crews cleaning diesel spill after transport truck accident: N.B. government CTV News",
-      "country": "Csehország",
+      "country": "Franciaország",
       "category": "Üzemanyag",
-      "source": "Google News RSS – Csehország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORWJndGNaSmJIMXB5VEF4bDV2cWt6YmpkbzlVaGYwMFhpT00wY2pWSFJjbko2U3VVcXpuZ2txVHJ5SnRBZUg5Z2hvY0pkRFVPRXdXZjdzNk0tRHJ0eWxETjluTHR0bF9rcEZ1NnZuWENuUE52UWs3OExET3doQllkUjd5WndCamg1R0QxNnY5akE1SUxQQk43aDZoelZiY3hZS3NNZnlmWFUzQ2E3SFY3QWFwaE5tNGNESW5BLXQ2S09ORHJFcnc?oc=5",
       "published": "2026-12-31T16:14:13+00:00",
       "urgent": false,
@@ -345,9 +381,9 @@
       "id": "3a4ac97e04dcc90b1538ce87",
       "title": "Blogger Oleksandr Voloshyn flees Ukraine as truck driver after paying $12,000 via Shliakh system - UkrMedia News",
       "summary": "Blogger Oleksandr Voloshyn flees Ukraine as truck driver after paying $12,000 via Shliakh system UkrMedia News",
-      "country": "Egyesült Királyság",
+      "country": "Oroszország",
       "category": "Egyéb",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Oroszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOdzgtU1NyOFVFVUlwQWoxNTVpRGFKUkd6UHFjV3A3SVB5TXFfM1U2cy0zY1YtSWoya2JnOVJ0YzR0OHNfVU1lcWpVYXFnUVNGcFkyRlo5aU44NUZCS1U2OTZzOUtiZG9xMHZEclBSb0VYRzdUa0Nrd0FUNUNmdUo0LU5n?oc=5",
       "published": "2026-12-29T18:06:26+00:00",
       "urgent": false,
@@ -428,6 +464,19 @@
       "urgent": false,
       "title_hu": "Litvánia január 1-jétől új útdíjrendszert vezet be az áru- és személyszállításra – sajtóközlemény",
       "summary_hu": "Litvánia január 1-jétől új útdíjrendszert vezet be az áru- és személyszállításra logos-pres"
+    },
+    {
+      "id": "d50215368d58f8ec91c9b26c",
+      "title": "NTA Informs Transport Operators of the New Electronic Toll System in Lithuania from 1 January 2027 - BG TOLL",
+      "summary": "NTA Informs Transport Operators of the New Electronic Toll System in Lithuania from 1 January 2027 BG TOLL",
+      "country": "Litvánia",
+      "category": "Útdíj",
+      "source": "Google News RSS – Litvánia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOV3VtWlhiak81bWd6d2p4Y01UTXA4Z0o0U01FVktSa19saE5FU1V0a1BLTjc0TGhuSWlyTVREZzBtcHdPRGJCZmNUMHJ1WXRHVC1tXzVIcThZNzBuUUhXSWlkTC0taU53UGJUcW1uME4zTFlvcFJ0dS01ZHB5eGZrQklGS0hGVlBXYXVBUTdIb2VLSVRackxpcUUtQ0ptY1lScUhIc3hqWFhzU01MMnRDbzBMbGh2SWVaQloxclBGVnlvV0l3dmhfdktoM20yMmVhbTh4UG5ZQXV1UmhIQ1NJQ2ppaUF5QQ?oc=5",
+      "published": "2026-12-29T09:57:15+00:00",
+      "urgent": false,
+      "title_hu": "Az NTA tájékoztatja a fuvarozókat az új, 2027. január 1-jétől Litvániában bevezetendő elektronikus útdíjrendszerről – BG TOLL",
+      "summary_hu": "Az NTA tájékoztatja a fuvarozókat az új, 2027. január 1-jétől érvényes litván elektronikus útdíjrendszerről, a BG TOLL-ról"
     },
     {
       "id": "0288ff42ffaae234ab7d097b",
@@ -1026,18 +1075,6 @@
       "title_hu": "Kazahsztán elindítja az eTIR-rendszert a nemzetközi közúti árufuvarozásban – Trend hírügynökség"
     },
     {
-      "id": "d1528c66b6b83cdadb16d888",
-      "title": "Truck driver sentenced to 11 years for trafficking cocaine across Windsor border - CTV News",
-      "summary": "Truck driver sentenced to 11 years for trafficking cocaine across Windsor border CTV News",
-      "country": "Lettország",
-      "category": "Határ",
-      "source": "Google News RSS – Lettország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSzhTcVVFZGNEeDNWb2E2ZUtSR3ZNN0V6bEVjTzZMRy1vWTJnTWpodTdXQ1ZkVHBTMW92NTRPd1dsWkdVeXBqaTc2QWdrNWtPZUlvQm93VnNkc3Rxbl9Gbl91ZFZYM0hXaWZvbmxPVzRaMmxfbmMyVTE1TUI3YlpXUkcwZVJWYWIxSGhRODZBOWQ1T3hWUjQ2ZHIybVQ3Y2RKcmo5NWRFU29jaUh0YXBZalN1LTEtMGxrb2Jrdg?oc=5",
-      "published": "2026-12-23T11:44:01+00:00",
-      "urgent": false,
-      "title_hu": "Egy kamionsofőrt 11 évre ítéltek, amiért kokaint csempészett a windsori határon keresztül – CTV News"
-    },
-    {
       "id": "55c80e01a55a974dd0d9bc3e",
       "title": "Month-long town road closure to be split into phases in warning to motorists - Fakenham Times",
       "summary": "Month-long town road closure to be split into phases in warning to motorists Fakenham Times",
@@ -1061,6 +1098,18 @@
       "published": "2026-12-23T08:37:01+00:00",
       "urgent": false,
       "title_hu": "Lengyelország megnyitja a busz- és tehergépkocsi-forgalmat a Kuźnica határátkelőn – Позірк"
+    },
+    {
+      "id": "d1528c66b6b83cdadb16d888",
+      "title": "Truck driver sentenced to 11 years for trafficking cocaine across Windsor border - CTV News",
+      "summary": "Truck driver sentenced to 11 years for trafficking cocaine across Windsor border CTV News",
+      "country": "Csehország",
+      "category": "Határ",
+      "source": "Google News RSS – Csehország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSzhTcVVFZGNEeDNWb2E2ZUtSR3ZNN0V6bEVjTzZMRy1vWTJnTWpodTdXQ1ZkVHBTMW92NTRPd1dsWkdVeXBqaTc2QWdrNWtPZUlvQm93VnNkc3Rxbl9Gbl91ZFZYM0hXaWZvbmxPVzRaMmxfbmMyVTE1TUI3YlpXUkcwZVJWYWIxSGhRODZBOWQ1T3hWUjQ2ZHIybVQ3Y2RKcmo5NWRFU29jaUh0YXBZalN1LTEtMGxrb2Jrdg?oc=5",
+      "published": "2026-12-23T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Egy kamionsofőrt 11 évre ítéltek, amiért kokaint csempészett a windsori határon keresztül – CTV News"
     },
     {
       "id": "8388f8a5c4a9998e9b4a00fc",
@@ -1173,18 +1222,6 @@
       "title_hu": "Az MAN átadja az első német ügyfeleknek az eTGL akkumulátoros elektromos teherautót – electrive.com"
     },
     {
-      "id": "609143d46ab03cca678356ae",
-      "title": "2026 review of European road freight transport - Upply Market Insights",
-      "summary": "2026 review of European road freight transport Upply Market Insights",
-      "country": "Spanyolország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fTi1sQTZCTk9oMW9TRDZWT3FacDRKY0NFal9udk9FSEpIaEZtbjI3SjNTOEhqdEZmRzNCSzNCdjRqZG11Z0VxSEp4M1MxWTB5QUdCOElEbzh6ZUx6WUVxT1JVdmFiTjEzTklaTUNzelk5QWlQR2dMR1RkZm4?oc=5",
-      "published": "2026-12-22T10:16:45+00:00",
-      "urgent": false,
-      "title_hu": "Az európai közúti árufuvarozás 2026-os áttekintése – Upply Market Insights"
-    },
-    {
       "id": "41d4c21d10c51ea6eac37cf9",
       "title": "Road transport department to digitise 45 million pages of vehicle records - Cyprus Mail",
       "summary": "Road transport department to digitise 45 million pages of vehicle records Cyprus Mail",
@@ -1221,6 +1258,18 @@
       "urgent": false,
       "title_hu": "A Közúti Közlekedési Osztály 1 005 440 eurós szerződést írt alá a ciprusi járműnyilvántartások digitalizálására – Cyprus Inform",
       "summary_hu": "A Közúti Közlekedési Osztály 1 005 440 eurós szerződést írt alá a ciprusi járműnyilvántartások digitalizálására Cyprus Inform"
+    },
+    {
+      "id": "609143d46ab03cca678356ae",
+      "title": "2026 review of European road freight transport - Upply Market Insights",
+      "summary": "2026 review of European road freight transport Upply Market Insights",
+      "country": "Spanyolország",
+      "category": "Egyéb",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fTi1sQTZCTk9oMW9TRDZWT3FacDRKY0NFal9udk9FSEpIaEZtbjI3SjNTOEhqdEZmRzNCSzNCdjRqZG11Z0VxSEp4M1MxWTB5QUdCOElEbzh6ZUx6WUVxT1JVdmFiTjEzTklaTUNzelk5QWlQR2dMR1RkZm4?oc=5",
+      "published": "2026-12-22T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Az európai közúti árufuvarozás 2026-os áttekintése – Upply Market Insights"
     },
     {
       "id": "7fdcae3f394cdd94c5fb4f9b",
@@ -1412,7 +1461,7 @@
       "summary": "France and Spain lead used-truck enquiries with 40.5% Trans.INFO",
       "country": "EU",
       "category": "Egyéb",
-      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9JWkhQSHNQTnlTemhyS21laWgwUDZtay1fRlZMUG81ZGlsYXpuczEtX2FtelUwVmtKVE8xMWJkVUNnc2NYOHBOMnkzaldMZzdYMmJtNnBqeVJROGVKeVZZX01PS0NVclBtdkw4cERHLW14V1dKa0E?oc=5",
       "published": "2026-12-21T04:54:07+00:00",
       "urgent": false,
@@ -1523,7 +1572,7 @@
       "summary": "HGVs diverted following rockfall at Mont Blanc Tunnel HGV Ireland",
       "country": "Írország",
       "category": "Egyéb",
-      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVWtPeExmYlFtVEExMExvYTFzNGt2Q3RXSXk3TjZWV2ZITjFha3dCWmQwbzliLXZYRHpVZndDX2dYd2VuZkNPc0htM1ppalZGUmxaZTdLNWV0NExKSkgxTnd5aExzeVd5OVBDM2NEOUQtS205amRXWUpfQnZIQklCclMwMnhNNGZr?oc=5",
       "published": "2026-12-20T07:44:51+00:00",
       "urgent": false,
@@ -3657,62 +3706,11 @@
       "urgent": false,
       "title_hu": "A Milence 2027 januárjától csökkenti az elektromos teherautók töltési díjait Németországban és Franciaországban – Fuel Cells Works",
       "summary_hu": "A Milence 2027 januárjától csökkenti az elektromos teherautók töltési díjait Németországban és Franciaországban Üzemanyagcellás megoldások"
-    },
-    {
-      "id": "193151158bda877ec1ebc678",
-      "title": "Freight transport charges in Hungary will change from 1 January 2027 - logos-pres.md",
-      "summary": "Freight transport charges in Hungary will change from 1 January 2027 logos-pres.md",
-      "country": "Magyarország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Magyarország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOEZUYzQ4cVdNWXIyak5XVVc2c1kzZ01DSENqQ19tSkxrSEJfLWlRNXZMZXJFbS1nSHNUSXc4UXlhYVVRNTdIVWUwdVhYRGVXWVVPY3dsTHNGRkR5ZlpuUFJlQ0xzX1k2LUg1V29wNW1wVzJueUZEY0RjZ2ZPbVVDMWlGYXJVYXUyN3Q0a0U2ODlPaHNTMmw4QU55RHp6cUdv?oc=5",
-      "published": "2026-12-08T15:48:08+00:00",
-      "urgent": false,
-      "title_hu": "2027. január 1-jétől változnak az árufuvarozási díjak Magyarországon – logos-pres.md"
-    },
-    {
-      "id": "864c9306c3f82b67f3a9b744",
-      "title": "Mercedes-Benz GenH2 Truck Achieves Success in Hydrogen Trials - Fuel Cells Works",
-      "summary": "Mercedes-Benz GenH2 Truck Achieves Success in Hydrogen Trials Fuel Cells Works",
-      "country": "Németország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSm5KcmZ0cWd2UXM2cHFFTElXU3dxTFJYQmY1WnhNZWh4aVBScGZqaWRrWWVMOHpxTTNNTXRDdlNuRXJuYUFTM0M4SXRISm96clZhSGRIVENZTERFNU1TNFNtS3oxMXFZZ3dCZ1FQYVkwVHk3eUtOUTVzZzFLSExBTEVucUdGVjFBWWdjRTJXajV1NDBOMFNkOHhEdVNLS3lLQlo0STdtYlNQLWx2SkQxWjdfbW9yM1ZDOHR4b0psQ1M4MktZaGhsNzdhX3FwNEt5cEVhd2NjR3ZTTHg0dXphVExOVmE4YXFVTmc?oc=5",
-      "published": "2026-12-08T13:53:00+00:00",
-      "urgent": false,
-      "title_hu": "A Mercedes-Benz GenH2 teherautó sikeresen teljesítette a hidrogénes teszteket – Fuel Cells Works"
-    },
-    {
-      "id": "d41810f062f8c1f6512a1592",
-      "title": "Combe Laval Road Closed by Rockfall in the Vercors From Dec. 7 - deeparrival.com",
-      "summary": "Combe Laval Road Closed by Rockfall in the Vercors From Dec. 7 deeparrival.com",
-      "country": "Franciaország",
-      "category": "Útlezárás",
-      "source": "Google News RSS – Franciaország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPXzJoLXRUbGk3SW9zWjFTS09wZk04d1M2Y09VeW9tNWdKR1hjcktyVWdJUkZNYllDSm01ajkwMFR5SDVLVUxRUU1xMjhrTkxwR000aUg4Rnk3aGx6cVI4TFNuS2VRTFhqTVZhSjZTNmlJT21acWJBNWNtWldWNWRadVRlQm94UDJiUlNkeg?oc=5",
-      "published": "2026-12-08T11:34:04+00:00",
-      "urgent": false,
-      "title_hu": "A Combe Laval út lezárva kőomlás miatt a Vercors-hegységben december 7-től – deeparrival.com"
-    },
-    {
-      "id": "68ed99a3eb3bb25bbb43ed19",
-      "title": "Egypt road freight association seeks 3-month grace period for truck load limits - Urban & Transport - Egypt - Ahram Online",
-      "summary": "Egypt road freight association seeks 3-month grace period for truck load limits - Urban & Transport - Egypt Ahram Online",
-      "country": "Olaszország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc3o4cGZRbGp5YUR3UlRwZjEyM3pmYllpNlhNcWc2dVZpdWRROUhxQU1hNFNGeUJwSy1aV2J1ZXRxVlNOdDMzUExXS0RValZ4SHpiR0tPWERpRWYzeTJsTmdTTGpLdnVwRlFTQjFKcTZEaDBuZlE4Szh0TTdDQ2JiLXd1ZkRicXhoQnQyRk9ORlRSVHZhM3dFbGJTVFlTRThrekdSY2ZoeTN4WThsUXdQQUtB?oc=5",
-      "published": "2026-12-08T11:25:20+00:00",
-      "urgent": false,
-      "title_hu": "Az Egyiptomi Közúti Fuvarozási Szövetség három hónapos türelmi időt kér a teherautókra vonatkozó raksúlykorlátozások tekintetében – Város és közlekedés – Egyiptom – Ahram Online",
-      "summary_hu": "Az Egyiptomi Közúti Fuvarozási Szövetség 3 hónapos türelmi időt kér a teherautókra vonatkozó terhelési korlátok tekintetében – Város és közlekedés – Egypt Ahram Online"
     }
   ],
-  "updated_at": "2027-01-01T20:01:00.219579+00:00",
-  "sources_ok": 33,
+  "updated_at": "2027-01-02T01:17:23.985911+00:00",
+  "sources_ok": 34,
   "sources_total": 34,
-  "sources_failed": [
-    "Google News RSS – Szerbia fuvarozás"
-  ],
+  "sources_failed": [],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
