@@ -1,6 +1,18 @@
 {
   "items": [
     {
+      "id": "9623bf93b6902810ff3810b2",
+      "title": "Kantara road closure remains in place - MedyaPress",
+      "summary": "Kantara road closure remains in place MedyaPress",
+      "country": "Ciprus",
+      "category": "Útlezárás",
+      "source": "Google News RSS – Ciprus fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05WGQ0dVo3Wm9Jcm41aVQ0cGtJeFAxa2dBVHZ2RlZkUW1EVUlMLTFyaEc2Q0loOHRrbjlCaWxWWG1QcWVzT1pYTjVFR0FvaUQ2UnB1X0h0VVRZZC1OWVFCZ3I4U0RPalJWVmVOcmwwM0NtRGYwemc?oc=5",
+      "published": "2027-01-02T01:41:22+00:00",
+      "urgent": false,
+      "title_hu": "A Kantara útja továbbra is le van zárva – MedyaPress"
+    },
+    {
       "id": "9a0843252de7ed5d1dcfffd5",
       "title": "Czechia: Truck driving ban on the route to the Jakuszyce border crossing - trafficban.com",
       "summary": "Czechia: Truck driving ban on the route to the Jakuszyce border crossing trafficban.com",
@@ -13,12 +25,24 @@
       "title_hu": "Csehország: Tehergépjármű-forgalmi korlátozás a Jakuszyce határátkelőhöz vezető úton – trafficban.com"
     },
     {
+      "id": "1fe893f0777fe03fd30f09b1",
+      "title": "Traffic diverted and road closed in both directions. Live updates 👇 - Facebook",
+      "summary": "Traffic diverted and road closed in both directions. Live updates 👇 Facebook",
+      "country": "Egyesült Királyság",
+      "category": "Útlezárás",
+      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORUJSc09uS2RnajhjNWZvZ2ZzY0hpQXJfY1dLYVZURUVMWDNjVHJGZkVSbXNWOGdqQzduV1lBcG01LW5IbFEzMnpDeFloaXBCQ0FGaS1pV3BXcWlVU0d1T0ZJaDduV3c0dnJHMkxsN0JsQTlGYk5xOUFxdmtYZXJXOXliR2tSUVdHRDQ0YW1fSHNTSE55dkxURXZ1cm51NjVuN2RNdVBWWkprVU82QlVxYjFDUkdCVmNNcVhaQjVJeUFwY0ticlRNV3lR?oc=5",
+      "published": "2027-01-01T18:17:42+00:00",
+      "urgent": false,
+      "title_hu": "A forgalmat elterelték, és az utat mindkét irányban lezárták. Élő hírek 👇 – Facebook"
+    },
+    {
       "id": "193151158bda877ec1ebc678",
       "title": "Freight transport charges in Hungary will change from 1 January 2027 - logos-pres",
       "summary": "Freight transport charges in Hungary will change from 1 January 2027 logos-pres",
       "country": "Magyarország",
       "category": "Egyéb",
-      "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Magyarország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQOEZUYzQ4cVdNWXIyak5XVVc2c1kzZ01DSENqQ19tSkxrSEJfLWlRNXZMZXJFbS1nSHNUSXc4UXlhYVVRNTdIVWUwdVhYRGVXWVVPY3dsTHNGRkR5ZlpuUFJlQ0xzX1k2LUg1V29wNW1wVzJueUZEY0RjZ2ZPbVVDMWlGYXJVYXUyN3Q0a0U2ODlPaHNTMmw4QU55RHp6cUdv?oc=5",
       "published": "2027-01-01T18:08:47+00:00",
       "urgent": false,
@@ -171,6 +195,18 @@
       "published": "2026-12-31T13:52:00+00:00",
       "urgent": false,
       "title_hu": "A PÉNZ BESZÉL: ez az elektromos teherautóflotta 100 mérföldenként 35 dollárt takarít meg – Electrek"
+    },
+    {
+      "id": "586644d5076bd377c4a425ee",
+      "title": "Bulgaria’’s 2026 road death toll is 492 2026 | JUSTICE - IUSTITIA.BG 2025 - iustitia.bg",
+      "summary": "Bulgaria’’s 2026 road death toll is 492 2026 | JUSTICE - IUSTITIA.BG 2025 iustitia.bg",
+      "country": "Bulgária",
+      "category": "Útdíj",
+      "source": "Google News RSS – Bulgária fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PZDhZTXM3LVNxZWwzWGZFZVR6djRMakRsT3JTNUFuUk5TbnlQRzlZdE5LM1dMaHRDS0FRbVZla2lUZVcySVRmZ2I4eGN1a25RM3ZHcS1saDAxVEVaS2NmaUNhclpiRzBxdUJSdy1iMA?oc=5",
+      "published": "2026-12-31T08:00:00+00:00",
+      "urgent": false,
+      "title_hu": "Bulgáriában 2026-ban 492-re emelkedett a közúti halálesetek száma 2026 | IGAZSÁGSZOLGÁLTATÁS – IUSTITIA.BG 2025 – iustitia.bg"
     },
     {
       "id": "bb822c2fc754b489c01aed39",
@@ -702,19 +738,6 @@
       "summary_hu": "„Békét akarok az országomban, és semmi mást”: egy bangladesi kamionsofőr Hasina visszatérése kapcsán; a BSF megerősíti a határvédelmet ANI News"
     },
     {
-      "id": "96e4be3b6c0afd2d37a85e23",
-      "title": "Is it time for a meaningful Essential User Diesel Rebate as Irish hauliers face 2027 fuel tax hikes? - HGV Ireland",
-      "summary": "Is it time for a meaningful Essential User Diesel Rebate as Irish hauliers face 2027 fuel tax hikes? HGV Ireland",
-      "country": "Írország",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPem1DbVptSXhlMDEyYnFGWEU4SzczVmhVRVl2dERvRWYwWHdsVTBiMTFOVnNDRWVZTnNlTGVqWlFPSmN3RDZMTjF5NXBkX25hTFQyT1dRYkh5eXdfcjJfSWpwVG9zSEs5ZjQtdjdiVS1uTHJrV2R3bkkzdkNTV0NmeGpVU3lTQjh2a1NKTmZvWDRfdWxLeUY5VDN6RVhjM2NQcVo1aVJnR1NKMzdiWHgtX01TN2hvNjI0MVpvc3BVYmtZSTMxd0E?oc=5",
-      "published": "2026-12-27T07:06:17+00:00",
-      "urgent": false,
-      "title_hu": "Eljött az ideje egy érdemi, alapvető felhasználói gázolaj-visszatérítésnek, mivel az ír fuvarozóknak 2027-ben üzemanyagadó-emelésekkel kell szembenézniük? – HGV Ireland",
-      "summary_hu": "Eljött az ideje egy érdemi, alapvető felhasználói gázolaj-visszatérítésnek, mivel az ír fuvarozóknak 2027-ben üzemanyagadó-emelésekkel kell szembenézniük? HGV Ireland"
-    },
-    {
       "id": "801337b9f90caa89222e6424",
       "title": "P&O cuts Larne and landbridge freight charges from 1 January - HGV Ireland",
       "summary": "P&O cuts Larne and landbridge freight charges from 1 January HGV Ireland",
@@ -737,6 +760,19 @@
       "published": "2026-12-27T07:06:17+00:00",
       "urgent": false,
       "title_hu": "A Stena csökkenti a januári üzemanyag-pótdíjakat hat Ír-tengeri útvonalon – HGV Ireland"
+    },
+    {
+      "id": "96e4be3b6c0afd2d37a85e23",
+      "title": "Is it time for a meaningful Essential User Diesel Rebate as Irish hauliers face 2027 fuel tax hikes? - HGV Ireland",
+      "summary": "Is it time for a meaningful Essential User Diesel Rebate as Irish hauliers face 2027 fuel tax hikes? HGV Ireland",
+      "country": "Írország",
+      "category": "Üzemanyag",
+      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPem1DbVptSXhlMDEyYnFGWEU4SzczVmhVRVl2dERvRWYwWHdsVTBiMTFOVnNDRWVZTnNlTGVqWlFPSmN3RDZMTjF5NXBkX25hTFQyT1dRYkh5eXdfcjJfSWpwVG9zSEs5ZjQtdjdiVS1uTHJrV2R3bkkzdkNTV0NmeGpVU3lTQjh2a1NKTmZvWDRfdWxLeUY5VDN6RVhjM2NQcVo1aVJnR1NKMzdiWHgtX01TN2hvNjI0MVpvc3BVYmtZSTMxd0E?oc=5",
+      "published": "2026-12-27T07:06:17+00:00",
+      "urgent": false,
+      "title_hu": "Eljött az ideje egy érdemi, alapvető felhasználói gázolaj-visszatérítésnek, mivel az ír fuvarozóknak 2027-ben üzemanyagadó-emelésekkel kell szembenézniük? – HGV Ireland",
+      "summary_hu": "Eljött az ideje egy érdemi, alapvető felhasználói gázolaj-visszatérítésnek, mivel az ír fuvarozóknak 2027-ben üzemanyagadó-emelésekkel kell szembenézniük? HGV Ireland"
     },
     {
       "id": "870ce9fbac0d7b8eb3301c88",
@@ -1277,7 +1313,7 @@
       "summary": "EES, Schengen 90/180 and UK ETA: 2027 guide for Irish hauliers HGV Ireland",
       "country": "EU",
       "category": "Egyéb",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Németország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMDh2Yk5OSmh3aTdPdnc4T3BoM19ZSElDNVJkYV81UHlRTllqeFFnNlNMYTVoVWpCZE1jVmtvM09DbnhKSTlZbUpsWlFTRF9oZVJFckhWcGJCSlBWR2IzSUYxNmNzSnZpY0t1anFJeTRqOEgtZUNlblhUbGktM2x4SldPNEFFeVFVd1YzR29MMXJ6QQ?oc=5",
       "published": "2026-12-22T07:58:46+00:00",
       "urgent": false,
@@ -1439,7 +1475,7 @@
       "category": "Határ",
       "source": "Google News RSS – Románia fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcTlLQTVGU0lmaDlqZ1MtVDV5QVh5RTdtY2JqYnhkRlY1ZWhFTU9URm1aNk8xeVN3ZWpkbHI3cjNVWXpMWDJCQlQ3clhDNUE1cDd0NUFSaHFreERwUzBJd2VLWUxabklNLU1lbHh1cmMyOUYtc0dydy1pVlNFb2VManhaclkzZDJNc0VTbw?oc=5",
-      "published": "2026-12-21T07:46:22+00:00",
+      "published": "2026-12-21T08:00:00+00:00",
       "urgent": false,
       "title_hu": "Nagy tehergépjármű-forgalmat jelentettek a török határnál – БНР Новини"
     },
@@ -1572,7 +1608,7 @@
       "summary": "HGVs diverted following rockfall at Mont Blanc Tunnel HGV Ireland",
       "country": "Írország",
       "category": "Egyéb",
-      "source": "Google News RSS – Írország fuvarozás (RSS-találat, nem ellenőrzött)",
+      "source": "Google News RSS – Olaszország fuvarozás (RSS-találat, nem ellenőrzött)",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVWtPeExmYlFtVEExMExvYTFzNGt2Q3RXSXk3TjZWV2ZITjFha3dCWmQwbzliLXZYRHpVZndDX2dYd2VuZkNPc0htM1ppalZGUmxaZTdLNWV0NExKSkgxTnd5aExzeVd5OVBDM2NEOUQtS205amRXWUpfQnZIQklCclMwMnhNNGZr?oc=5",
       "published": "2026-12-20T07:44:51+00:00",
       "urgent": false,
@@ -3669,48 +3705,14 @@
       "published": "2026-12-09T06:24:45+00:00",
       "urgent": false,
       "title_hu": "Segíthetnek a korábbi nehéz tehergépjármű-vezetők Írország munkaerő-felvételi válságának megoldásában? – HGV Ireland"
-    },
-    {
-      "id": "b4f89d76d279c4761191a444",
-      "title": "How electric-trucking-as-a-service is gaining ground - Fleet Europe",
-      "summary": "How electric-trucking-as-a-service is gaining ground Fleet Europe",
-      "country": "Spanyolország",
-      "category": "Egyéb",
-      "source": "Google News RSS – Spanyolország fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUkY5TUpvbXkzbTdpLWJNNFliYlo0dkNXOUpYU3FWVU9ta1MyeWVLeWtUcnAtN0N0Wkhhb3FvM0JBUHBfTlA2Z2F4QjIwZDVyR0hJT3JGYWxyM29wUUxGTUgtU1FxTmxHNzAtQkxWa2tUY00zNFlSeHRiWk9UaU0yLU15ZW5fZElGN3RSUndabVVjUWFGNEhzcFFWMUw1N0M4R1FsWFdRNA?oc=5",
-      "published": "2026-12-08T19:48:58+00:00",
-      "urgent": false,
-      "title_hu": "Hogyan terjed a szolgáltatásként kínált elektromos teherautó-szállítás – Fleet Europe"
-    },
-    {
-      "id": "56290a27376590f319b24673",
-      "title": "Trucking leaders save 11.8 hours weekly with AI, Motive survey finds - FreightWaves",
-      "summary": "Trucking leaders save 11.8 hours weekly with AI, Motive survey finds FreightWaves",
-      "country": "Egyesült Királyság",
-      "category": "Egyéb",
-      "source": "Google News RSS – Egyesült Királyság fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9TcFI3MVotUHJzZGdyb1lPZ0lpb3g3U2RsUjh5VjloZTNNZ2piWjRXV0FWcVR2RkRJeEYtV2liRGRJWHIwUnpBbGpJcW95YUxHcjY1LWFheVRndlVIR1JKLVdHVHNuaDVxbHppV0JWRi1aMWphWFlCLQ?oc=5",
-      "published": "2026-12-08T17:10:08+00:00",
-      "urgent": false,
-      "title_hu": "A teherfuvarozási ágazat vezetői hetente 11,8 órát takarítanak meg az MI-vel – derül ki a Motive felméréséből – FreightWaves"
-    },
-    {
-      "id": "e6d7c4dd77a89889949b8044",
-      "title": "Milence Cuts Electric Truck Charging Prices in Germany and France From January 2027 - Fuel Cells Works",
-      "summary": "Milence Cuts Electric Truck Charging Prices in Germany and France From January 2027 Fuel Cells Works",
-      "country": "EU",
-      "category": "Üzemanyag",
-      "source": "Google News RSS – Hollandia fuvarozás (RSS-találat, nem ellenőrzött)",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNM3BsZnlhNlRqWm1aWno0WlFzV295LTl5UG9mUFZ0WThDS1Vjb0pXelNyNktGOW5XbTBnUWhNM3NwUk85RXU0OVNubXRLT0NJSkdVdlF0Nk1DNUYtLU1Na3hMeWFLbVI4cTZkUHVIaV9Xa2VGbDU0d0pKLWQtZ1ZTZngtNU9aS1U3bTF4bDRXUjlFS3FGVFBSOG4wb0lEMlhiWkI5TlhxdFFwX01xY2E3bktvYVgycnlQYVNFQk1Qa3VuaGUzcmFha0N3?oc=5",
-      "published": "2026-12-08T16:09:00+00:00",
-      "urgent": false,
-      "title_hu": "A Milence 2027 januárjától csökkenti az elektromos teherautók töltési díjait Németországban és Franciaországban – Fuel Cells Works",
-      "summary_hu": "A Milence 2027 januárjától csökkenti az elektromos teherautók töltési díjait Németországban és Franciaországban Üzemanyagcellás megoldások"
     }
   ],
-  "updated_at": "2027-01-02T01:17:23.985911+00:00",
-  "sources_ok": 34,
+  "updated_at": "2027-01-02T07:55:22.959500+00:00",
+  "sources_ok": 32,
   "sources_total": 34,
-  "sources_failed": [],
+  "sources_failed": [
+    "Google News RSS – Lettország fuvarozás",
+    "Google News RSS – Luxemburg fuvarozás"
+  ],
   "translation_note": "Gépi fordítás; nem ellenőrzött RSS-találatok."
 }
